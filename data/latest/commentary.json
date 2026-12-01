@@ -1,12 +1,12 @@
 {
-  "headline": "DeepSeek's flash model keeps the #1 spot at 47.8% of tokens, day 3 of its all-time record run",
-  "summary": "The top of the board is still DeepSeek's show, with its v4.1 flash model holding 47.8% of tokens for a third straight day. Further down, a Gemini newcomer debuted at #50 while a MiniMax model fell off the chart.",
+  "headline": "Two newcomers join the top 50 while DeepSeek keeps its grip on the summit",
+  "summary": "Two new models debut in the top 50 today, and two older ones drop off the list. DeepSeek still holds the #1 spot, and its providers account for 51.6% of token share.",
   "highlights": [
-    "deepseek/deepseek-v4.1-flash-20261017 remains #1 at 47.8%, and that's day 3 of its all-time token-share record streak.",
-    "DeepSeek as a provider holds 54.0% of tokens, and DeepSeek plus Tencent together account for 64.3%.",
-    "google/gemini-3.1-flash-lite-20260507 made its debut at #50 with 0.2% of tokens.",
-    "minimax/minimax-m3-20260531 dropped out of the rankings from #47, last holding 0.2%.",
-    "anthropic/claude-fable-5.2-20261109 climbed 7 places to #23, and google/gemini-4-neon-20261118 jumped 26 places over seven days to #9."
+    "Thinking Machines' inkling-2-mini debuts at #46, and Anthropic's claude-sonnet-5-20260630 lands at #50.",
+    "thinkingmachines/inkling-2-small and mistral-nemo fall out of the top 50, last ranked #44 and #45.",
+    "tencent/hy4-20261104 is the day's biggest climber, up 12 places to #35.",
+    "deepseek/deepseek-v4.1-flash-20261017 remains #1 with 44.1% token share.",
+    "DeepSeek and Tencent together hold 60.7% of token share, the top two providers combined."
   ],
   "tone": "notable",
   "source": "llm"

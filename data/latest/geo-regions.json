@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:13:51.112635+00:00",
+  "generated_at": "2026-12-01T16:49:04.207192+00:00",
   "source": "derived from geo-adoption.json (Anthropic Economic Index, CC-BY) + sdk-geo.json (ClickPy) via a static country-to-region crosswalk",
   "regions": {
     "adoption": [
@@ -39,35 +39,35 @@
     "downloads": [
       {
         "region": "North America",
-        "value": 481661429
+        "value": 487888289
       },
       {
         "region": "Europe",
-        "value": 80607621
+        "value": 82505606
       },
       {
         "region": "East Asia",
-        "value": 20999191
+        "value": 21037838
       },
       {
         "region": "South Asia",
-        "value": 8920885
+        "value": 8947358
       },
       {
         "region": "SE Asia",
-        "value": 23242104
+        "value": 23224718
       },
       {
         "region": "Middle East",
-        "value": 2638974
+        "value": 2663363
       },
       {
         "region": "Latin America",
-        "value": 3923717
+        "value": 3942828
       },
       {
         "region": "Africa",
-        "value": 1184600
+        "value": 1223883
       }
     ]
   }
