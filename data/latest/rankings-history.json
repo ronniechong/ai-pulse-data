@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:48:58.016322+00:00",
+  "generated_at": "2026-12-02T22:12:52.412955+00:00",
   "rows": [
     {
       "date": "2025-01-01",
@@ -249219,14 +249219,14 @@
       "date": "2026-11-30",
       "model": "deepseek/deepseek-v4.1-flash-20261017",
       "rank": 1,
-      "token_share": 0.441248,
+      "token_share": 0.441246,
       "source": "pipeline"
     },
     {
       "date": "2026-11-30",
       "model": "tencent/hy4-flash-20261116",
       "rank": 2,
-      "token_share": 0.088088,
+      "token_share": 0.088087,
       "source": "pipeline"
     },
     {
@@ -249240,7 +249240,7 @@
       "date": "2026-11-30",
       "model": "other",
       "rank": 4,
-      "token_share": 0.050927,
+      "token_share": 0.050931,
       "source": "pipeline"
     },
     {
@@ -249289,7 +249289,7 @@
       "date": "2026-11-30",
       "model": "meta/muse-spark-1.3-contributor-20260902",
       "rank": 11,
-      "token_share": 0.012301,
+      "token_share": 0.0123,
       "source": "pipeline"
     },
     {
@@ -249570,6 +249570,363 @@
       "model": "google/gemini-4-hydrogen-20261112",
       "rank": 51,
       "token_share": 0.001998,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "deepseek/deepseek-v4.1-flash-20261017",
+      "rank": 1,
+      "token_share": 0.424422,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "other",
+      "rank": 2,
+      "token_share": 0.057844,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "deepseek/deepseek-v4.1-flash-20260910",
+      "rank": 3,
+      "token_share": 0.054814,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "tencent/hy4-flash-20261116",
+      "rank": 4,
+      "token_share": 0.045335,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "z-ai/glm-5.3-flash-20260826",
+      "rank": 5,
+      "token_share": 0.044683,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "anthropic/claude-opus-5.5-20260921",
+      "rank": 6,
+      "token_share": 0.037805,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "openai/gpt-6-luna-20260922",
+      "rank": 7,
+      "token_share": 0.029119,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "minimax/minimax-m3.1-flash-20261019",
+      "rank": 8,
+      "token_share": 0.022124,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "z-ai/glm-5.3-20260816",
+      "rank": 9,
+      "token_share": 0.017942,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "moonshotai/kimi-k3.1-pro-20261023",
+      "rank": 10,
+      "token_share": 0.016365,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
+      "rank": 11,
+      "token_share": 0.015,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "anthropic/claude-sonnet-5.5-20260928",
+      "rank": 12,
+      "token_share": 0.013163,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "google/gemini-4-neon-20261118",
+      "rank": 13,
+      "token_share": 0.013127,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "anthropic/claude-haiku-5.5-20261007",
+      "rank": 14,
+      "token_share": 0.012893,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "meta/muse-spark-1.3-contributor-20260902",
+      "rank": 15,
+      "token_share": 0.012448,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "xiaomi/mimo-v2.6-flash-20260921",
+      "rank": 16,
+      "token_share": 0.012083,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "typesafe/jev-1.14-20261014",
+      "rank": 17,
+      "token_share": 0.011969,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "baidu/ernie-5.5-flash-preview-20261110:free",
+      "rank": 18,
+      "token_share": 0.011229,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "openai/gpt-6.1-sol-20260929",
+      "rank": 19,
+      "token_share": 0.010189,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "nvidia/nemotron-3.5-super-vl-20261015:free",
+      "rank": 20,
+      "token_share": 0.010156,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "deepseek/deepseek-v4-flash-20260731",
+      "rank": 21,
+      "token_share": 0.01014,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "typesafe/jev-1.13-20260917",
+      "rank": 22,
+      "token_share": 0.009658,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "openai/gpt-6.2-sol-20261117",
+      "rank": 23,
+      "token_share": 0.007645,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "deepseek/deepseek-v4-flash-20260423",
+      "rank": 24,
+      "token_share": 0.00736,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "google/gemini-3.8-flash-20260902",
+      "rank": 25,
+      "token_share": 0.006949,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "anthropic/claude-fable-5.2-20261109",
+      "rank": 26,
+      "token_share": 0.005832,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "meta/muse-ember-20261109",
+      "rank": 27,
+      "token_share": 0.00484,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "qwen/qwen3.8-flash-20260826",
+      "rank": 28,
+      "token_share": 0.004759,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "openai/gpt-5.6-luna-20260709",
+      "rank": 29,
+      "token_share": 0.004385,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "upstage/solar-mini4-20260922",
+      "rank": 30,
+      "token_share": 0.0042,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "z-ai/glm-5.2-20260616",
+      "rank": 31,
+      "token_share": 0.004125,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "deepseek/deepseek-v4-pro-20260813",
+      "rank": 32,
+      "token_share": 0.004034,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "openai/gpt-6.1-terra-20261026",
+      "rank": 33,
+      "token_share": 0.004022,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "openai/gpt-6.2-astra-20261117",
+      "rank": 34,
+      "token_share": 0.003922,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "tencent/hy4-20261104",
+      "rank": 35,
+      "token_share": 0.003788,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "xiaomi/mimo-v2.6-pro-20260921",
+      "rank": 36,
+      "token_share": 0.003333,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "google/gemini-4-hydrogen-20261112",
+      "rank": 37,
+      "token_share": 0.003243,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "moonshotai/kimi-k3-20260715",
+      "rank": 38,
+      "token_share": 0.003094,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "google/gemma-4-31b-it-20260402",
+      "rank": 39,
+      "token_share": 0.002968,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "liquid/d1-ultra-20261015",
+      "rank": 40,
+      "token_share": 0.002918,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "google/gemini-4-carbon-20261110",
+      "rank": 41,
+      "token_share": 0.002836,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "openai/gpt-6-luna-pro-20260922",
+      "rank": 42,
+      "token_share": 0.002727,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "google/gemini-3-flash-preview-20251217",
+      "rank": 43,
+      "token_share": 0.002608,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "thinkingmachines/inkling-2-mini-20261120",
+      "rank": 44,
+      "token_share": 0.002475,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "google/gemini-3.1-flash-lite-20260507",
+      "rank": 45,
+      "token_share": 0.002343,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "thinkingmachines/inkling-2-small-20261107",
+      "rank": 46,
+      "token_share": 0.002262,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "deepseek/deepseek-v4-pro-20260423",
+      "rank": 47,
+      "token_share": 0.002246,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "anthropic/claude-sonnet-5-20260630",
+      "rank": 48,
+      "token_share": 0.002216,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "qwen/qwen3.8-27b-20260814",
+      "rank": 49,
+      "token_share": 0.002178,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "minimax/minimax-m3-20260531",
+      "rank": 50,
+      "token_share": 0.002163,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-01",
+      "model": "particle-ai/particle-1-20261027:free",
+      "rank": 51,
+      "token_share": 0.002018,
       "source": "pipeline"
     }
   ]

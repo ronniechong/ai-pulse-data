@@ -1,13 +1,14 @@
 {
-  "headline": "Two newcomers join the top 50 while DeepSeek keeps its grip on the summit",
-  "summary": "Two new models debut in the top 50 today, and two older ones drop off the list. DeepSeek still holds the #1 spot, and its providers account for 51.6% of token share.",
+  "headline": "Tencent's provider share drops 4.2 points in a day while DeepSeek still holds 50.3% of tokens",
+  "summary": "Tencent took the biggest provider-share hit on the board, sliding 4.2 percentage points in a day, while DeepSeek kept its grip on 50.3% of token share. Three newcomers crept into the bottom of the top 50 as three models fell off the list.",
   "highlights": [
-    "Thinking Machines' inkling-2-mini debuts at #46, and Anthropic's claude-sonnet-5-20260630 lands at #50.",
-    "thinkingmachines/inkling-2-small and mistral-nemo fall out of the top 50, last ranked #44 and #45.",
-    "tencent/hy4-20261104 is the day's biggest climber, up 12 places to #35.",
-    "deepseek/deepseek-v4.1-flash-20261017 remains #1 with 44.1% token share.",
-    "DeepSeek and Tencent together hold 60.7% of token share, the top two providers combined."
+    "Tencent's provider share fell 4.2 percentage points on the day and 9.7 points over seven days.",
+    "DeepSeek still holds 50.3% of token share, and DeepSeek plus Anthropic together account for 57.5%.",
+    "The top four providers (DeepSeek, Anthropic, Zhipu AI, OpenAI) hold 70.4% between them.",
+    "Moonshot AI's kimi-k3.1-pro-20261023 was the day's biggest climber, jumping four spots to 10th.",
+    "New entrants: thinkingmachines inkling-2-small-20261107 (46th), qwen3.8-27b-20260814 (49th), and minimax-m3-20260531 (50th).",
+    "Dropouts: perplexity pplx-decider-v1.3-20261112:free (last ranked 39th), gemma-4-26b-a4b-it (47th), and gemini-4-argon-20261013 (48th)."
   ],
-  "tone": "notable",
+  "tone": "big_day",
   "source": "llm"
 }
