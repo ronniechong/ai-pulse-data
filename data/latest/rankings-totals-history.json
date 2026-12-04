@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:12:52.583914+00:00",
+  "generated_at": "2026-12-04T01:34:56.912216+00:00",
   "rows": [
     {
       "date": "2025-01-01",
@@ -3488,7 +3488,17 @@
     },
     {
       "date": "2026-12-01",
-      "total_tokens": 38410556456936,
+      "total_tokens": 38410560344136,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-02",
+      "total_tokens": 35936799253091,
+      "source": "pipeline"
+    },
+    {
+      "date": "2026-12-03",
+      "total_tokens": 37790760637374,
       "source": "pipeline"
     }
   ]
