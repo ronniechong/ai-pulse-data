@@ -1,14 +1,11 @@
 {
-  "headline": "Amazon's ergo-1.0 sets an all-time share record at 1.8% while DeepSeek keeps its grip on the top",
-  "summary": "Amazon's ergo-1.0 hit an all-time token-share high of 1.8%, and upstage's solar-mini-4-5 posted its own record at 0.8%. DeepSeek still holds 40.3% of the leaderboard, and its top-two partnership with Zhipu AI accounts for 48.0%.",
+  "headline": "DeepSeek's token share fell 3.3% in a day but it still holds 36.9%; Inkling-2-small sets a record",
+  "summary": "DeepSeek had a rough one, with its token share down 3.3% in a day, yet it still holds 36.9% of tokens. Meanwhile thinkingmachines' inkling-2-small leapt 17 places to 17th and set a new all-time token-share high of 1.4%.",
   "highlights": [
-    "amazon/ergo-1.0-20261201 lands at rank 12 with 1.8%, an all-time record, after climbing 5 places in a day.",
-    "upstage/solar-mini-4-5-20261125 jumped 16 places to rank 27 and set its own all-time record at 0.8%.",
-    "typesafe/jev-1.13-20260917 leapt 10 places to rank 10, the biggest single-day climb on the board.",
-    "tencent/hy4-20261104 surged 14 places to rank 22, though it's still well off its 30-day standing.",
-    "New on the board: minimax/minimax-m4-20261203 debuts at rank 25 and scaledown/toolcall-20261201:free at rank 50.",
-    "Dropouts: anthropic/claude-sonnet-5-20260630 (last rank 46) and perplexity/pplx-decider-v1.2-20261016 (last rank 51) are gone.",
-    "The top five providers (DeepSeek, Zhipu AI, OpenAI, Anthropic, Tencent) together hold 67.7% of tokens."
+    "The top two providers, DeepSeek and Zhipu AI, hold 44.9% between them, and the top five reach 63.5%.",
+    "thinkingmachines' inkling-2-small is a first-day record at 1.4%, so treat it as fresh news rather than a continuing streak.",
+    "Three new entrants arrived: qwen/qwen4-35b-a3b-20261203 at 34, stealth/tinsel-alpha at 39, and upstage/solar-pro4-20260810 at 51.",
+    "Three models dropped off the board: openai/gpt-6-luna-pro-20260922, scaledown/toolcall-20261201:free, and google/gemini-3.1-flash-lite-20260507."
   ],
   "tone": "big_day",
   "source": "llm"
