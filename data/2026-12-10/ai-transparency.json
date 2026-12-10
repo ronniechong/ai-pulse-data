@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-10T14:55:40.208803+00:00",
+  "window_days": 30,
+  "source": "LLM reliability from Langfuse ai-pulse-commentary traces; tone distribution from local commentary.json history; spend from spend-ledger.json; eval-suite health from a live re-run of evals/fixtures",
+  "llm_reliability": {
+    "attempts_checked": 28,
+    "success_count": 28,
+    "fallback_count": 0,
+    "success_rate": 1.0,
+    "avg_latency_ms": 7672.7
+  },
+  "tone_distribution": {
+    "quiet": 0,
+    "notable": 8,
+    "big_day": 21,
+    "days_checked": 29
+  },
+  "spend": {
+    "month_to_date_usd": 0.018168,
+    "lifetime_usd": 1.077567,
+    "lifetime_calls": 138,
+    "cost_per_generation_usd": 0.007808
+  },
+  "eval_suite": {
+    "total": 24,
+    "passed": 24,
+    "failed": 0
+  }
+}
