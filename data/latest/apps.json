@@ -1,13 +1,24 @@
 {
-  "generated_at": "2026-12-10T14:55:23.823695+00:00",
+  "generated_at": "2026-12-11T15:55:53.821661+00:00",
   "source": "OpenRouter (openrouter.ai/apps)",
   "apps": [
     {
       "rank": 1,
+      "app_id": 2627404,
+      "app_name": "Claude Code",
+      "total_tokens": 56373613199272,
+      "total_requests": 511868399,
+      "categories": [
+        "coding",
+        "cli-agent"
+      ]
+    },
+    {
+      "rank": 2,
       "app_id": 3067167,
       "app_name": "Hermes Agent",
-      "total_tokens": 55589554406848,
-      "total_requests": 491951955,
+      "total_tokens": 55797040881278,
+      "total_requests": 493744020,
       "categories": [
         "coding",
         "productivity",
@@ -15,22 +26,11 @@
       ]
     },
     {
-      "rank": 2,
-      "app_id": 2627404,
-      "app_name": "Claude Code",
-      "total_tokens": 55548366495713,
-      "total_requests": 510372041,
-      "categories": [
-        "coding",
-        "cli-agent"
-      ]
-    },
-    {
       "rank": 3,
       "app_id": 2262242,
       "app_name": "Kilo Code",
-      "total_tokens": 33186867233669,
-      "total_requests": 310217778,
+      "total_tokens": 33137952650800,
+      "total_requests": 309421155,
       "categories": [
         "coding",
         "cli-agent"
@@ -40,8 +40,8 @@
       "rank": 4,
       "app_id": 2853275,
       "app_name": "pi",
-      "total_tokens": 27242949100408,
-      "total_requests": 304095863,
+      "total_tokens": 28217269898885,
+      "total_requests": 317380349,
       "categories": [
         "coding",
         "cli-agent"
@@ -51,8 +51,8 @@
       "rank": 5,
       "app_id": 2668297,
       "app_name": "Codex",
-      "total_tokens": 13561129330885,
-      "total_requests": 183726387,
+      "total_tokens": 13587599041476,
+      "total_requests": 182098510,
       "categories": [
         "coding",
         "cli-agent"
@@ -62,8 +62,8 @@
       "rank": 6,
       "app_id": 3003505,
       "app_name": "Strix",
-      "total_tokens": 12033427635834,
-      "total_requests": 124027407,
+      "total_tokens": 12399156607830,
+      "total_requests": 128929996,
       "categories": [
         "coding",
         "cli-agent"
@@ -73,16 +73,16 @@
       "rank": 7,
       "app_id": 4706207,
       "app_name": "DeepSeek Harness",
-      "total_tokens": 10399472195874,
-      "total_requests": 67909109,
+      "total_tokens": 10473884244558,
+      "total_requests": 68424405,
       "categories": []
     },
     {
       "rank": 8,
       "app_id": 3682314,
       "app_name": "omp",
-      "total_tokens": 9661692938698,
-      "total_requests": 90532109,
+      "total_tokens": 9779596806418,
+      "total_requests": 92070864,
       "categories": [
         "coding",
         "cli-agent"
@@ -92,8 +92,8 @@
       "rank": 9,
       "app_id": 2725608,
       "app_name": "OpenClaw",
-      "total_tokens": 8115135521317,
-      "total_requests": 81394939,
+      "total_tokens": 7747958845495,
+      "total_requests": 79925520,
       "categories": [
         "coding",
         "productivity",
@@ -104,8 +104,8 @@
       "rank": 10,
       "app_id": 169295,
       "app_name": "Portkey AI",
-      "total_tokens": 6976333350558,
-      "total_requests": 398779909,
+      "total_tokens": 7040959953634,
+      "total_requests": 402497418,
       "categories": [
         "coding"
       ]
@@ -114,8 +114,8 @@
       "rank": 11,
       "app_id": 189563,
       "app_name": "OpenHands",
-      "total_tokens": 4738134243332,
-      "total_requests": 46382237,
+      "total_tokens": 4734392739958,
+      "total_requests": 45944036,
       "categories": [
         "coding",
         "cli-agent"
@@ -125,34 +125,34 @@
       "rank": 12,
       "app_id": 2699842,
       "app_name": "ISEKAI ZERO",
-      "total_tokens": 3472369549958,
-      "total_requests": 45614093,
+      "total_tokens": 3504885304960,
+      "total_requests": 45877560,
       "categories": [
         "entertainment"
       ]
     },
     {
       "rank": 13,
-      "app_id": 4913981,
-      "app_name": "Minds by Authentic Intelligence",
-      "total_tokens": 2339109488383,
-      "total_requests": 70817800,
+      "app_id": 4580044,
+      "app_name": "HighLevel",
+      "total_tokens": 2260665985455,
+      "total_requests": 36416135,
       "categories": []
     },
     {
       "rank": 14,
-      "app_id": 4580044,
-      "app_name": "HighLevel",
-      "total_tokens": 2249422125248,
-      "total_requests": 36438445,
+      "app_id": 4913981,
+      "app_name": "Minds by Authentic Intelligence",
+      "total_tokens": 2188289873967,
+      "total_requests": 67436850,
       "categories": []
     },
     {
       "rank": 15,
       "app_id": 4132065,
       "app_name": "Hello Minds, powered by Ethoswarm",
-      "total_tokens": 2180302871919,
-      "total_requests": 20953410,
+      "total_tokens": 2173138660352,
+      "total_requests": 20265555,
       "categories": [
         "creative",
         "productivity",
@@ -163,16 +163,16 @@
       "rank": 16,
       "app_id": 4137556,
       "app_name": "Freebuff",
-      "total_tokens": 2172923467096,
-      "total_requests": 24972177,
+      "total_tokens": 2146768366220,
+      "total_requests": 25003729,
       "categories": []
     },
     {
       "rank": 17,
       "app_id": 2308106,
       "app_name": "Descript",
-      "total_tokens": 1738393271980,
-      "total_requests": 26959462,
+      "total_tokens": 1742899152985,
+      "total_requests": 26968274,
       "categories": [
         "creative"
       ]
@@ -181,55 +181,54 @@
       "rank": 18,
       "app_id": 2524738,
       "app_name": "LangChain",
-      "total_tokens": 1499061697165,
-      "total_requests": 49696242,
+      "total_tokens": 1493503999890,
+      "total_requests": 50110066,
       "categories": []
     },
     {
       "rank": 19,
-      "app_id": 4749832,
-      "app_name": "Aura",
-      "total_tokens": 1429740754580,
-      "total_requests": 10556381,
-      "categories": [
-        "coding"
-      ]
-    },
-    {
-      "rank": 20,
       "app_id": 2938662,
       "app_name": "Nous Research API",
-      "total_tokens": 1414430342620,
-      "total_requests": 27474985,
+      "total_tokens": 1430797062065,
+      "total_requests": 27391261,
       "categories": [
         "productivity"
       ]
     },
     {
-      "rank": 21,
+      "rank": 20,
       "app_id": 171054,
       "app_name": "HackerAI",
-      "total_tokens": 1409896204211,
-      "total_requests": 13991766,
+      "total_tokens": 1416626249738,
+      "total_requests": 13929473,
       "categories": []
     },
     {
-      "rank": 22,
-      "app_id": 190604,
-      "app_name": "Cline",
-      "total_tokens": 1261534384538,
-      "total_requests": 10666964,
+      "rank": 21,
+      "app_id": 4749832,
+      "app_name": "Aura",
+      "total_tokens": 1397320361786,
+      "total_requests": 10310496,
       "categories": [
-        "coding",
-        "cli-agent"
+        "coding"
+      ]
+    },
+    {
+      "rank": 22,
+      "app_id": 2823243,
+      "app_name": "ZCode",
+      "total_tokens": 1272863416883,
+      "total_requests": 6490493,
+      "categories": [
+        "coding"
       ]
     },
     {
       "rank": 23,
       "app_id": 2237546,
       "app_name": "Cursor",
-      "total_tokens": 1239321506971,
-      "total_requests": 8665955,
+      "total_tokens": 1237336729260,
+      "total_requests": 8628960,
       "categories": [
         "coding",
         "cli-agent"
@@ -237,10 +236,10 @@
     },
     {
       "rank": 24,
-      "app_id": 4780809,
-      "app_name": "CodeGPT",
-      "total_tokens": 1226166113907,
-      "total_requests": 7790576,
+      "app_id": 190604,
+      "app_name": "Cline",
+      "total_tokens": 1210889008395,
+      "total_requests": 10064276,
       "categories": [
         "coding",
         "cli-agent"
@@ -248,20 +247,21 @@
     },
     {
       "rank": 25,
-      "app_id": 2823243,
-      "app_name": "ZCode",
-      "total_tokens": 1221189586760,
-      "total_requests": 5984198,
+      "app_id": 4780809,
+      "app_name": "CodeGPT",
+      "total_tokens": 1200352588160,
+      "total_requests": 7678124,
       "categories": [
-        "coding"
+        "coding",
+        "cli-agent"
       ]
     },
     {
       "rank": 26,
       "app_id": 2637375,
       "app_name": "Lemonade",
-      "total_tokens": 1115411072729,
-      "total_requests": 21785433,
+      "total_tokens": 1115932449376,
+      "total_requests": 21930018,
       "categories": [
         "coding"
       ]
@@ -270,8 +270,8 @@
       "rank": 27,
       "app_id": 169155,
       "app_name": "Janitor AI",
-      "total_tokens": 982672601457,
-      "total_requests": 55952512,
+      "total_tokens": 983200651886,
+      "total_requests": 55946493,
       "categories": [
         "entertainment"
       ]
@@ -280,24 +280,24 @@
       "rank": 28,
       "app_id": 4885443,
       "app_name": "ai-copilot-prod",
-      "total_tokens": 963668505135,
-      "total_requests": 10835102,
+      "total_tokens": 962281566074,
+      "total_requests": 10907331,
       "categories": []
     },
     {
       "rank": 29,
       "app_id": 4927060,
       "app_name": "Orbio",
-      "total_tokens": 918237333088,
-      "total_requests": 5147079,
+      "total_tokens": 958816596765,
+      "total_requests": 5172934,
       "categories": []
     },
     {
       "rank": 30,
       "app_id": 2267189,
       "app_name": "Zed Editor",
-      "total_tokens": 912875647581,
-      "total_requests": 4552268,
+      "total_tokens": 910692870735,
+      "total_requests": 4514524,
       "categories": [
         "coding"
       ]
@@ -306,8 +306,8 @@
       "rank": 31,
       "app_id": 184102,
       "app_name": "Open WebUI",
-      "total_tokens": 846977057166,
-      "total_requests": 11027895,
+      "total_tokens": 855261262782,
+      "total_requests": 11058983,
       "categories": [
         "productivity"
       ]
@@ -315,9 +315,9 @@
     {
       "rank": 32,
       "app_id": 3296290,
-      "app_name": "Mira is the leading AI agent inside Telegram",
-      "total_tokens": 722739417048,
-      "total_requests": 45849058,
+      "app_name": "Mira",
+      "total_tokens": 725669438946,
+      "total_requests": 46089002,
       "categories": [
         "creative",
         "productivity"
@@ -325,49 +325,41 @@
     },
     {
       "rank": 33,
-      "app_id": 2299688,
-      "app_name": "GDevelop",
-      "total_tokens": 692865209112,
-      "total_requests": 10071631,
-      "categories": [
-        "coding"
-      ]
-    },
-    {
-      "rank": 34,
       "app_id": 3248223,
       "app_name": "goose",
-      "total_tokens": 686745555438,
-      "total_requests": 11192310,
+      "total_tokens": 702495980782,
+      "total_requests": 11817872,
       "categories": [
         "coding",
         "cli-agent"
       ]
     },
     {
+      "rank": 34,
+      "app_id": 2299688,
+      "app_name": "GDevelop",
+      "total_tokens": 694943060818,
+      "total_requests": 10140565,
+      "categories": [
+        "coding"
+      ]
+    },
+    {
       "rank": 35,
       "app_id": 194607,
       "app_name": "Chatbox AI",
-      "total_tokens": 594146284995,
-      "total_requests": 18265200,
+      "total_tokens": 595178904778,
+      "total_requests": 18321578,
       "categories": [
         "productivity"
       ]
     },
     {
       "rank": 36,
-      "app_id": 3124093,
-      "app_name": "Fleet Dashboard Post Helper",
-      "total_tokens": 581798276992,
-      "total_requests": 3399913,
-      "categories": []
-    },
-    {
-      "rank": 37,
       "app_id": 3844484,
       "app_name": "Craft",
-      "total_tokens": 579170792198,
-      "total_requests": 30523021,
+      "total_tokens": 583960957813,
+      "total_requests": 30508342,
       "categories": [
         "creative",
         "productivity",
@@ -375,118 +367,126 @@
       ]
     },
     {
-      "rank": 38,
+      "rank": 37,
       "app_id": 3906588,
       "app_name": "Zoo Code",
-      "total_tokens": 568084295332,
-      "total_requests": 3851977,
+      "total_tokens": 568749355463,
+      "total_requests": 3842760,
+      "categories": []
+    },
+    {
+      "rank": 38,
+      "app_id": 3124093,
+      "app_name": "Fleet Dashboard Post Helper",
+      "total_tokens": 545703315823,
+      "total_requests": 3157277,
       "categories": []
     },
     {
       "rank": 39,
       "app_id": 2704012,
       "app_name": "Teamily AI",
-      "total_tokens": 554735633219,
-      "total_requests": 6923213,
+      "total_tokens": 542198121258,
+      "total_requests": 6757468,
       "categories": []
     },
     {
       "rank": 40,
       "app_id": 2285082,
-      "app_name": "websim agent",
-      "total_tokens": 506465790063,
-      "total_requests": 13507918,
+      "app_name": "websim",
+      "total_tokens": 508992186060,
+      "total_requests": 13488102,
       "categories": []
     },
     {
       "rank": 41,
       "app_id": 5634293,
       "app_name": "Celestix",
-      "total_tokens": 487565890908,
-      "total_requests": 163629445,
+      "total_tokens": 493937948864,
+      "total_requests": 163892800,
       "categories": []
     },
     {
       "rank": 42,
       "app_id": 3118063,
       "app_name": "Paperclip",
-      "total_tokens": 481793696571,
-      "total_requests": 5326156,
+      "total_tokens": 484213234933,
+      "total_requests": 5343938,
       "categories": [
         "coding"
       ]
     },
     {
       "rank": 43,
-      "app_id": 4725308,
-      "app_name": "Proto Agent",
-      "total_tokens": 454914490907,
-      "total_requests": 5685054,
-      "categories": [
-        "coding",
-        "productivity",
-        "cli-agent"
-      ]
+      "app_id": 4303215,
+      "app_name": "Brummstadt support",
+      "total_tokens": 445914310802,
+      "total_requests": 1011189,
+      "categories": []
     },
     {
       "rank": 44,
       "app_id": 4184836,
       "app_name": "Internal LLM Proxy",
-      "total_tokens": 439742187110,
-      "total_requests": 11068007,
+      "total_tokens": 442694155077,
+      "total_requests": 11176839,
       "categories": []
     },
     {
       "rank": 45,
-      "app_id": 4303215,
-      "app_name": "Brummstadt support",
-      "total_tokens": 437935293505,
-      "total_requests": 998222,
-      "categories": []
-    },
-    {
-      "rank": 46,
-      "app_id": 142576,
-      "app_name": "SillyTavern",
-      "total_tokens": 414200713274,
-      "total_requests": 19745359,
-      "categories": [
-        "entertainment"
-      ]
-    },
-    {
-      "rank": 47,
       "app_id": 4130613,
       "app_name": "Perisclaw",
-      "total_tokens": 408703775604,
-      "total_requests": 24887048,
+      "total_tokens": 422375371180,
+      "total_requests": 25740453,
       "categories": [
         "productivity"
       ]
     },
     {
+      "rank": 46,
+      "app_id": 2823465,
+      "app_name": "RunAI Coder",
+      "total_tokens": 417563816488,
+      "total_requests": 2586030,
+      "categories": []
+    },
+    {
+      "rank": 47,
+      "app_id": 142576,
+      "app_name": "SillyTavern",
+      "total_tokens": 414413618735,
+      "total_requests": 19740833,
+      "categories": [
+        "entertainment"
+      ]
+    },
+    {
       "rank": 48,
-      "app_id": 5450281,
-      "app_name": "longrun",
-      "total_tokens": 403012131356,
-      "total_requests": 2802045,
+      "app_id": 3660852,
+      "app_name": "Sekai Agent",
+      "total_tokens": 414394296244,
+      "total_requests": 152158647,
       "categories": []
     },
     {
       "rank": 49,
-      "app_id": 4919301,
-      "app_name": "nymbo NYM-4 P6 judge",
-      "total_tokens": 395647574044,
-      "total_requests": 101612465,
+      "app_id": 5450281,
+      "app_name": "longrun",
+      "total_tokens": 402872664359,
+      "total_requests": 2801628,
       "categories": []
     },
     {
       "rank": 50,
-      "app_id": 2641550,
-      "app_name": "Namazu Data Factory",
-      "total_tokens": 387739811742,
-      "total_requests": 31454384,
-      "categories": []
+      "app_id": 4725308,
+      "app_name": "Proto Agent",
+      "total_tokens": 399539516820,
+      "total_requests": 4981388,
+      "categories": [
+        "coding",
+        "productivity",
+        "cli-agent"
+      ]
     }
   ]
 }
