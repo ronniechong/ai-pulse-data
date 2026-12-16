@@ -1,13 +1,13 @@
 {
-  "headline": "A new DeepSeek flash build crashes the top five at No. 4 with 5.3% of tokens",
-  "summary": "The leaderboard got a fresh face: deepseek/deepseek-v4.1-flash-20261214 debuted at rank 4, the only entrant in the top ten. DeepSeek still owns the top spot, and the top two providers, DeepSeek and meta, hold 55.0% of tokens between them.",
+  "headline": "A DeepSeek flash model claims No. 1 with 22.4% of tokens, a first for the board",
+  "summary": "deepseek/deepseek-v4.1-flash-20261214 is the first model to hold rank 1, at 22.4% of tokens. DeepSeek as a provider now sits at 47.8%, up 4.3% on the day, and the top two providers hold 58.7% between them.",
   "highlights": [
-    "deepseek/deepseek-v4.1-flash-20261214 debuted at rank 4 with 5.3% of tokens, the day's most eye-catching arrival.",
-    "tencent/hy4-20261104 had the steepest fall, dropping 20 places to rank 39.",
-    "anthropic/claude-sonnet-5.5-20260928 climbed 7 places to rank 11.",
-    "deepseek/deepseek-v4.1-flash-20260910... is not needed here; DeepSeek as a provider holds 43.6% of tokens.",
-    "perplexity/pplx-decider-v1.3-20261112:free fell off the board after sitting at rank 36."
+    "meta/muse-ember-1.1-20261208:free climbed 35 places over seven days to #3 with 9.7% of tokens.",
+    "typesafe/jev-1.13-20260917 jumped nine spots to #9 today.",
+    "Three new entrants arrived: perplexity/pplx-decider-v1.3-20261112:free at #35, openai/gpt-oss-120b at #41, and google/gemini-4-carbon-20261110 at #51.",
+    "Three models dropped off the board: tencent/hy4-20261104, qwen/qwen3.8-27b-20260814, and qwen/qwen3.8-flash-20260826.",
+    "deepseek/deepseek-v4.1-flash-20261017 slipped one place to #2, still holding 20.0% of tokens."
   ],
-  "tone": "notable",
+  "tone": "big_day",
   "source": "llm"
 }
