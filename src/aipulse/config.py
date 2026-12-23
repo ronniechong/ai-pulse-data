@@ -26,6 +26,7 @@ COMMENTARY_ENABLED = os.environ.get("COMMENTARY_ENABLED", "").strip().lower() in
 OPENROUTER_RANKINGS_URL = "https://openrouter.ai/api/v1/datasets/rankings-daily"
 OPENROUTER_APP_RANKINGS_URL = "https://openrouter.ai/api/v1/datasets/app-rankings"
 OPENROUTER_CHAT_URL = "https://openrouter.ai/api/v1/chat/completions"
+OPENROUTER_MODELS_URL = "https://openrouter.ai/api/v1/models"
 HF_MODELS_URL = "https://huggingface.co/api/models"
 CLICKHOUSE_URL = "https://sql-clickhouse.clickhouse.com"
 NTFY_URL = "https://ntfy.sh"
@@ -134,8 +135,13 @@ QUALITY_ROW_BOUNDS = {
     "rankings": (40, 60),  # top-50 + 'other' row, some slack
     "apps": (10, 500),
     "hf_trending": (HF_TRENDING_LIMIT - 5, HF_TRENDING_LIMIT + 5),
-    "sdk_geo": (len(SDK_PACKAGES), len(SDK_PACKAGES) * 250),  # up to ~250 countries/pkg
+    "sdk_geo": (len(SDK_PACKAGES), len(SDK_PACKAGES) * 250),
+    "models": (200, 2000),  # 488 at launch; catalog grows steadily  # up to ~250 countries/pkg
 }
+
+# Artificial Analysis indices carried on OpenRouter's /models payload that
+# we keep (the payload has ~14; these are the general-purpose ones).
+MODEL_BENCHMARK_KEYS = ["intelligence_index", "coding_index", "agentic_index"]
 
 # Plausibility band for the top-1 model's share of total top-50 tokens
 TOP1_TOKEN_SHARE_MIN = 0.02

@@ -62,6 +62,22 @@ and spend-ledger figures have no external dependency to fail open against —
 if either raised, that would be a genuine code bug surfacing in the daily
 run, not a degraded source.
 
+## Model catalog (`models.json`)
+
+Daily snapshot of OpenRouter's public `/api/v1/models` catalog through the
+standard gates: row-count bounds (200–2000), the 50% drop-vs-previous check,
+and a null/sanity check (every row has an `id`; no negative price survives
+normalization). Prices are converted to USD per 1M tokens; router/meta
+models that report `-1` (price depends on the routed model) are stored as
+`null`, not as a price. Benchmarks are kept only when at least one of
+`MODEL_BENCHMARK_KEYS` is non-null. The dated `data/YYYY-MM-DD/models.json`
+copies are the price history.
+
+Joining to `rankings.json`: `canonical_slug` equals the rankings `model`
+permaslug. Rankings rows with a `:free` suffix match once it is stripped;
+retired models that still rank on trailing traffic may have no catalog
+entry at all.
+
 ## Package downloads — per-ecosystem fail-open
 
 `package-downloads-history.json` (daily npm + PyPI totals for the
@@ -86,6 +102,9 @@ reports them.
 - **Hugging Face Hub** (`hf-trending.json`) and **ClickPy/PyPI**
   (`sdk-geo.json`): no formal citation requirement found, but both are noted
   with a `source` field on their payloads for transparency.
+- **OpenRouter models** (`models.json`): cite as OpenRouter; the
+  `benchmarks` indices originate from Artificial Analysis
+  (artificialanalysis.ai) and must be credited to them where shown.
 - **npm** (`api.npmjs.org`) and **pypistats.org**
   (`package-downloads-history.json`): no formal citation requirement found.
 

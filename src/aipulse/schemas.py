@@ -47,6 +47,26 @@ class HFModelRow(BaseModel):
     library_name: str | None = None
 
 
+class OpenRouterModelRow(BaseModel):
+    """One model from GET /api/v1/models (the public catalog). Prices are
+    USD per token as decimal strings; router/meta models use "-1"."""
+
+    model_config = ConfigDict(extra="ignore")
+
+    id: str
+    canonical_slug: str | None = None
+    name: str
+    created: int
+    context_length: int | None = None
+    is_open_weight: bool | None = None
+    hugging_face_id: str | None = None
+    knowledge_cutoff: str | None = None
+    architecture: dict = {}
+    pricing: dict = {}
+    supported_parameters: list[str] | None = None
+    benchmarks: dict | None = None
+
+
 class ClickPyCountryRow(BaseModel):
     model_config = ConfigDict(extra="ignore")
 

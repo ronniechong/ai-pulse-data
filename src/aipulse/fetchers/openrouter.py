@@ -8,10 +8,11 @@ from aipulse.config import (
     APP_RANKING_TAG_SUBCATEGORIES,
     OPENROUTER_API_KEY,
     OPENROUTER_APP_RANKINGS_URL,
+    OPENROUTER_MODELS_URL,
     OPENROUTER_RANKINGS_URL,
 )
 from aipulse.errors import SourceFetchError
-from aipulse.schemas import OpenRouterAppRow, OpenRouterRankingRow
+from aipulse.schemas import OpenRouterAppRow, OpenRouterModelRow, OpenRouterRankingRow
 
 _TIMEOUT = 30
 
@@ -135,3 +136,20 @@ def fetch_app_rankings_with_tags() -> tuple[list[OpenRouterAppRow], dict[int, li
     raises on failure like fetch_app_rankings always has) plus best-effort
     category/subcategory tags (never raises, see fetch_app_category_tags)."""
     return fetch_app_rankings(), fetch_app_category_tags()
+
+
+def fetch_models() -> list[OpenRouterModelRow]:
+    """The full public model catalog (pricing, context, open-weight flag,
+    benchmarks). No key needed, but sent anyway for consistency."""
+    try:
+        resp = requests.get(OPENROUTER_MODELS_URL, headers=_headers(), timeout=_TIMEOUT)
+        resp.raise_for_status()
+        rows = resp.json().get("data")
+    except (requests.RequestException, ValueError) as e:
+        raise SourceFetchError(f"OpenRouter models fetch failed: {e}") from e
+    if not isinstance(rows, list) or not rows:
+        raise SourceFetchError("OpenRouter models returned no data")
+    try:
+        return [OpenRouterModelRow.model_validate(r) for r in rows]
+    except ValidationError as e:
+        raise SourceFetchError(f"OpenRouter models schema mismatch: {e}") from e

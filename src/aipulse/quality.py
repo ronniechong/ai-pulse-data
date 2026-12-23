@@ -15,6 +15,8 @@ def _row_count(source_key: str, normalized: dict) -> int:
         return len(normalized["apps"])
     if source_key == "hf_trending":
         return len(normalized["models"])
+    if source_key == "models":
+        return len(normalized["models"])
     if source_key == "sdk_geo":
         return sum(len(p["countries"]) for p in normalized["packages"].values())
     raise ValueError(f"unknown source_key {source_key!r}")
@@ -59,6 +61,11 @@ def check_nulls(source_key: str, normalized: dict) -> list[str]:
         for m in normalized["models"]:
             if not m["id"] or m["downloads"] < 0:
                 violations.append(f"hf_trending: invalid row {m!r}")
+    elif source_key == "models":
+        for m in normalized["models"]:
+            prices = (m["price_prompt_per_m"], m["price_completion_per_m"])
+            if not m["id"] or any(p is not None and p < 0 for p in prices):
+                violations.append(f"models: invalid row {m['id']!r}")
     elif source_key == "sdk_geo":
         for package, data in normalized["packages"].items():
             for c in data["countries"]:

@@ -7,6 +7,7 @@ SOURCE_FILENAMES = {
     "rankings": "rankings.json",
     "apps": "apps.json",
     "hf_trending": "hf-trending.json",
+    "models": "models.json",
     "sdk_geo": "sdk-geo.json",
     "geo_adoption": "geo-adoption.json",
     "geo_regions": "geo-regions.json",

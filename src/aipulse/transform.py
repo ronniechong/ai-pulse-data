@@ -1,7 +1,13 @@
 from datetime import UTC, datetime
 
-from aipulse.config import SDK_PACKAGES
-from aipulse.schemas import ClickPyCountryRow, HFModelRow, OpenRouterAppRow, OpenRouterRankingRow
+from aipulse.config import MODEL_BENCHMARK_KEYS, SDK_PACKAGES
+from aipulse.schemas import (
+    ClickPyCountryRow,
+    HFModelRow,
+    OpenRouterAppRow,
+    OpenRouterModelRow,
+    OpenRouterRankingRow,
+)
 
 
 def _now_iso() -> str:
@@ -44,6 +50,55 @@ def transform_apps(data: tuple[list[OpenRouterAppRow], dict[int, list[str]]]) ->
             }
             for r in rows
         ],
+    }
+
+
+def _per_million(price: str | None) -> float | None:
+    """USD/token string -> USD per 1M tokens. Negative ("-1", router models
+    whose price depends on the routed model) and missing become None."""
+    if price is None:
+        return None
+    try:
+        value = float(price)
+    except ValueError:
+        return None
+    if value < 0:
+        return None
+    return round(value * 1_000_000, 6)
+
+
+def transform_models(rows: list[OpenRouterModelRow]) -> dict:
+    models = []
+    for r in sorted(rows, key=lambda r: r.id):
+        aa = ((r.benchmarks or {}).get("artificial_analysis") or {})
+        scores = {k: aa.get(k) for k in MODEL_BENCHMARK_KEYS}
+        provider = r.id.split("/", 1)[0] if "/" in r.id else r.id
+        models.append(
+            {
+                "id": r.id,
+                # Matches rankings.json `model` (date-stamped permaslug).
+                "canonical_slug": r.canonical_slug,
+                "name": r.name,
+                "provider": provider.lstrip("~"),
+                "created": datetime.fromtimestamp(r.created, UTC).date().isoformat(),
+                "context_length": r.context_length,
+                "is_open_weight": r.is_open_weight,
+                "hugging_face_id": r.hugging_face_id or None,
+                "knowledge_cutoff": r.knowledge_cutoff,
+                "input_modalities": r.architecture.get("input_modalities") or [],
+                "output_modalities": r.architecture.get("output_modalities") or [],
+                "price_prompt_per_m": _per_million(r.pricing.get("prompt")),
+                "price_completion_per_m": _per_million(r.pricing.get("completion")),
+                "free": r.id.endswith(":free"),
+                "reasoning": "reasoning" in (r.supported_parameters or []),
+                "tools": "tools" in (r.supported_parameters or []),
+                "benchmarks": scores if any(v is not None for v in scores.values()) else None,
+            }
+        )
+    return {
+        "generated_at": _now_iso(),
+        "source": "OpenRouter (openrouter.ai/models); benchmarks: Artificial Analysis via OpenRouter",
+        "models": models,
     }
 
 

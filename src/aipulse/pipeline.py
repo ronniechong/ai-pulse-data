@@ -20,6 +20,7 @@ from aipulse.sdk_geo_trend import compute_sdk_geo_trend
 from aipulse.transform import (
     transform_apps,
     transform_hf_trending,
+    transform_models,
     transform_rankings,
     transform_sdk_geo,
 )
@@ -28,6 +29,7 @@ SOURCES: list[tuple[str, Callable, Callable]] = [
     ("rankings", openrouter.fetch_rankings_daily, transform_rankings),
     ("apps", openrouter.fetch_app_rankings_with_tags, transform_apps),
     ("hf_trending", huggingface.fetch_trending_models, transform_hf_trending),
+    ("models", openrouter.fetch_models, transform_models),
     ("sdk_geo", clickpy.fetch_country_downloads, transform_sdk_geo),
 ]
 
