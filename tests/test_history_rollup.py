@@ -140,3 +140,37 @@ def test_merge_daily_totals_rows_newer_fetch_wins_on_date_conflict():
     assert len(merged) == 1
     assert merged[0]["total_tokens"] == 100
     assert merged[0]["source"] == "pipeline"
+
+
+def _sdk_row(date, package="anthropic", cc="US", downloads=10, source="pipeline"):
+    return {"date": date, "package": package, "provider": "Anthropic",
+            "country_code": cc, "downloads": downloads, "source": source}
+
+
+def test_sdk_geo_rollup_partitions_by_month_and_round_trips(tmp_path):
+    rows = [_sdk_row("2026-11-30"), _sdk_row("2026-12-01", cc="AU", downloads=5, source="backfill")]
+    history_rollup.save_rollup("sdk_geo", rows)
+    part_dir = tmp_path / "history" / "sdk-geo"
+    assert sorted(p.name for p in part_dir.iterdir()) == ["2026-11.json", "2026-12.json"]
+    assert history_rollup.load_rollup("sdk_geo")["rows"] == rows
+
+
+def test_sdk_geo_untouched_month_is_not_rewritten(tmp_path):
+    history_rollup.save_rollup("sdk_geo", [_sdk_row("2026-11-30"), _sdk_row("2026-12-01")])
+    nov = tmp_path / "history" / "sdk-geo" / "2026-11.json"
+    before = nov.stat().st_mtime_ns
+    history_rollup.save_rollup("sdk_geo", [_sdk_row("2026-11-30"), _sdk_row("2026-12-01", downloads=99)])
+    assert nov.stat().st_mtime_ns == before
+
+
+def test_sdk_geo_migrates_legacy_single_file(tmp_path):
+    import json
+    legacy = tmp_path / "latest" / "sdk-geo-history.json"
+    legacy.parent.mkdir(parents=True)
+    rows = [_sdk_row("2026-12-01")]
+    legacy.write_text(json.dumps({"generated_at": None, "rows": rows}))
+    loaded = history_rollup.load_rollup("sdk_geo")["rows"]
+    assert loaded == rows
+    history_rollup.save_rollup("sdk_geo", loaded)
+    assert not legacy.exists()
+    assert history_rollup.load_rollup("sdk_geo")["rows"] == rows

@@ -90,8 +90,8 @@ repo forever until rewritten.
    every commit that ever contained it.
 3. Force-push the rewritten history, then tell anyone with a local clone to
    re-clone rather than pull (their local history now diverges permanently).
-4. The same method applies if `sdk-geo-history.json` is ever removed for
-   size reasons — filter-repo is the general tool for any "remove this from
+4. The same method applies if the old single-file `sdk-geo-history.json`
+   (now monthly partitions) ever needs purging from history for size reasons — filter-repo is the general tool for any "remove this from
    history for good" situation in this repo, not secret-specific.
 
 **Bad data published to `data/latest/`** (corrupted file, wrong values, not

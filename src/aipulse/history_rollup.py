@@ -1,23 +1,93 @@
-"""Rolling history rollups (rankings-history.json, sdk-geo-history.json).
+"""Rolling history rollups (rankings-history.json, sdk-geo history).
 
 Unlike the per-day data/YYYY-MM-DD/ snapshots, these are cumulative files
 living only in data/latest/ (backfill seeds them once; the daily pipeline
 extends rankings-history forward for free using the window
 fetch_rankings_window already returns).
+
+The sdk_geo rollup is the exception: it is stored as one compact file per
+month under data/history/sdk-geo/YYYY-MM.json instead of one cumulative
+file. A single file grows ~0.1MB/day and would hit GitHub's 100MB hard
+limit; monthly partitions keep each file small and mean a daily run only
+rewrites the months its trailing window touches. Rows are stored as
+positional arrays (see SDK_GEO_COLUMNS) and `provider` is dropped (it is
+derived from the package via SDK_PACKAGES). load_rollup/save_rollup still
+expose the same expanded dict rows, so callers don't change.
 """
 
 import json
 from datetime import UTC, datetime
 
-from aipulse.config import LATEST_DIR, ROLLUP_FILENAMES
+from aipulse.config import LATEST_DIR, ROLLUP_FILENAMES, SDK_PACKAGES
 from aipulse.schemas import OpenRouterRankingRow
+
+SDK_GEO_COLUMNS = ["day", "package", "country_code", "downloads", "source"]
+# Pre-partitioning single-file location, read once for migration then removed.
+LEGACY_SDK_GEO_FILENAME = "sdk-geo-history.json"
 
 
 def _rollup_path(source_key: str):
     return LATEST_DIR / ROLLUP_FILENAMES[source_key]
 
 
+def _sdk_geo_dir():
+    # Derived from LATEST_DIR (not imported separately) so tests that
+    # redirect LATEST_DIR also isolate the partitions.
+    return LATEST_DIR.parent / "history" / "sdk-geo"
+
+
+def _load_sdk_geo() -> dict:
+    part_dir = _sdk_geo_dir()
+    parts = sorted(part_dir.glob("*.json")) if part_dir.exists() else []
+    if not parts:
+        legacy = LATEST_DIR / LEGACY_SDK_GEO_FILENAME
+        if legacy.exists():
+            return json.loads(legacy.read_text())
+        return {"generated_at": None, "rows": []}
+    rows = []
+    for part in parts:
+        payload = json.loads(part.read_text())
+        month = payload["month"]
+        for day, package, country_code, downloads, source in payload["rows"]:
+            rows.append(
+                {
+                    "date": f"{month}-{day}",
+                    "package": package,
+                    "provider": SDK_PACKAGES.get(package, package),
+                    "country_code": country_code,
+                    "downloads": downloads,
+                    "source": source,
+                }
+            )
+    return {"generated_at": None, "rows": rows}
+
+
+def _save_sdk_geo(rows: list[dict]) -> None:
+    part_dir = _sdk_geo_dir()
+    part_dir.mkdir(parents=True, exist_ok=True)
+    by_month: dict[str, list[list]] = {}
+    for r in rows:
+        month, day = r["date"][:7], r["date"][8:]
+        by_month.setdefault(month, []).append(
+            [day, r["package"], r["country_code"], r["downloads"], r.get("source", "pipeline")]
+        )
+    for month, month_rows in sorted(by_month.items()):
+        # No generated_at per partition: untouched months serialize to
+        # identical bytes, so git sees no change for them.
+        body = json.dumps({"month": month, "columns": SDK_GEO_COLUMNS}, separators=(",", ":"))[:-1]
+        lines = ",\n".join(json.dumps(row, separators=(",", ":")) for row in month_rows)
+        text = f'{body},"rows":[\n{lines}\n]}}\n'
+        path = part_dir / f"{month}.json"
+        if not path.exists() or path.read_text() != text:
+            path.write_text(text)
+    legacy = LATEST_DIR / LEGACY_SDK_GEO_FILENAME
+    if legacy.exists():
+        legacy.unlink()
+
+
 def load_rollup(source_key: str) -> dict:
+    if source_key == "sdk_geo":
+        return _load_sdk_geo()
     path = _rollup_path(source_key)
     if not path.exists():
         return {"generated_at": None, "rows": []}
@@ -25,6 +95,9 @@ def load_rollup(source_key: str) -> dict:
 
 
 def save_rollup(source_key: str, rows: list[dict]) -> None:
+    if source_key == "sdk_geo":
+        _save_sdk_geo(rows)
+        return
     LATEST_DIR.mkdir(parents=True, exist_ok=True)
     payload = {"generated_at": datetime.now(UTC).isoformat(), "rows": rows}
     _rollup_path(source_key).write_text(json.dumps(payload, indent=2, sort_keys=False) + "\n")

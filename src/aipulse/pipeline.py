@@ -95,7 +95,7 @@ def run_sdk_geo_history_rollup(today_str: str) -> dict:
     independently of the single-day sdk_geo.json publish — a failure here
     degrades only this step and sdk_geo_trend in turn, never the whole
     pipeline."""
-    path = f"data/latest/{ROLLUP_FILENAMES['sdk_geo']}"
+    path = "data/history/sdk-geo/"
     try:
         end = date.today() - timedelta(days=1)
         start = end - timedelta(days=SDK_GEO_HISTORY_WINDOW_DAYS - 1)

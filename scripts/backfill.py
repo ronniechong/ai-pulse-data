@@ -1,6 +1,6 @@
 """One-off historical backfill for the racing-bar hero and long-window
 (7d/30d) deltas — run locally, NOT part of the daily pipeline. Seeds
-data/latest/rankings-history.json and data/latest/sdk-geo-history.json from
+data/latest/rankings-history.json and data/history/sdk-geo/ (monthly partitions) from
 OpenRouter's and ClickPy's historical APIs, then you commit + push the
 result like any other data change.
 
@@ -92,7 +92,7 @@ def backfill_sdk_geo() -> None:
     history_rollup.save_rollup("sdk_geo", merged)
 
     dates = sorted({r["date"] for r in merged})
-    print(f"sdk-geo-history.json: {len(merged)} rows across {len(dates)} days ({dates[0]}..{dates[-1]})")
+    print(f"sdk-geo history: {len(merged)} rows across {len(dates)} days ({dates[0]}..{dates[-1]})")
 
 
 def main() -> None:

@@ -1,5 +1,5 @@
 """Aggregates the sdk-geo-history rollup (per-day, per-package, per-country
-download counts — 56MB+, ~300k rows and growing) into a small per-region,
+download counts — ~480k rows and growing, partitioned by month) into a small per-region,
 per-package daily time series for the SDK-downloads trend chart. The raw
 rollup is never served to the client; this recomputes a tiny summary from it
 on every pipeline run. See regions.py for the country -> region crosswalk
@@ -31,7 +31,7 @@ def compute_sdk_geo_trend(rollup_rows: list[dict], generated_at: str) -> dict:
     ]
     return {
         "generated_at": generated_at,
-        "source": "derived from sdk-geo-history.json rollup via the static country-to-region crosswalk",
+        "source": "derived from the data/history/sdk-geo/ rollup via the static country-to-region crosswalk",
         "regions": list(REGIONS),
         "packages": list(SDK_PACKAGES.keys()),
         "series": series,
