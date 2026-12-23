@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:44:01.423115+00:00",
+  "generated_at": "2026-12-23T07:32:06.846772+00:00",
   "data_version": "2026-12-23",
   "schema_version": 2,
   "sources": {
@@ -64,6 +64,11 @@
       "status": "ok",
       "last_success": "2026-12-23",
       "path": "data/latest/commentary-archive.json"
+    },
+    "usage_profile": {
+      "status": "ok",
+      "last_success": "2026-12-23",
+      "path": "data/latest/usage-profile.json"
     }
   }
 }

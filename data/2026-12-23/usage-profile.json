@@ -1,0 +1,1112 @@
+{
+  "generated_at": "2026-12-23T07:32:06.842295+00:00",
+  "source": "Anthropic Economic Index (huggingface.co/datasets/Anthropic/EconomicIndex, CC-BY)",
+  "release": "release_2026_06_26",
+  "country_code_set": "ISO 3166-1 alpha-3",
+  "global": [
+    {
+      "period": {
+        "start": "2026-05-01",
+        "end": "2026-06-01"
+      },
+      "artifacts": {
+        "explanation_or_answer": 16.68,
+        "document_or_report": 14.91,
+        "advice_or_recommendation": 10.72,
+        "none": 6.52,
+        "analysis_or_summary": 5.55,
+        "email_or_message": 4.61,
+        "app_or_website": 4.21,
+        "plan_or_strategy": 4.09,
+        "code_fix_or_debug": 3.29,
+        "data_or_spreadsheet": 3.11,
+        "script_or_snippet": 2.97,
+        "educational_material": 2.83,
+        "marketing_or_social_content": 2.6,
+        "presentation_or_slides": 2.32,
+        "chart_or_visualization": 2.22,
+        "resume_or_job_application": 1.75,
+        "config_or_infra": 1.52,
+        "math_or_calculation": 1.5,
+        "creative_writing": 1.47,
+        "academic_paper_or_thesis": 1.16,
+        "image_or_graphic": 0.87,
+        "ui_or_design_mockup": 0.79,
+        "translation": 0.77,
+        "idea_or_brainstorm": 0.71,
+        "recipe_or_meal_plan": 0.62,
+        "blog_or_article": 0.55,
+        "ml_or_ai_system": 0.46,
+        "sql_or_database_query": 0.41,
+        "game_or_interactive": 0.35,
+        "video_or_animation": 0.26,
+        "other": 0.18,
+        "audio_or_music": 0.03
+      },
+      "collaboration": {
+        "bucket_augmentation": 51.38,
+        "bucket_automation": 48.62,
+        "directive": 31.38,
+        "feedback_loop": 15.97,
+        "learning": 16.55,
+        "none": 2.61,
+        "task_iteration": 30.41,
+        "validation": 3.08
+      },
+      "use_case": {
+        "coursework": 16.45,
+        "personal": 40.2,
+        "work": 43.36
+      },
+      "other_metrics": {
+        "ai_autonomy_mean": 2.74,
+        "ai_education_years_mean": 12.63,
+        "human_education_years_mean": 11.79,
+        "human_only_ability_pct": 87.62,
+        "human_only_time_mean": 4.73,
+        "human_with_ai_time_mean": 40.12,
+        "multitasking_pct": 22.92
+      }
+    },
+    {
+      "period": {
+        "start": "2026-04-01",
+        "end": "2026-05-01"
+      },
+      "artifacts": {
+        "explanation_or_answer": 16.64,
+        "document_or_report": 14.42,
+        "advice_or_recommendation": 10.06,
+        "none": 7.06,
+        "analysis_or_summary": 5.53,
+        "email_or_message": 4.63,
+        "app_or_website": 4.18,
+        "plan_or_strategy": 3.97,
+        "code_fix_or_debug": 3.68,
+        "script_or_snippet": 3.37,
+        "data_or_spreadsheet": 3.0,
+        "educational_material": 2.58,
+        "marketing_or_social_content": 2.57,
+        "chart_or_visualization": 2.4,
+        "presentation_or_slides": 2.33,
+        "config_or_infra": 1.73,
+        "resume_or_job_application": 1.72,
+        "creative_writing": 1.55,
+        "math_or_calculation": 1.51,
+        "academic_paper_or_thesis": 1.07,
+        "ui_or_design_mockup": 0.82,
+        "image_or_graphic": 0.79,
+        "idea_or_brainstorm": 0.76,
+        "translation": 0.74,
+        "recipe_or_meal_plan": 0.57,
+        "blog_or_article": 0.56,
+        "ml_or_ai_system": 0.5,
+        "sql_or_database_query": 0.47,
+        "game_or_interactive": 0.36,
+        "video_or_animation": 0.24,
+        "other": 0.18,
+        "audio_or_music": 0.03
+      },
+      "collaboration": {
+        "bucket_augmentation": 51.02,
+        "bucket_automation": 48.98,
+        "directive": 31.72,
+        "feedback_loop": 16.0,
+        "learning": 16.75,
+        "none": 2.58,
+        "task_iteration": 29.88,
+        "validation": 3.08
+      },
+      "use_case": {
+        "coursework": 15.99,
+        "personal": 38.48,
+        "work": 45.53
+      },
+      "other_metrics": {
+        "ai_autonomy_mean": 2.72,
+        "ai_education_years_mean": 12.69,
+        "human_education_years_mean": 11.89,
+        "human_only_ability_pct": 87.79,
+        "human_only_time_mean": 4.59,
+        "human_with_ai_time_mean": 38.65,
+        "multitasking_pct": 22.29
+      }
+    }
+  ],
+  "countries": {
+    "period": {
+      "start": "2026-05-01",
+      "end": "2026-06-01"
+    },
+    "rows": [
+      {
+        "country_code": "AGO",
+        "collaboration_bucket_augmentation": 45.46,
+        "collaboration_bucket_automation": 54.54,
+        "use_case_coursework": 28.51,
+        "use_case_personal": 34.02,
+        "use_case_work": 37.46
+      },
+      {
+        "country_code": "ALB",
+        "collaboration_bucket_augmentation": 51.59,
+        "collaboration_bucket_automation": 48.41,
+        "use_case_coursework": 20.97,
+        "use_case_personal": 37.02,
+        "use_case_work": 42.01
+      },
+      {
+        "country_code": "ARE",
+        "collaboration_bucket_augmentation": 49.72,
+        "collaboration_bucket_automation": 50.28,
+        "use_case_coursework": 9.09,
+        "use_case_personal": 36.28,
+        "use_case_work": 54.63
+      },
+      {
+        "country_code": "ARG",
+        "collaboration_bucket_augmentation": 52.13,
+        "collaboration_bucket_automation": 47.87,
+        "use_case_coursework": 19.32,
+        "use_case_personal": 33.81,
+        "use_case_work": 46.87
+      },
+      {
+        "country_code": "ARM",
+        "collaboration_bucket_augmentation": 52.0,
+        "collaboration_bucket_automation": 48.0,
+        "use_case_coursework": 14.08,
+        "use_case_personal": 39.74,
+        "use_case_work": 46.18
+      },
+      {
+        "country_code": "AUS",
+        "collaboration_bucket_augmentation": 54.5,
+        "collaboration_bucket_automation": 45.5,
+        "use_case_coursework": 20.69,
+        "use_case_personal": 36.64,
+        "use_case_work": 42.67
+      },
+      {
+        "country_code": "AUT",
+        "collaboration_bucket_augmentation": 54.06,
+        "collaboration_bucket_automation": 45.94,
+        "use_case_coursework": 18.17,
+        "use_case_personal": 44.62,
+        "use_case_work": 37.2
+      },
+      {
+        "country_code": "AZE",
+        "collaboration_bucket_augmentation": 51.42,
+        "collaboration_bucket_automation": 48.58,
+        "use_case_coursework": 18.88,
+        "use_case_personal": 44.87,
+        "use_case_work": 36.25
+      },
+      {
+        "country_code": "BEL",
+        "collaboration_bucket_augmentation": 57.3,
+        "collaboration_bucket_automation": 42.7,
+        "use_case_coursework": 28.26,
+        "use_case_personal": 38.9,
+        "use_case_work": 32.84
+      },
+      {
+        "country_code": "BEN",
+        "collaboration_bucket_augmentation": 52.63,
+        "collaboration_bucket_automation": 47.37,
+        "use_case_coursework": 27.03,
+        "use_case_personal": 33.02,
+        "use_case_work": 39.95
+      },
+      {
+        "country_code": "BFA",
+        "collaboration_bucket_augmentation": 47.4,
+        "collaboration_bucket_automation": 52.6,
+        "use_case_coursework": 38.76,
+        "use_case_personal": 30.26,
+        "use_case_work": 30.98
+      },
+      {
+        "country_code": "BGD",
+        "collaboration_bucket_augmentation": 49.25,
+        "collaboration_bucket_automation": 50.75,
+        "use_case_coursework": 27.07,
+        "use_case_personal": 36.48,
+        "use_case_work": 36.45
+      },
+      {
+        "country_code": "BGR",
+        "collaboration_bucket_augmentation": 51.39,
+        "collaboration_bucket_automation": 48.61,
+        "use_case_coursework": 10.66,
+        "use_case_personal": 43.2,
+        "use_case_work": 46.14
+      },
+      {
+        "country_code": "BHR",
+        "collaboration_bucket_augmentation": 52.5,
+        "collaboration_bucket_automation": 47.5,
+        "use_case_coursework": 25.11,
+        "use_case_personal": 35.83,
+        "use_case_work": 39.06
+      },
+      {
+        "country_code": "BIH",
+        "collaboration_bucket_augmentation": 49.09,
+        "collaboration_bucket_automation": 50.91,
+        "use_case_coursework": 14.91,
+        "use_case_personal": 41.71,
+        "use_case_work": 43.38
+      },
+      {
+        "country_code": "BOL",
+        "collaboration_bucket_augmentation": 48.44,
+        "collaboration_bucket_automation": 51.56,
+        "use_case_coursework": 43.26,
+        "use_case_personal": 23.02,
+        "use_case_work": 33.71
+      },
+      {
+        "country_code": "BRA",
+        "collaboration_bucket_augmentation": 48.82,
+        "collaboration_bucket_automation": 51.18,
+        "use_case_coursework": 11.52,
+        "use_case_personal": 31.12,
+        "use_case_work": 57.35
+      },
+      {
+        "country_code": "BWA",
+        "collaboration_bucket_augmentation": 48.48,
+        "collaboration_bucket_automation": 51.52,
+        "use_case_coursework": 37.33,
+        "use_case_personal": 27.19,
+        "use_case_work": 35.48
+      },
+      {
+        "country_code": "CAN",
+        "collaboration_bucket_augmentation": 52.67,
+        "collaboration_bucket_automation": 47.33,
+        "use_case_coursework": 8.25,
+        "use_case_personal": 49.64,
+        "use_case_work": 42.11
+      },
+      {
+        "country_code": "CHE",
+        "collaboration_bucket_augmentation": 55.85,
+        "collaboration_bucket_automation": 44.15,
+        "use_case_coursework": 17.3,
+        "use_case_personal": 43.92,
+        "use_case_work": 38.78
+      },
+      {
+        "country_code": "CHL",
+        "collaboration_bucket_augmentation": 51.18,
+        "collaboration_bucket_automation": 48.82,
+        "use_case_coursework": 21.73,
+        "use_case_personal": 30.38,
+        "use_case_work": 47.89
+      },
+      {
+        "country_code": "CIV",
+        "collaboration_bucket_augmentation": 47.06,
+        "collaboration_bucket_automation": 52.94,
+        "use_case_coursework": 27.57,
+        "use_case_personal": 31.81,
+        "use_case_work": 40.62
+      },
+      {
+        "country_code": "CMR",
+        "collaboration_bucket_augmentation": 44.81,
+        "collaboration_bucket_automation": 55.19,
+        "use_case_coursework": 41.1,
+        "use_case_personal": 26.5,
+        "use_case_work": 32.4
+      },
+      {
+        "country_code": "COG",
+        "collaboration_bucket_augmentation": 46.66,
+        "collaboration_bucket_automation": 53.34,
+        "use_case_coursework": 31.38,
+        "use_case_personal": 34.85,
+        "use_case_work": 33.77
+      },
+      {
+        "country_code": "COL",
+        "collaboration_bucket_augmentation": 49.98,
+        "collaboration_bucket_automation": 50.02,
+        "use_case_coursework": 30.08,
+        "use_case_personal": 24.52,
+        "use_case_work": 45.4
+      },
+      {
+        "country_code": "CRI",
+        "collaboration_bucket_augmentation": 51.07,
+        "collaboration_bucket_automation": 48.93,
+        "use_case_coursework": 21.21,
+        "use_case_personal": 33.31,
+        "use_case_work": 45.48
+      },
+      {
+        "country_code": "CYP",
+        "collaboration_bucket_augmentation": 52.26,
+        "collaboration_bucket_automation": 47.74,
+        "use_case_coursework": 9.11,
+        "use_case_personal": 38.73,
+        "use_case_work": 52.16
+      },
+      {
+        "country_code": "CZE",
+        "collaboration_bucket_augmentation": 51.48,
+        "collaboration_bucket_automation": 48.52,
+        "use_case_coursework": 15.29,
+        "use_case_personal": 45.1,
+        "use_case_work": 39.61
+      },
+      {
+        "country_code": "DEU",
+        "collaboration_bucket_augmentation": 54.78,
+        "collaboration_bucket_automation": 45.22,
+        "use_case_coursework": 13.65,
+        "use_case_personal": 48.73,
+        "use_case_work": 37.62
+      },
+      {
+        "country_code": "DNK",
+        "collaboration_bucket_augmentation": 57.73,
+        "collaboration_bucket_automation": 42.27,
+        "use_case_coursework": 25.31,
+        "use_case_personal": 39.33,
+        "use_case_work": 35.36
+      },
+      {
+        "country_code": "DOM",
+        "collaboration_bucket_augmentation": 47.9,
+        "collaboration_bucket_automation": 52.1,
+        "use_case_coursework": 18.37,
+        "use_case_personal": 35.13,
+        "use_case_work": 46.5
+      },
+      {
+        "country_code": "DZA",
+        "collaboration_bucket_augmentation": 52.57,
+        "collaboration_bucket_automation": 47.43,
+        "use_case_coursework": 47.12,
+        "use_case_personal": 31.08,
+        "use_case_work": 21.8
+      },
+      {
+        "country_code": "ECU",
+        "collaboration_bucket_augmentation": 50.62,
+        "collaboration_bucket_automation": 49.38,
+        "use_case_coursework": 38.64,
+        "use_case_personal": 22.73,
+        "use_case_work": 38.63
+      },
+      {
+        "country_code": "EGY",
+        "collaboration_bucket_augmentation": 49.13,
+        "collaboration_bucket_automation": 50.87,
+        "use_case_coursework": 28.15,
+        "use_case_personal": 31.07,
+        "use_case_work": 40.78
+      },
+      {
+        "country_code": "ESP",
+        "collaboration_bucket_augmentation": 51.9,
+        "collaboration_bucket_automation": 48.1,
+        "use_case_coursework": 19.22,
+        "use_case_personal": 38.5,
+        "use_case_work": 42.28
+      },
+      {
+        "country_code": "EST",
+        "collaboration_bucket_augmentation": 50.78,
+        "collaboration_bucket_automation": 49.22,
+        "use_case_coursework": 12.67,
+        "use_case_personal": 46.95,
+        "use_case_work": 40.38
+      },
+      {
+        "country_code": "FIN",
+        "collaboration_bucket_augmentation": 54.09,
+        "collaboration_bucket_automation": 45.91,
+        "use_case_coursework": 12.85,
+        "use_case_personal": 48.67,
+        "use_case_work": 38.49
+      },
+      {
+        "country_code": "FRA",
+        "collaboration_bucket_augmentation": 54.4,
+        "collaboration_bucket_automation": 45.6,
+        "use_case_coursework": 17.65,
+        "use_case_personal": 48.11,
+        "use_case_work": 34.23
+      },
+      {
+        "country_code": "GBR",
+        "collaboration_bucket_augmentation": 55.19,
+        "collaboration_bucket_automation": 44.81,
+        "use_case_coursework": 17.5,
+        "use_case_personal": 43.47,
+        "use_case_work": 39.02
+      },
+      {
+        "country_code": "GEO",
+        "collaboration_bucket_augmentation": 51.91,
+        "collaboration_bucket_automation": 48.09,
+        "use_case_coursework": 12.29,
+        "use_case_personal": 45.72,
+        "use_case_work": 41.99
+      },
+      {
+        "country_code": "GHA",
+        "collaboration_bucket_augmentation": 45.32,
+        "collaboration_bucket_automation": 54.68,
+        "use_case_coursework": 29.57,
+        "use_case_personal": 32.64,
+        "use_case_work": 37.78
+      },
+      {
+        "country_code": "GRC",
+        "collaboration_bucket_augmentation": 52.19,
+        "collaboration_bucket_automation": 47.81,
+        "use_case_coursework": 13.57,
+        "use_case_personal": 39.3,
+        "use_case_work": 47.13
+      },
+      {
+        "country_code": "GTM",
+        "collaboration_bucket_augmentation": 48.25,
+        "collaboration_bucket_automation": 51.75,
+        "use_case_coursework": 32.03,
+        "use_case_personal": 28.67,
+        "use_case_work": 39.3
+      },
+      {
+        "country_code": "HND",
+        "collaboration_bucket_augmentation": 47.26,
+        "collaboration_bucket_automation": 52.74,
+        "use_case_coursework": 21.92,
+        "use_case_personal": 31.61,
+        "use_case_work": 46.47
+      },
+      {
+        "country_code": "HRV",
+        "collaboration_bucket_augmentation": 50.97,
+        "collaboration_bucket_automation": 49.03,
+        "use_case_coursework": 13.53,
+        "use_case_personal": 42.9,
+        "use_case_work": 43.57
+      },
+      {
+        "country_code": "HTI",
+        "collaboration_bucket_augmentation": 47.74,
+        "collaboration_bucket_automation": 52.26,
+        "use_case_coursework": 29.3,
+        "use_case_personal": 40.81,
+        "use_case_work": 29.88
+      },
+      {
+        "country_code": "HUN",
+        "collaboration_bucket_augmentation": 51.9,
+        "collaboration_bucket_automation": 48.1,
+        "use_case_coursework": 17.02,
+        "use_case_personal": 45.11,
+        "use_case_work": 37.87
+      },
+      {
+        "country_code": "IDN",
+        "collaboration_bucket_augmentation": 52.49,
+        "collaboration_bucket_automation": 47.51,
+        "use_case_coursework": 45.88,
+        "use_case_personal": 24.71,
+        "use_case_work": 29.41
+      },
+      {
+        "country_code": "IND",
+        "collaboration_bucket_augmentation": 48.13,
+        "collaboration_bucket_automation": 51.87,
+        "use_case_coursework": 19.95,
+        "use_case_personal": 35.92,
+        "use_case_work": 44.14
+      },
+      {
+        "country_code": "IRL",
+        "collaboration_bucket_augmentation": 53.26,
+        "collaboration_bucket_automation": 46.74,
+        "use_case_coursework": 15.8,
+        "use_case_personal": 47.94,
+        "use_case_work": 36.26
+      },
+      {
+        "country_code": "IRQ",
+        "collaboration_bucket_augmentation": 50.56,
+        "collaboration_bucket_automation": 49.44,
+        "use_case_coursework": 34.54,
+        "use_case_personal": 41.92,
+        "use_case_work": 23.54
+      },
+      {
+        "country_code": "ISL",
+        "collaboration_bucket_augmentation": 51.62,
+        "collaboration_bucket_automation": 48.38,
+        "use_case_coursework": 14.6,
+        "use_case_personal": 48.94,
+        "use_case_work": 36.46
+      },
+      {
+        "country_code": "ISR",
+        "collaboration_bucket_augmentation": 48.06,
+        "collaboration_bucket_automation": 51.94,
+        "use_case_coursework": 9.42,
+        "use_case_personal": 37.26,
+        "use_case_work": 53.32
+      },
+      {
+        "country_code": "ITA",
+        "collaboration_bucket_augmentation": 53.64,
+        "collaboration_bucket_automation": 46.36,
+        "use_case_coursework": 16.19,
+        "use_case_personal": 40.93,
+        "use_case_work": 42.89
+      },
+      {
+        "country_code": "JAM",
+        "collaboration_bucket_augmentation": 50.51,
+        "collaboration_bucket_automation": 49.49,
+        "use_case_coursework": 18.73,
+        "use_case_personal": 37.98,
+        "use_case_work": 43.29
+      },
+      {
+        "country_code": "JOR",
+        "collaboration_bucket_augmentation": 51.07,
+        "collaboration_bucket_automation": 48.93,
+        "use_case_coursework": 30.02,
+        "use_case_personal": 32.88,
+        "use_case_work": 37.1
+      },
+      {
+        "country_code": "JPN",
+        "collaboration_bucket_augmentation": 52.55,
+        "collaboration_bucket_automation": 47.45,
+        "use_case_coursework": 5.85,
+        "use_case_personal": 47.15,
+        "use_case_work": 47.0
+      },
+      {
+        "country_code": "KAZ",
+        "collaboration_bucket_augmentation": 50.74,
+        "collaboration_bucket_automation": 49.26,
+        "use_case_coursework": 23.06,
+        "use_case_personal": 40.57,
+        "use_case_work": 36.37
+      },
+      {
+        "country_code": "KEN",
+        "collaboration_bucket_augmentation": 45.39,
+        "collaboration_bucket_automation": 54.61,
+        "use_case_coursework": 18.8,
+        "use_case_personal": 30.05,
+        "use_case_work": 51.15
+      },
+      {
+        "country_code": "KGZ",
+        "collaboration_bucket_augmentation": 49.05,
+        "collaboration_bucket_automation": 50.95,
+        "use_case_coursework": 22.76,
+        "use_case_personal": 44.71,
+        "use_case_work": 32.53
+      },
+      {
+        "country_code": "KHM",
+        "collaboration_bucket_augmentation": 47.71,
+        "collaboration_bucket_automation": 52.29,
+        "use_case_coursework": 19.67,
+        "use_case_personal": 34.69,
+        "use_case_work": 45.64
+      },
+      {
+        "country_code": "KOR",
+        "collaboration_bucket_augmentation": 56.24,
+        "collaboration_bucket_automation": 43.76,
+        "use_case_coursework": 14.9,
+        "use_case_personal": 37.86,
+        "use_case_work": 47.24
+      },
+      {
+        "country_code": "KWT",
+        "collaboration_bucket_augmentation": 51.14,
+        "collaboration_bucket_automation": 48.86,
+        "use_case_coursework": 15.11,
+        "use_case_personal": 44.83,
+        "use_case_work": 40.06
+      },
+      {
+        "country_code": "LBN",
+        "collaboration_bucket_augmentation": 54.48,
+        "collaboration_bucket_automation": 45.52,
+        "use_case_coursework": 25.52,
+        "use_case_personal": 30.59,
+        "use_case_work": 43.89
+      },
+      {
+        "country_code": "LKA",
+        "collaboration_bucket_augmentation": 47.81,
+        "collaboration_bucket_automation": 52.19,
+        "use_case_coursework": 34.98,
+        "use_case_personal": 26.04,
+        "use_case_work": 38.98
+      },
+      {
+        "country_code": "LTU",
+        "collaboration_bucket_augmentation": 52.01,
+        "collaboration_bucket_automation": 47.99,
+        "use_case_coursework": 17.48,
+        "use_case_personal": 43.8,
+        "use_case_work": 38.72
+      },
+      {
+        "country_code": "LUX",
+        "collaboration_bucket_augmentation": 53.21,
+        "collaboration_bucket_automation": 46.79,
+        "use_case_coursework": 12.18,
+        "use_case_personal": 45.0,
+        "use_case_work": 42.82
+      },
+      {
+        "country_code": "LVA",
+        "collaboration_bucket_augmentation": 52.3,
+        "collaboration_bucket_automation": 47.7,
+        "use_case_coursework": 18.58,
+        "use_case_personal": 43.25,
+        "use_case_work": 38.17
+      },
+      {
+        "country_code": "MAR",
+        "collaboration_bucket_augmentation": 52.29,
+        "collaboration_bucket_automation": 47.71,
+        "use_case_coursework": 34.89,
+        "use_case_personal": 30.6,
+        "use_case_work": 34.51
+      },
+      {
+        "country_code": "MDA",
+        "collaboration_bucket_augmentation": 49.23,
+        "collaboration_bucket_automation": 50.77,
+        "use_case_coursework": 25.14,
+        "use_case_personal": 38.16,
+        "use_case_work": 36.7
+      },
+      {
+        "country_code": "MDG",
+        "collaboration_bucket_augmentation": 47.73,
+        "collaboration_bucket_automation": 52.27,
+        "use_case_coursework": 25.59,
+        "use_case_personal": 28.91,
+        "use_case_work": 45.5
+      },
+      {
+        "country_code": "MEX",
+        "collaboration_bucket_augmentation": 49.64,
+        "collaboration_bucket_automation": 50.36,
+        "use_case_coursework": 21.08,
+        "use_case_personal": 33.95,
+        "use_case_work": 44.97
+      },
+      {
+        "country_code": "MKD",
+        "collaboration_bucket_augmentation": 52.87,
+        "collaboration_bucket_automation": 47.13,
+        "use_case_coursework": 17.89,
+        "use_case_personal": 40.25,
+        "use_case_work": 41.86
+      },
+      {
+        "country_code": "MLT",
+        "collaboration_bucket_augmentation": 50.11,
+        "collaboration_bucket_automation": 49.89,
+        "use_case_coursework": 17.64,
+        "use_case_personal": 34.32,
+        "use_case_work": 48.04
+      },
+      {
+        "country_code": "MNG",
+        "collaboration_bucket_augmentation": 42.56,
+        "collaboration_bucket_automation": 57.44,
+        "use_case_coursework": 34.11,
+        "use_case_personal": 33.05,
+        "use_case_work": 32.84
+      },
+      {
+        "country_code": "MOZ",
+        "collaboration_bucket_augmentation": 47.87,
+        "collaboration_bucket_automation": 52.13,
+        "use_case_coursework": 43.32,
+        "use_case_personal": 24.8,
+        "use_case_work": 31.88
+      },
+      {
+        "country_code": "MUS",
+        "collaboration_bucket_augmentation": 49.38,
+        "collaboration_bucket_automation": 50.62,
+        "use_case_coursework": 17.84,
+        "use_case_personal": 32.8,
+        "use_case_work": 49.36
+      },
+      {
+        "country_code": "MYS",
+        "collaboration_bucket_augmentation": 52.8,
+        "collaboration_bucket_automation": 47.2,
+        "use_case_coursework": 19.82,
+        "use_case_personal": 33.9,
+        "use_case_work": 46.28
+      },
+      {
+        "country_code": "NAM",
+        "collaboration_bucket_augmentation": 47.09,
+        "collaboration_bucket_automation": 52.91,
+        "use_case_coursework": 36.38,
+        "use_case_personal": 27.78,
+        "use_case_work": 35.85
+      },
+      {
+        "country_code": "NGA",
+        "collaboration_bucket_augmentation": 48.3,
+        "collaboration_bucket_automation": 51.7,
+        "use_case_coursework": 17.63,
+        "use_case_personal": 34.73,
+        "use_case_work": 47.64
+      },
+      {
+        "country_code": "NLD",
+        "collaboration_bucket_augmentation": 54.73,
+        "collaboration_bucket_automation": 45.27,
+        "use_case_coursework": 14.64,
+        "use_case_personal": 44.54,
+        "use_case_work": 40.82
+      },
+      {
+        "country_code": "NOR",
+        "collaboration_bucket_augmentation": 58.74,
+        "collaboration_bucket_automation": 41.26,
+        "use_case_coursework": 26.38,
+        "use_case_personal": 42.45,
+        "use_case_work": 31.17
+      },
+      {
+        "country_code": "NPL",
+        "collaboration_bucket_augmentation": 48.73,
+        "collaboration_bucket_automation": 51.27,
+        "use_case_coursework": 31.95,
+        "use_case_personal": 33.98,
+        "use_case_work": 34.07
+      },
+      {
+        "country_code": "NZL",
+        "collaboration_bucket_augmentation": 53.67,
+        "collaboration_bucket_automation": 46.33,
+        "use_case_coursework": 19.57,
+        "use_case_personal": 37.27,
+        "use_case_work": 43.16
+      },
+      {
+        "country_code": "OMN",
+        "collaboration_bucket_augmentation": 49.92,
+        "collaboration_bucket_automation": 50.08,
+        "use_case_coursework": 25.03,
+        "use_case_personal": 31.81,
+        "use_case_work": 43.16
+      },
+      {
+        "country_code": "PAK",
+        "collaboration_bucket_augmentation": 49.31,
+        "collaboration_bucket_automation": 50.69,
+        "use_case_coursework": 29.74,
+        "use_case_personal": 29.94,
+        "use_case_work": 40.32
+      },
+      {
+        "country_code": "PAN",
+        "collaboration_bucket_augmentation": 49.15,
+        "collaboration_bucket_automation": 50.85,
+        "use_case_coursework": 22.08,
+        "use_case_personal": 33.05,
+        "use_case_work": 44.87
+      },
+      {
+        "country_code": "PER",
+        "collaboration_bucket_augmentation": 52.42,
+        "collaboration_bucket_automation": 47.58,
+        "use_case_coursework": 41.87,
+        "use_case_personal": 21.96,
+        "use_case_work": 36.17
+      },
+      {
+        "country_code": "PHL",
+        "collaboration_bucket_augmentation": 50.83,
+        "collaboration_bucket_automation": 49.17,
+        "use_case_coursework": 23.09,
+        "use_case_personal": 31.9,
+        "use_case_work": 45.01
+      },
+      {
+        "country_code": "POL",
+        "collaboration_bucket_augmentation": 52.15,
+        "collaboration_bucket_automation": 47.85,
+        "use_case_coursework": 12.31,
+        "use_case_personal": 45.92,
+        "use_case_work": 41.77
+      },
+      {
+        "country_code": "PRI",
+        "collaboration_bucket_augmentation": 50.08,
+        "collaboration_bucket_automation": 49.92,
+        "use_case_coursework": 16.1,
+        "use_case_personal": 42.9,
+        "use_case_work": 40.99
+      },
+      {
+        "country_code": "PRT",
+        "collaboration_bucket_augmentation": 52.51,
+        "collaboration_bucket_automation": 47.49,
+        "use_case_coursework": 17.91,
+        "use_case_personal": 38.29,
+        "use_case_work": 43.8
+      },
+      {
+        "country_code": "PRY",
+        "collaboration_bucket_augmentation": 47.71,
+        "collaboration_bucket_automation": 52.29,
+        "use_case_coursework": 17.3,
+        "use_case_personal": 33.91,
+        "use_case_work": 48.79
+      },
+      {
+        "country_code": "PSE",
+        "collaboration_bucket_augmentation": 48.13,
+        "collaboration_bucket_automation": 51.87,
+        "use_case_coursework": 36.66,
+        "use_case_personal": 26.59,
+        "use_case_work": 36.74
+      },
+      {
+        "country_code": "QAT",
+        "collaboration_bucket_augmentation": 51.92,
+        "collaboration_bucket_automation": 48.08,
+        "use_case_coursework": 11.65,
+        "use_case_personal": 37.51,
+        "use_case_work": 50.85
+      },
+      {
+        "country_code": "ROU",
+        "collaboration_bucket_augmentation": 52.12,
+        "collaboration_bucket_automation": 47.88,
+        "use_case_coursework": 18.05,
+        "use_case_personal": 42.99,
+        "use_case_work": 38.96
+      },
+      {
+        "country_code": "RWA",
+        "collaboration_bucket_augmentation": 44.32,
+        "collaboration_bucket_automation": 55.68,
+        "use_case_coursework": 34.76,
+        "use_case_personal": 23.62,
+        "use_case_work": 41.62
+      },
+      {
+        "country_code": "SAU",
+        "collaboration_bucket_augmentation": 51.39,
+        "collaboration_bucket_automation": 48.61,
+        "use_case_coursework": 16.59,
+        "use_case_personal": 36.16,
+        "use_case_work": 47.26
+      },
+      {
+        "country_code": "SEN",
+        "collaboration_bucket_augmentation": 48.18,
+        "collaboration_bucket_automation": 51.82,
+        "use_case_coursework": 34.91,
+        "use_case_personal": 28.1,
+        "use_case_work": 36.99
+      },
+      {
+        "country_code": "SGP",
+        "collaboration_bucket_augmentation": 53.7,
+        "collaboration_bucket_automation": 46.3,
+        "use_case_coursework": 10.97,
+        "use_case_personal": 42.28,
+        "use_case_work": 46.75
+      },
+      {
+        "country_code": "SLV",
+        "collaboration_bucket_augmentation": 47.62,
+        "collaboration_bucket_automation": 52.38,
+        "use_case_coursework": 27.67,
+        "use_case_personal": 28.99,
+        "use_case_work": 43.34
+      },
+      {
+        "country_code": "SRB",
+        "collaboration_bucket_augmentation": 54.41,
+        "collaboration_bucket_automation": 45.59,
+        "use_case_coursework": 11.66,
+        "use_case_personal": 42.32,
+        "use_case_work": 46.02
+      },
+      {
+        "country_code": "SVK",
+        "collaboration_bucket_augmentation": 51.7,
+        "collaboration_bucket_automation": 48.3,
+        "use_case_coursework": 18.05,
+        "use_case_personal": 44.68,
+        "use_case_work": 37.27
+      },
+      {
+        "country_code": "SVN",
+        "collaboration_bucket_augmentation": 51.31,
+        "collaboration_bucket_automation": 48.69,
+        "use_case_coursework": 18.19,
+        "use_case_personal": 40.27,
+        "use_case_work": 41.55
+      },
+      {
+        "country_code": "SWE",
+        "collaboration_bucket_augmentation": 55.7,
+        "collaboration_bucket_automation": 44.3,
+        "use_case_coursework": 16.93,
+        "use_case_personal": 44.96,
+        "use_case_work": 38.11
+      },
+      {
+        "country_code": "TGO",
+        "collaboration_bucket_augmentation": 47.72,
+        "collaboration_bucket_automation": 52.28,
+        "use_case_coursework": 26.3,
+        "use_case_personal": 34.17,
+        "use_case_work": 39.53
+      },
+      {
+        "country_code": "THA",
+        "collaboration_bucket_augmentation": 47.46,
+        "collaboration_bucket_automation": 52.54,
+        "use_case_coursework": 9.84,
+        "use_case_personal": 37.04,
+        "use_case_work": 53.12
+      },
+      {
+        "country_code": "TTO",
+        "collaboration_bucket_augmentation": 48.1,
+        "collaboration_bucket_automation": 51.9,
+        "use_case_coursework": 15.85,
+        "use_case_personal": 39.48,
+        "use_case_work": 44.66
+      },
+      {
+        "country_code": "TUN",
+        "collaboration_bucket_augmentation": 50.21,
+        "collaboration_bucket_automation": 49.79,
+        "use_case_coursework": 51.52,
+        "use_case_personal": 20.54,
+        "use_case_work": 27.94
+      },
+      {
+        "country_code": "TUR",
+        "collaboration_bucket_augmentation": 50.0,
+        "collaboration_bucket_automation": 50.0,
+        "use_case_coursework": 16.29,
+        "use_case_personal": 43.34,
+        "use_case_work": 40.37
+      },
+      {
+        "country_code": "TWN",
+        "collaboration_bucket_augmentation": 50.34,
+        "collaboration_bucket_automation": 49.66,
+        "use_case_coursework": 12.04,
+        "use_case_personal": 40.9,
+        "use_case_work": 47.06
+      },
+      {
+        "country_code": "TZA",
+        "collaboration_bucket_augmentation": 45.14,
+        "collaboration_bucket_automation": 54.86,
+        "use_case_coursework": 30.18,
+        "use_case_personal": 25.26,
+        "use_case_work": 44.55
+      },
+      {
+        "country_code": "UGA",
+        "collaboration_bucket_augmentation": 43.98,
+        "collaboration_bucket_automation": 56.02,
+        "use_case_coursework": 33.12,
+        "use_case_personal": 24.82,
+        "use_case_work": 42.06
+      },
+      {
+        "country_code": "UKR",
+        "collaboration_bucket_augmentation": 51.1,
+        "collaboration_bucket_automation": 48.9,
+        "use_case_coursework": 18.77,
+        "use_case_personal": 40.61,
+        "use_case_work": 40.61
+      },
+      {
+        "country_code": "URY",
+        "collaboration_bucket_augmentation": 51.99,
+        "collaboration_bucket_automation": 48.01,
+        "use_case_coursework": 17.11,
+        "use_case_personal": 36.13,
+        "use_case_work": 46.76
+      },
+      {
+        "country_code": "USA",
+        "collaboration_bucket_augmentation": 50.41,
+        "collaboration_bucket_automation": 49.59,
+        "use_case_coursework": 8.94,
+        "use_case_personal": 49.74,
+        "use_case_work": 41.32
+      },
+      {
+        "country_code": "UZB",
+        "collaboration_bucket_augmentation": 46.62,
+        "collaboration_bucket_automation": 53.38,
+        "use_case_coursework": 32.67,
+        "use_case_personal": 44.52,
+        "use_case_work": 22.81
+      },
+      {
+        "country_code": "VNM",
+        "collaboration_bucket_augmentation": 48.62,
+        "collaboration_bucket_automation": 51.38,
+        "use_case_coursework": 20.38,
+        "use_case_personal": 26.5,
+        "use_case_work": 53.13
+      },
+      {
+        "country_code": "ZAF",
+        "collaboration_bucket_augmentation": 48.57,
+        "collaboration_bucket_automation": 51.43,
+        "use_case_coursework": 25.67,
+        "use_case_personal": 30.2,
+        "use_case_work": 44.13
+      },
+      {
+        "country_code": "ZMB",
+        "collaboration_bucket_augmentation": 45.88,
+        "collaboration_bucket_automation": 54.12,
+        "use_case_coursework": 34.72,
+        "use_case_personal": 28.87,
+        "use_case_work": 36.41
+      },
+      {
+        "country_code": "ZWE",
+        "collaboration_bucket_augmentation": 42.37,
+        "collaboration_bucket_automation": 57.63,
+        "use_case_coursework": 39.57,
+        "use_case_personal": 22.29,
+        "use_case_work": 38.14
+      }
+    ]
+  }
+}

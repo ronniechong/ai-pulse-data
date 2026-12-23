@@ -13,6 +13,7 @@ SOURCE_FILENAMES = {
     "geo_regions": "geo-regions.json",
     "sdk_geo_trend": "sdk-geo-trend.json",
     "occupations": "occupations.json",
+    "usage_profile": "usage-profile.json",
     "facts": "facts.json",
     "commentary": "commentary.json",
     "ai_transparency": "ai-transparency.json",

@@ -96,7 +96,8 @@ reports them.
   `Source: OpenRouter (openrouter.ai/rankings), as of {as_of}` wherever this
   data is displayed or republished (enforced in the dashboard's `/about`
   page).
-- **Anthropic Economic Index** (`geo-adoption.json`): CC-BY licensed, sourced
+- **Anthropic Economic Index** (`geo-adoption.json`, `occupations.json`,
+  `usage-profile.json`): CC-BY licensed, sourced
   from `huggingface.co/datasets/Anthropic/EconomicIndex`. Attribution string
   stored on the payload itself (`source` field).
 - **Hugging Face Hub** (`hf-trending.json`) and **ClickPy/PyPI**

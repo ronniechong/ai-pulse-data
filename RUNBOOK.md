@@ -125,3 +125,16 @@ When an ntfy "degraded" alert fires:
    else stays current. Fix at a normal pace, verify against the live API
    before pushing, then confirm via a manual `workflow_dispatch` run that the
    source recovers to `"status": "ok"`.
+
+## Quarterly Economic Index refresh
+
+The Anthropic Economic Index files aren't fetched by the daily pipeline.
+When a new `release_YYYY_MM_DD` folder appears in
+`huggingface.co/datasets/Anthropic/EconomicIndex`, re-run all three ingest
+scripts (each finds the latest release itself), then commit `data/`:
+
+```
+uv run python scripts/ingest_geo_adoption.py
+uv run python scripts/ingest_occupations.py
+uv run python scripts/ingest_usage_profile.py
+```
