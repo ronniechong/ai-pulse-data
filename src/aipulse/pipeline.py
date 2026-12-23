@@ -4,10 +4,17 @@ from datetime import UTC, date, datetime, timedelta
 
 from aipulse import ai_transparency, commentary_archive, history_rollup, notify, publish, quality
 from aipulse.commentary import generate_commentary
-from aipulse.config import ROLLUP_FILENAMES, SDK_GEO_HISTORY_WINDOW_DAYS, SDK_PACKAGES
+from aipulse.config import (
+    PACKAGE_DOWNLOADS,
+    PACKAGE_DOWNLOADS_WINDOW_DAYS,
+    RANKINGS_HISTORY_FLOOR,
+    ROLLUP_FILENAMES,
+    SDK_GEO_HISTORY_WINDOW_DAYS,
+    SDK_PACKAGES,
+)
 from aipulse.errors import SourceFetchError
 from aipulse.facts import compute_facts
-from aipulse.fetchers import clickpy, huggingface, openrouter
+from aipulse.fetchers import clickpy, huggingface, openrouter, package_downloads
 from aipulse.geo_regions import compute_geo_regions
 from aipulse.sdk_geo_trend import compute_sdk_geo_trend
 from aipulse.transform import (
@@ -130,6 +137,50 @@ def run_sdk_geo_history_rollup(today_str: str) -> dict:
             tags="warning",
         )
         return {"status": "degraded", "last_success": last_success, "path": path, "error": str(e)}
+
+
+def run_package_downloads_rollup(today_str: str) -> dict:
+    """Extends package-downloads-history.json with daily npm + PyPI totals
+    for PACKAGE_DOWNLOADS. Seeds itself: with no history yet, npm is fetched
+    from RANKINGS_HISTORY_FLOOR (pypistats only ever serves ~180 days).
+    Each ecosystem is independent; whichever succeeds is merged, and the
+    step is degraded if either fails."""
+    path = f"data/latest/{ROLLUP_FILENAMES['package_downloads']}"
+    existing = history_rollup.load_rollup("package_downloads")["rows"]
+    end = date.today() - timedelta(days=1)
+    if existing:
+        start = end - timedelta(days=PACKAGE_DOWNLOADS_WINDOW_DAYS - 1)
+    else:
+        start = date.fromisoformat(RANKINGS_HISTORY_FLOOR)
+
+    new_rows: list[dict] = []
+    errors: list[str] = []
+    for ecosystem, fetch in (("npm", package_downloads.fetch_npm), ("pypi", package_downloads.fetch_pypi)):
+        try:
+            rows = fetch(start, end)
+            if not rows:
+                raise SourceFetchError(f"{ecosystem}: no rows returned")
+            new_rows.extend(rows)
+        except SourceFetchError as e:
+            errors.append(f"{ecosystem}: {e}")
+
+    if new_rows:
+        merged = history_rollup.merge_package_download_rows(existing, new_rows, source="pipeline")
+        packages = [
+            {"ecosystem": eco, "package": pkg, "label": label, "category": category}
+            for (eco, pkg), (label, category) in PACKAGE_DOWNLOADS.items()
+        ]
+        history_rollup.save_rollup("package_downloads", merged, extra={"packages": packages})
+
+    if not errors:
+        print("[package_downloads] published ok")
+        return {"status": "ok", "last_success": today_str, "path": path}
+
+    error = "; ".join(errors)
+    prior_entry = publish.load_manifest().get("sources", {}).get("package_downloads", {})
+    print(f"[package_downloads] DEGRADED: {error}", file=sys.stderr)
+    notify.notify(title="AI Pulse: package_downloads degraded", message=error, priority="high", tags="warning")
+    return {"status": "degraded", "last_success": prior_entry.get("last_success"), "path": path, "error": error}
 
 
 def run_sdk_geo_trend(today_str: str) -> dict:
@@ -282,6 +333,7 @@ def main() -> None:
     statuses["rankings_history"] = run_rankings_history_rollup(today_str)
     statuses["sdk_geo_history"] = run_sdk_geo_history_rollup(today_str)
     statuses["sdk_geo_trend"] = run_sdk_geo_trend(today_str)
+    statuses["package_downloads"] = run_package_downloads_rollup(today_str)
     statuses["geo_regions"] = run_geo_regions(today_str)
     statuses["facts"] = run_facts_and_commentary(today_str, statuses["rankings"], statuses["rankings_history"])
     statuses["commentary_archive"] = run_commentary_archive(today_str)

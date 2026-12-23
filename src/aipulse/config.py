@@ -56,6 +56,8 @@ SPEND_CAP_USD_PER_MONTH = 2.0
 ROLLUP_FILENAMES = {
     "rankings": "rankings-history.json",
     "rankings_daily_totals": "rankings-totals-history.json",
+    # ~20 rows/day, small enough to stay one file and be served as-is.
+    "package_downloads": "package-downloads-history.json",
 }
 
 # Trailing window (days) re-fetched from ClickPy into sdk-geo-history on every
@@ -94,6 +96,38 @@ SDK_PACKAGES = {
     "ollama": "Ollama",
     "mistralai": "Mistral AI",
 }
+
+# Ecosystem-wide package download tracking (daily totals, no country split):
+# (ecosystem, package) -> (label, category). Wider than SDK_PACKAGES, which
+# stays the provider-SDK set behind the per-country panels. npm via
+# api.npmjs.org (no key, up to 18 months per request), PyPI via pypistats.org
+# (no key, trailing ~180 days only, independent of ClickPy).
+PACKAGE_DOWNLOADS = {
+    ("npm", "openai"): ("OpenAI", "provider-sdk"),
+    ("npm", "@anthropic-ai/sdk"): ("Anthropic", "provider-sdk"),
+    ("npm", "@google/genai"): ("Google", "provider-sdk"),
+    ("npm", "@mistralai/mistralai"): ("Mistral AI", "provider-sdk"),
+    ("npm", "ollama"): ("Ollama", "provider-sdk"),
+    ("npm", "ai"): ("Vercel AI SDK", "framework"),
+    ("npm", "langchain"): ("LangChain", "framework"),
+    ("npm", "@modelcontextprotocol/sdk"): ("MCP", "protocol"),
+    ("pypi", "openai"): ("OpenAI", "provider-sdk"),
+    ("pypi", "anthropic"): ("Anthropic", "provider-sdk"),
+    ("pypi", "google-genai"): ("Google", "provider-sdk"),
+    ("pypi", "google-generativeai"): ("Google (legacy SDK)", "provider-sdk"),
+    ("pypi", "mistralai"): ("Mistral AI", "provider-sdk"),
+    ("pypi", "ollama"): ("Ollama", "provider-sdk"),
+    ("pypi", "langchain"): ("LangChain", "framework"),
+    ("pypi", "llama-index"): ("LlamaIndex", "framework"),
+    ("pypi", "litellm"): ("LiteLLM", "framework"),
+    ("pypi", "mcp"): ("MCP", "protocol"),
+    ("pypi", "transformers"): ("Transformers", "runtime"),
+    ("pypi", "vllm"): ("vLLM", "runtime"),
+}
+NPM_DOWNLOADS_URL = "https://api.npmjs.org/downloads/range"
+PYPISTATS_URL = "https://pypistats.org/api/packages"
+NPM_MAX_WINDOW_DAYS = 540  # API caps a range at 18 months
+PACKAGE_DOWNLOADS_WINDOW_DAYS = 30
 
 # Row-count sanity bands: source -> (min_rows, max_rows)
 QUALITY_ROW_BOUNDS = {

@@ -94,12 +94,13 @@ def load_rollup(source_key: str) -> dict:
     return json.loads(path.read_text())
 
 
-def save_rollup(source_key: str, rows: list[dict]) -> None:
+def save_rollup(source_key: str, rows: list[dict], extra: dict | None = None) -> None:
+    """`extra` adds top-level keys (e.g. package metadata) beside the rows."""
     if source_key == "sdk_geo":
         _save_sdk_geo(rows)
         return
     LATEST_DIR.mkdir(parents=True, exist_ok=True)
-    payload = {"generated_at": datetime.now(UTC).isoformat(), "rows": rows}
+    payload = {"generated_at": datetime.now(UTC).isoformat(), **(extra or {}), "rows": rows}
     _rollup_path(source_key).write_text(json.dumps(payload, indent=2, sort_keys=False) + "\n")
 
 
@@ -176,6 +177,19 @@ def merge_sdk_geo_rows(existing_rows: list[dict], new_rows: list[dict], source: 
         row["source"] = source
         merged[(row["date"], row["package"], row["country_code"])] = row
     return sorted(merged.values(), key=lambda r: (r["date"], r["package"], -r["downloads"]))
+
+
+def merge_package_download_rows(existing_rows: list[dict], new_rows: list[dict], source: str) -> list[dict]:
+    """Daily totals keyed by (date, ecosystem, package). Newer fetches win,
+    same self-healing pattern as the other rollups (npm and PyPI both revise
+    recent days)."""
+    merged: dict[tuple[str, str, str], dict] = {
+        (r["date"], r["ecosystem"], r["package"]): r for r in existing_rows
+    }
+    for row in new_rows:
+        row = {**row, "source": source}
+        merged[(row["date"], row["ecosystem"], row["package"])] = row
+    return sorted(merged.values(), key=lambda r: (r["date"], r["ecosystem"], r["package"]))
 
 
 def rollup_to_history(source_key: str) -> list[tuple[str, dict]]:

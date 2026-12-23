@@ -62,6 +62,18 @@ and spend-ledger figures have no external dependency to fail open against —
 if either raised, that would be a genuine code bug surfacing in the daily
 run, not a degraded source.
 
+## Package downloads — per-ecosystem fail-open
+
+`package-downloads-history.json` (daily npm + PyPI totals for the
+`PACKAGE_DOWNLOADS` set in `config.py`) has no row-count gate. npm and PyPI
+are fetched independently: an ecosystem that errors or returns no rows marks
+the step degraded, while the other ecosystem's rows are still merged. A
+payload missing its expected list (`downloads` / `data`) is rejected as an
+error, never stored. npm reports days it hasn't published yet as `0`, so
+trailing zero days are dropped and picked up by the next run's 30-day
+window. Leading zeros (a package that didn't exist yet) are kept as npm
+reports them.
+
 ## Attribution requirements
 
 - **OpenRouter** (`rankings.json`, `apps.json`): must be cited as
@@ -74,6 +86,8 @@ run, not a degraded source.
 - **Hugging Face Hub** (`hf-trending.json`) and **ClickPy/PyPI**
   (`sdk-geo.json`): no formal citation requirement found, but both are noted
   with a `source` field on their payloads for transparency.
+- **npm** (`api.npmjs.org`) and **pypistats.org**
+  (`package-downloads-history.json`): no formal citation requirement found.
 
 ## Known metric caveats
 
@@ -85,6 +99,10 @@ run, not a degraded source.
   pulls only.
 - PyPI SDK install counts (`sdk-geo.json`) can be inflated by CI/CD
   reinstalls — not a clean proxy for active usage.
+- Package downloads are installs, not usage, and are inflated by CI/CD the
+  same way. npm and PyPI counts aren't comparable (different clients and
+  caching). PyPI history only starts ~180 days back (pypistats' limit); npm
+  goes back to 2025-01-01.
 - `geo-adoption.json` uses ISO 3166-1 **alpha-3** country codes (e.g. `USA`);
   `sdk-geo.json` uses ISO 3166-1 **alpha-2** (e.g. `US`) because that's what
   each upstream source returns natively. Any cross-referencing between the
