@@ -14,11 +14,14 @@ from aipulse.config import (
     VERCEL_HISTORY_FLOOR,
     VERCEL_WINDOW_DAYS,
 )
+from aipulse.contract import compute_contract
 from aipulse.errors import SourceFetchError
 from aipulse.facts import compute_facts
 from aipulse.fetchers import clickpy, huggingface, openrouter, package_downloads, vercel_gateway
 from aipulse.geo_regions import compute_geo_regions
 from aipulse.identity import compute_model_identity, compute_providers, describe_gateway_models
+from aipulse.listing_history import update_listing_history
+from aipulse.metrics import compute_registry
 from aipulse.sdk_geo_trend import compute_sdk_geo_trend
 from aipulse.transform import (
     transform_apps,
@@ -296,6 +299,64 @@ def run_identity(today_str: str) -> dict[str, dict]:
         }
 
 
+def _run_derived(source_key: str, path: str, build: Callable[[], None], today_str: str) -> dict:
+    """Runs a step that only reshapes data already on disk. A failure is a
+    bug here or an input that changed shape; the last good files stay."""
+    try:
+        build()
+        print(f"[{source_key}] published ok")
+        return {"status": "ok", "last_success": today_str, "path": path}
+    except Exception as e:  # noqa: BLE001 - derived data, must never take down the pipeline
+        prior_entry = publish.load_manifest().get("sources", {}).get(source_key, {})
+        print(f"[{source_key}] DEGRADED: {e!r}", file=sys.stderr)
+        return {"status": "degraded", "last_success": prior_entry.get("last_success"), "path": path, "error": repr(e)}
+
+
+def run_listing_history(today_str: str) -> dict:
+    def build() -> None:
+        previous = publish.load_series("model.listing")
+        snapshots = publish.dated_snapshots("models", since=(previous or {}).get("end") or "")
+        if not previous and not snapshots:
+            raise ValueError("no model catalog snapshots to build from")
+        publish.write_series("model.listing", update_listing_history(previous, snapshots))
+
+    return _run_derived("model_listing_history", "data/series/model.listing.json", build, today_str)
+
+
+def run_contract(today_str: str) -> dict:
+    """Publishes data/series/, current.json and metrics.json. Everything is
+    computed before the first write, so the files always agree."""
+
+    def build() -> None:
+        def rows(key: str) -> list[dict]:
+            return history_rollup.load_rollup(key)["rows"]
+
+        generated_at = datetime.now(UTC).isoformat()
+        series, current = compute_contract(
+            rankings=rows("rankings"),
+            totals=rows("rankings_daily_totals"),
+            model_identity=publish.load_previous("model_identity"),
+            providers=publish.load_previous("providers"),
+            catalog=publish.load_previous("models")["models"],
+            listings=publish.load_series("model.listing"),
+            gateway_labs=rows("gateway_labs"),
+            gateway_models=rows("gateway_models"),
+            downloads=rows("package_downloads"),
+            region_trend=publish.load_previous("sdk_geo_trend"),
+            poll=publish.load_previous("ai_usage_poll"),
+            adoption=publish.load_previous("geo_adoption"),
+            usage=publish.load_previous("usage_profile"),
+            sdk_geo=publish.load_previous("sdk_geo"),
+            generated_at=generated_at,
+        )
+        for metric, packed in series.items():
+            publish.write_series(metric, packed)
+        publish.write_latest("current", current)
+        publish.write_latest("metrics", compute_registry(generated_at))
+
+    return _run_derived("current", f"data/latest/{publish.SOURCE_FILENAMES['current']}", build, today_str)
+
+
 def run_facts_and_commentary(today_str: str, rankings_status: dict, rollup_status: dict) -> dict:
     """Deterministic facts diff + LLM (or template) narration. Never raises —
     any failure here degrades this step alone, never the whole pipeline.
@@ -410,6 +471,8 @@ def main() -> None:
     statuses["gateway_labs"] = run_gateway_rollup("gateway_labs", vercel_gateway.fetch_labs, today_str)
     statuses["gateway_models"] = run_gateway_rollup("gateway_models", vercel_gateway.fetch_models, today_str)
     statuses.update(run_identity(today_str))
+    statuses["model_listing_history"] = run_listing_history(today_str)
+    statuses["current"] = run_contract(today_str)
     statuses["facts"] = run_facts_and_commentary(today_str, statuses["rankings"], statuses["rankings_history"])
     statuses["commentary_archive"] = run_commentary_archive(today_str)
     statuses["ai_transparency"] = run_ai_transparency(today_str)

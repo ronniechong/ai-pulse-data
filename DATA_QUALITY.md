@@ -79,6 +79,23 @@ shares for a provider add up to more than its lab share (by up to 16 points of
 spend). Both files store what Vercel published; do not combine or compare them
 before 2026-01-25.
 
+## Client files — derived, all or nothing
+
+`current.json`, `metrics.json` and `data/series/` are recomputed from the
+rollups on every run (`contract.py`, `metrics.py`). They are computed in full
+before the first write, so they always agree; on failure the last good set
+stays. `metrics.json` is the list of every metric with its unit, source and
+caveat, and says which file to load.
+
+- `null` means "not reported" and is never replaced with zero.
+- Changes are not precomputed. `current.json` gives the earlier values, so a
+  change in a share is always read as percentage points.
+- When a provider has two SDKs, a day is left out until both have reported.
+- An average list price is left out when under 80% of the tokens are priced.
+- `data/series/model.listing.json` stores price and benchmark changes only. It
+  is built from the dated `models.json` snapshots and resumes from the last day
+  it holds, so keep any snapshot that it has not read yet.
+
 ## AI-transparency panel — no row-count gate
 
 `ai-transparency.json` is derived, not fetched (same category as

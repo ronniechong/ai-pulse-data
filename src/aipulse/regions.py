@@ -125,6 +125,21 @@ _ALPHA3_TO_REGION: dict[str, str] = {
 }
 
 
+# Countries and territories in no region bucket (see module docstring) that
+# still need one code across sources.
+_UNBUCKETED_ALPHA3 = {
+    "AU": "AUS", "NZ": "NZL", "PG": "PNG", "FJ": "FJI", "SB": "SLB", "VU": "VUT", "NC": "NCL", "PF": "PYF",
+    "WS": "WSM", "TO": "TON", "KI": "KIR", "TV": "TUV", "NR": "NRU", "PW": "PLW", "FM": "FSM", "MH": "MHL",
+    "GU": "GUM", "MP": "MNP", "AS": "ASM", "CK": "COK", "WF": "WLF", "PM": "SPM",
+}
+
+
+def to_alpha3(alpha2: str) -> str | None:
+    """Alpha-3 code for an alpha-2 one, or None for codes that are not a
+    country (such as "EU") or have no resident population."""
+    return _ALPHA2_TO_ALPHA3.get(alpha2) or _UNBUCKETED_ALPHA3.get(alpha2)
+
+
 def region_of(country_code: str) -> str | None:
     """Region for an alpha-2 or alpha-3 country code, or None if the code
     isn't classified (Oceania/Pacific, non-country aggregates like 'EU',
