@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:29:37.797226+00:00",
+  "generated_at": "2026-12-24T06:53:54.983991+00:00",
   "source": "OpenRouter (openrouter.ai/models); benchmarks: Artificial Analysis via OpenRouter",
   "models": [
     {
@@ -183,8 +183,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.448,
-      "price_completion_per_m": 1.357,
+      "price_prompt_per_m": 0.5,
+      "price_completion_per_m": 1.33,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -452,31 +452,6 @@
       }
     },
     {
-      "id": "anthropic/claude-fable-5:batch",
-      "canonical_slug": "anthropic/claude-5-fable-20260609",
-      "name": "Anthropic: Claude Fable 5 (batch)",
-      "provider": "anthropic",
-      "created": "2026-06-09",
-      "context_length": 1000000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 5.0,
-      "price_completion_per_m": 25.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "anthropic/claude-haiku-4.5",
       "canonical_slug": "anthropic/claude-4.5-haiku-20251001",
       "name": "Anthropic: Claude Haiku 4.5",
@@ -496,31 +471,6 @@
       ],
       "price_prompt_per_m": 1.0,
       "price_completion_per_m": 5.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "anthropic/claude-haiku-4.5:batch",
-      "canonical_slug": "anthropic/claude-4.5-haiku-20251001",
-      "name": "Anthropic: Claude Haiku 4.5 (batch)",
-      "provider": "anthropic",
-      "created": "2025-10-15",
-      "context_length": 200000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.5,
-      "price_completion_per_m": 2.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -585,81 +535,6 @@
       }
     },
     {
-      "id": "anthropic/claude-mythos-5",
-      "canonical_slug": "anthropic/claude-mythos-5-20260609",
-      "name": "Anthropic: Claude Mythos 5",
-      "provider": "anthropic",
-      "created": "2026-10-29",
-      "context_length": 1000000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2026-01-01",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 10.0,
-      "price_completion_per_m": 50.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "anthropic/claude-mythos-5.1",
-      "canonical_slug": "anthropic/claude-mythos-5.1-20260901",
-      "name": "Anthropic: Claude Mythos 5.1",
-      "provider": "anthropic",
-      "created": "2026-10-29",
-      "context_length": 1000000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2026-06-01",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 10.0,
-      "price_completion_per_m": 50.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "anthropic/claude-mythos-5.2",
-      "canonical_slug": "anthropic/claude-mythos-5.2-20261109",
-      "name": "Anthropic: Claude Mythos 5.2",
-      "provider": "anthropic",
-      "created": "2026-11-09",
-      "context_length": 1000000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 8.0,
-      "price_completion_per_m": 40.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "anthropic/claude-opus-4.1",
       "canonical_slug": "anthropic/claude-4.1-opus-20250805",
       "name": "Anthropic: Claude Opus 4.1",
@@ -679,31 +554,6 @@
       ],
       "price_prompt_per_m": 15.0,
       "price_completion_per_m": 75.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "anthropic/claude-opus-4.1:batch",
-      "canonical_slug": "anthropic/claude-4.1-opus-20250805",
-      "name": "Anthropic: Claude Opus 4.1 (batch)",
-      "provider": "anthropic",
-      "created": "2025-08-05",
-      "context_length": 200000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2025-01-31",
-      "input_modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 7.5,
-      "price_completion_per_m": 37.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -735,31 +585,6 @@
       "benchmarks": null
     },
     {
-      "id": "anthropic/claude-opus-4.5:batch",
-      "canonical_slug": "anthropic/claude-4.5-opus-20251124",
-      "name": "Anthropic: Claude Opus 4.5 (batch)",
-      "provider": "anthropic",
-      "created": "2025-11-24",
-      "context_length": 200000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 2.5,
-      "price_completion_per_m": 12.5,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "anthropic/claude-opus-4.6",
       "canonical_slug": "anthropic/claude-4.6-opus-20260205",
       "name": "Anthropic: Claude Opus 4.6",
@@ -779,31 +604,6 @@
       ],
       "price_prompt_per_m": 5.0,
       "price_completion_per_m": 25.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "anthropic/claude-opus-4.6:batch",
-      "canonical_slug": "anthropic/claude-4.6-opus-20260205",
-      "name": "Anthropic: Claude Opus 4.6 (batch)",
-      "provider": "anthropic",
-      "created": "2026-02-04",
-      "context_length": 1000000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 2.5,
-      "price_completion_per_m": 12.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -835,31 +635,6 @@
       "benchmarks": null
     },
     {
-      "id": "anthropic/claude-opus-4.7:batch",
-      "canonical_slug": "anthropic/claude-4.7-opus-20260416",
-      "name": "Anthropic: Claude Opus 4.7 (batch)",
-      "provider": "anthropic",
-      "created": "2026-04-16",
-      "context_length": 1000000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 2.5,
-      "price_completion_per_m": 12.5,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "anthropic/claude-opus-4.8",
       "canonical_slug": "anthropic/claude-4.8-opus-20260528",
       "name": "Anthropic: Claude Opus 4.8",
@@ -879,31 +654,6 @@
       ],
       "price_prompt_per_m": 5.0,
       "price_completion_per_m": 25.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "anthropic/claude-opus-4.8:batch",
-      "canonical_slug": "anthropic/claude-4.8-opus-20260528",
-      "name": "Anthropic: Claude Opus 4.8 (batch)",
-      "provider": "anthropic",
-      "created": "2026-05-27",
-      "context_length": 1000000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 2.5,
-      "price_completion_per_m": 12.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1126,31 +876,6 @@
       "benchmarks": null
     },
     {
-      "id": "anthropic/claude-sonnet-4.6:batch",
-      "canonical_slug": "anthropic/claude-4.6-sonnet-20260217",
-      "name": "Anthropic: Claude Sonnet 4.6 (batch)",
-      "provider": "anthropic",
-      "created": "2026-02-17",
-      "context_length": 1000000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 1.5,
-      "price_completion_per_m": 7.5,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "anthropic/claude-sonnet-5",
       "canonical_slug": "anthropic/claude-sonnet-5-20260630",
       "name": "Anthropic: Claude Sonnet 5",
@@ -1290,31 +1015,6 @@
         "coding_index": null,
         "agentic_index": null
       }
-    },
-    {
-      "id": "anthropic/claude-sonnet-5:batch",
-      "canonical_slug": "anthropic/claude-sonnet-5-20260630",
-      "name": "Anthropic: Claude Sonnet 5 (batch)",
-      "provider": "anthropic",
-      "created": "2026-06-30",
-      "context_length": 1000000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 1.0,
-      "price_completion_per_m": 5.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
     },
     {
       "id": "baidu/ernie-5.5-flash-preview",
@@ -1878,8 +1578,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.888188,
-      "price_completion_per_m": 1.5082,
+      "price_prompt_per_m": 0.89,
+      "price_completion_per_m": 1.5016,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1901,8 +1601,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 1.32,
-      "price_completion_per_m": 3.96,
+      "price_prompt_per_m": 0.55,
+      "price_completion_per_m": 2.0,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2005,8 +1705,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.3,
-      "price_completion_per_m": 1.2,
+      "price_prompt_per_m": 0.21,
+      "price_completion_per_m": 1.1,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2033,8 +1733,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.019,
-      "price_completion_per_m": 0.13,
+      "price_prompt_per_m": 0.02,
+      "price_completion_per_m": 0.1,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2061,8 +1761,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.033,
-      "price_completion_per_m": 0.127,
+      "price_prompt_per_m": 0.035,
+      "price_completion_per_m": 0.133,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2089,8 +1789,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.55,
-      "price_completion_per_m": 1.4,
+      "price_prompt_per_m": 0.21,
+      "price_completion_per_m": 1.1,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2853,8 +2553,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.825,
-      "price_completion_per_m": 4.125,
+      "price_prompt_per_m": 0.75,
+      "price_completion_per_m": 3.75,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3429,8 +3129,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.04,
-      "price_completion_per_m": 0.05,
+      "price_prompt_per_m": 0.05,
+      "price_completion_per_m": 0.1,
       "free": false,
       "reasoning": false,
       "tools": false,
@@ -3869,8 +3569,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 3.2,
-      "price_completion_per_m": 17.6,
+      "price_prompt_per_m": 4.0,
+      "price_completion_per_m": 22.0,
       "free": false,
       "reasoning": false,
       "tools": false,
@@ -4090,7 +3790,7 @@
       "name": "Meta: Llama 4 Scout",
       "provider": "meta-llama",
       "created": "2025-04-05",
-      "context_length": 1310720,
+      "context_length": 327680,
       "is_open_weight": true,
       "hugging_face_id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
       "knowledge_cutoff": "2024-08-31",
@@ -4745,8 +4445,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.084,
-      "price_completion_per_m": 0.24,
+      "price_prompt_per_m": 0.105,
+      "price_completion_per_m": 0.3,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -4773,8 +4473,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.042,
-      "price_completion_per_m": 0.12,
+      "price_prompt_per_m": 0.0525,
+      "price_completion_per_m": 0.15,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -5726,31 +5426,6 @@
       "benchmarks": null
     },
     {
-      "id": "openai/gpt-4.1-mini:batch",
-      "canonical_slug": "openai/gpt-4.1-mini-2025-04-14",
-      "name": "OpenAI: GPT-4.1 Mini (batch)",
-      "provider": "openai",
-      "created": "2025-04-14",
-      "context_length": 1047576,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2024-06-30",
-      "input_modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.2,
-      "price_completion_per_m": 0.8,
-      "free": false,
-      "reasoning": false,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "openai/gpt-4.1-nano",
       "canonical_slug": "openai/gpt-4.1-nano-2025-04-14",
       "name": "OpenAI: GPT-4.1 Nano",
@@ -5770,31 +5445,6 @@
       ],
       "price_prompt_per_m": 0.1,
       "price_completion_per_m": 0.4,
-      "free": false,
-      "reasoning": false,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-4.1:batch",
-      "canonical_slug": "openai/gpt-4.1-2025-04-14",
-      "name": "OpenAI: GPT-4.1 (batch)",
-      "provider": "openai",
-      "created": "2025-04-14",
-      "context_length": 1047576,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2024-06-30",
-      "input_modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 1.0,
-      "price_completion_per_m": 4.0,
       "free": false,
       "reasoning": false,
       "tools": true,
@@ -5945,56 +5595,6 @@
       ],
       "price_prompt_per_m": 0.15,
       "price_completion_per_m": 0.6,
-      "free": false,
-      "reasoning": false,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-4o-mini:batch",
-      "canonical_slug": "openai/gpt-4o-mini",
-      "name": "OpenAI: GPT-4o-mini (batch)",
-      "provider": "openai",
-      "created": "2024-07-18",
-      "context_length": 128000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2023-10-31",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.075,
-      "price_completion_per_m": 0.3,
-      "free": false,
-      "reasoning": false,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-4o:batch",
-      "canonical_slug": "openai/gpt-4o",
-      "name": "OpenAI: GPT-4o (batch)",
-      "provider": "openai",
-      "created": "2024-05-13",
-      "context_length": 128000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2023-10-31",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 1.25,
-      "price_completion_per_m": 5.0,
       "free": false,
       "reasoning": false,
       "tools": true,
@@ -6173,31 +5773,6 @@
       "benchmarks": null
     },
     {
-      "id": "openai/gpt-5.1:batch",
-      "canonical_slug": "openai/gpt-5.1-20251113",
-      "name": "OpenAI: GPT-5.1 (batch)",
-      "provider": "openai",
-      "created": "2025-11-13",
-      "context_length": 400000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.625,
-      "price_completion_per_m": 5.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "openai/gpt-5.2",
       "canonical_slug": "openai/gpt-5.2-20251211",
       "name": "OpenAI: GPT-5.2",
@@ -6219,31 +5794,6 @@
       "price_completion_per_m": 14.0,
       "free": false,
       "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-5.2-chat",
-      "canonical_slug": "openai/gpt-5.2-chat-20251211",
-      "name": "OpenAI: GPT-5.2 Chat",
-      "provider": "openai",
-      "created": "2025-12-10",
-      "context_length": 128000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 1.75,
-      "price_completion_per_m": 14.0,
-      "free": false,
-      "reasoning": false,
       "tools": true,
       "benchmarks": null
     },
@@ -6291,56 +5841,6 @@
       ],
       "price_prompt_per_m": 21.0,
       "price_completion_per_m": 168.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-5.2-pro:batch",
-      "canonical_slug": "openai/gpt-5.2-pro-20251211",
-      "name": "OpenAI: GPT-5.2 Pro (batch)",
-      "provider": "openai",
-      "created": "2025-12-10",
-      "context_length": 400000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 10.5,
-      "price_completion_per_m": 84.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-5.2:batch",
-      "canonical_slug": "openai/gpt-5.2-20251211",
-      "name": "OpenAI: GPT-5.2 (batch)",
-      "provider": "openai",
-      "created": "2025-12-10",
-      "context_length": 400000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.875,
-      "price_completion_per_m": 7.0,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -6448,31 +5948,6 @@
       "benchmarks": null
     },
     {
-      "id": "openai/gpt-5.4-mini:batch",
-      "canonical_slug": "openai/gpt-5.4-mini-20260317",
-      "name": "OpenAI: GPT-5.4 Mini (batch)",
-      "provider": "openai",
-      "created": "2026-03-17",
-      "context_length": 400000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2025-08-31",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.375,
-      "price_completion_per_m": 2.25,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "openai/gpt-5.4-nano",
       "canonical_slug": "openai/gpt-5.4-nano-20260317",
       "name": "OpenAI: GPT-5.4 Nano",
@@ -6498,31 +5973,6 @@
       "benchmarks": null
     },
     {
-      "id": "openai/gpt-5.4-nano:batch",
-      "canonical_slug": "openai/gpt-5.4-nano-20260317",
-      "name": "OpenAI: GPT-5.4 Nano (batch)",
-      "provider": "openai",
-      "created": "2026-03-17",
-      "context_length": 400000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2025-08-31",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.1,
-      "price_completion_per_m": 0.625,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "openai/gpt-5.4-pro",
       "canonical_slug": "openai/gpt-5.4-pro-20260305",
       "name": "OpenAI: GPT-5.4 Pro",
@@ -6542,56 +5992,6 @@
       ],
       "price_prompt_per_m": 30.0,
       "price_completion_per_m": 180.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-5.4-pro:batch",
-      "canonical_slug": "openai/gpt-5.4-pro-20260305",
-      "name": "OpenAI: GPT-5.4 Pro (batch)",
-      "provider": "openai",
-      "created": "2026-03-05",
-      "context_length": 1050000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 15.0,
-      "price_completion_per_m": 90.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-5.4:batch",
-      "canonical_slug": "openai/gpt-5.4-20260305",
-      "name": "OpenAI: GPT-5.4 (batch)",
-      "provider": "openai",
-      "created": "2026-03-05",
-      "context_length": 1050000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 1.25,
-      "price_completion_per_m": 7.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -6642,80 +6042,6 @@
       ],
       "price_prompt_per_m": 30.0,
       "price_completion_per_m": 180.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-5.5-pro:batch",
-      "canonical_slug": "openai/gpt-5.5-pro-20260423",
-      "name": "OpenAI: GPT-5.5 Pro (batch)",
-      "provider": "openai",
-      "created": "2026-04-24",
-      "context_length": 1050000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2025-12-01",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 15.0,
-      "price_completion_per_m": 90.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-5.5:batch",
-      "canonical_slug": "openai/gpt-5.5-20260423",
-      "name": "OpenAI: GPT-5.5 (batch)",
-      "provider": "openai",
-      "created": "2026-04-24",
-      "context_length": 1050000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2025-12-01",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 2.5,
-      "price_completion_per_m": 15.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-5.6-cyber",
-      "canonical_slug": "openai/gpt-5.6-cyber-20260807",
-      "name": "OpenAI: GPT-5.6 Cyber",
-      "provider": "openai",
-      "created": "2026-10-29",
-      "context_length": 400000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2026-02-16",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 12.5,
-      "price_completion_per_m": 75.0,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -6839,8 +6165,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 5.5,
-      "price_completion_per_m": 33.0,
+      "price_prompt_per_m": 5.0,
+      "price_completion_per_m": 30.0,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -7638,29 +6964,6 @@
       "benchmarks": null
     },
     {
-      "id": "openai/gpt-6.2-cyber",
-      "canonical_slug": "openai/gpt-6.2-cyber-20261221",
-      "name": "OpenAI: GPT-6.2 Cyber",
-      "provider": "openai",
-      "created": "2026-12-21",
-      "context_length": 1050000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 40.0,
-      "price_completion_per_m": 200.0,
-      "free": false,
-      "reasoning": true,
-      "tools": false,
-      "benchmarks": null
-    },
-    {
       "id": "openai/gpt-6.2-sol",
       "canonical_slug": "openai/gpt-6.2-sol-20261117",
       "name": "OpenAI: GPT-6.2 Sol",
@@ -8100,29 +7403,6 @@
       "free": false,
       "reasoning": true,
       "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "openrouter/bodybuilder",
-      "canonical_slug": "openrouter/bodybuilder",
-      "name": "Body Builder (beta)",
-      "provider": "openrouter",
-      "created": "2025-12-05",
-      "context_length": 128000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": null,
-      "price_completion_per_m": null,
-      "free": false,
-      "reasoning": false,
-      "tools": false,
       "benchmarks": null
     },
     {
@@ -8995,7 +8275,7 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.15,
+      "price_prompt_per_m": 0.14,
       "price_completion_per_m": 1.0,
       "free": false,
       "reasoning": true,
@@ -9954,31 +9234,6 @@
       "benchmarks": null
     },
     {
-      "id": "sakana/sakana-namazu",
-      "canonical_slug": "sakana/namazu-20260811",
-      "name": "Sakana: Sakana Namazu",
-      "provider": "sakana",
-      "created": "2026-08-11",
-      "context_length": 262144,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 1.9,
-      "price_completion_per_m": 6.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "canonical_slug": "sao10k/l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
@@ -10049,6 +9304,29 @@
       "free": false,
       "reasoning": false,
       "tools": false,
+      "benchmarks": null
+    },
+    {
+      "id": "scaledown/toolcall-fast",
+      "canonical_slug": "scaledown/toolcall-fast-20261215",
+      "name": "ScaleDown: Toolcall Fast",
+      "provider": "scaledown",
+      "created": "2026-12-15",
+      "context_length": 100000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "knowledge_cutoff": null,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.04,
+      "price_completion_per_m": 0.0,
+      "free": false,
+      "reasoning": false,
+      "tools": true,
       "benchmarks": null
     },
     {
@@ -10271,8 +9549,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.07,
-      "price_completion_per_m": 0.281,
+      "price_prompt_per_m": 0.035,
+      "price_completion_per_m": 0.1405,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -10281,6 +9559,30 @@
         "coding_index": null,
         "agentic_index": null
       }
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "canonical_slug": "tencent/hy4.1-flash-20261224",
+      "name": "Tencent: Hy4.1 flash",
+      "provider": "tencent",
+      "created": "2026-12-24",
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "hugging_face_id": "tencent/Hy4.1-flash",
+      "knowledge_cutoff": null,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.035,
+      "price_completion_per_m": 0.1405,
+      "free": false,
+      "reasoning": true,
+      "tools": true,
+      "benchmarks": null
     },
     {
       "id": "thedrummer/cydonia-24b-v4.1",
@@ -10393,8 +9695,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.06,
-      "price_completion_per_m": 0.24,
+      "price_prompt_per_m": 0.02475,
+      "price_completion_per_m": 0.099,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -10614,29 +9916,6 @@
         "coding_index": null,
         "agentic_index": null
       }
-    },
-    {
-      "id": "upstage/solar-pro-4-contributor",
-      "canonical_slug": "upstage/solar-pro-4-contributor-20261125",
-      "name": "Upstage: Solar Pro 4 Contributor",
-      "provider": "upstage",
-      "created": "2026-11-24",
-      "context_length": 524288,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.09,
-      "price_completion_per_m": 0.36,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
     },
     {
       "id": "upstage/solar-pro4",
@@ -11657,8 +10936,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.019,
-      "price_completion_per_m": 0.13,
+      "price_prompt_per_m": 0.02,
+      "price_completion_per_m": 0.1,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -11681,8 +10960,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.55,
-      "price_completion_per_m": 1.4,
+      "price_prompt_per_m": 0.21,
+      "price_completion_per_m": 1.1,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -11704,8 +10983,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 1.32,
-      "price_completion_per_m": 3.96,
+      "price_prompt_per_m": 0.55,
+      "price_completion_per_m": 2.0,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -12116,30 +11395,6 @@
       "free": true,
       "reasoning": true,
       "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "~unbiased/pareto-latest",
-      "canonical_slug": "~unbiased/pareto-latest",
-      "name": "Pareto Latest",
-      "provider": "unbiased",
-      "created": "2026-10-13",
-      "context_length": 262144,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": null,
-      "price_completion_per_m": null,
-      "free": false,
-      "reasoning": false,
-      "tools": false,
       "benchmarks": null
     },
     {

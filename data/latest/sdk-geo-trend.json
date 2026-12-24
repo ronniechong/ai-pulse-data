@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T06:43:49.365668+00:00",
-  "source": "derived from sdk-geo-history.json rollup via the static country-to-region crosswalk",
+  "generated_at": "2026-12-24T06:54:02.985093+00:00",
+  "source": "derived from the data/history/sdk-geo/ rollup via the static country-to-region crosswalk",
   "regions": [
     "North America",
     "Europe",
@@ -176383,6 +176383,566 @@
       "package": "openai",
       "provider": "OpenAI",
       "downloads": 356645
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Africa",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 9173
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Africa",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 145
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Africa",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 156
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Africa",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 1238
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Africa",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 38587
+    },
+    {
+      "date": "2026-12-22",
+      "region": "East Asia",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 298620
+    },
+    {
+      "date": "2026-12-22",
+      "region": "East Asia",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 8049
+    },
+    {
+      "date": "2026-12-22",
+      "region": "East Asia",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 10564
+    },
+    {
+      "date": "2026-12-22",
+      "region": "East Asia",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 88476
+    },
+    {
+      "date": "2026-12-22",
+      "region": "East Asia",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 712765
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Europe",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 1092179
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Europe",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 22966
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Europe",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 156300
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Europe",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 62708
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Europe",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 2512048
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Latin America",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 59297
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Latin America",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 1379
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Latin America",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 1008
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Latin America",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 3031
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Latin America",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 86220
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Middle East",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 37754
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Middle East",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 981
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Middle East",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 1517
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Middle East",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 2219
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Middle East",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 67765
+    },
+    {
+      "date": "2026-12-22",
+      "region": "North America",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 7820558
+    },
+    {
+      "date": "2026-12-22",
+      "region": "North America",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 249124
+    },
+    {
+      "date": "2026-12-22",
+      "region": "North America",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 388426
+    },
+    {
+      "date": "2026-12-22",
+      "region": "North America",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 306987
+    },
+    {
+      "date": "2026-12-22",
+      "region": "North America",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 11693327
+    },
+    {
+      "date": "2026-12-22",
+      "region": "SE Asia",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 159423
+    },
+    {
+      "date": "2026-12-22",
+      "region": "SE Asia",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 11589
+    },
+    {
+      "date": "2026-12-22",
+      "region": "SE Asia",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 4561
+    },
+    {
+      "date": "2026-12-22",
+      "region": "SE Asia",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 9571
+    },
+    {
+      "date": "2026-12-22",
+      "region": "SE Asia",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 664910
+    },
+    {
+      "date": "2026-12-22",
+      "region": "South Asia",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 75501
+    },
+    {
+      "date": "2026-12-22",
+      "region": "South Asia",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 7413
+    },
+    {
+      "date": "2026-12-22",
+      "region": "South Asia",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 3192
+    },
+    {
+      "date": "2026-12-22",
+      "region": "South Asia",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 7621
+    },
+    {
+      "date": "2026-12-22",
+      "region": "South Asia",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 412496
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Africa",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 11732
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Africa",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 275
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Africa",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 265
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Africa",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 1847
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Africa",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 73098
+    },
+    {
+      "date": "2026-12-23",
+      "region": "East Asia",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 324656
+    },
+    {
+      "date": "2026-12-23",
+      "region": "East Asia",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 7007
+    },
+    {
+      "date": "2026-12-23",
+      "region": "East Asia",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 9939
+    },
+    {
+      "date": "2026-12-23",
+      "region": "East Asia",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 98701
+    },
+    {
+      "date": "2026-12-23",
+      "region": "East Asia",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 891469
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Europe",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 1089384
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Europe",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 26375
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Europe",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 142304
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Europe",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 56713
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Europe",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 2753404
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Latin America",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 56733
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Latin America",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 1405
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Latin America",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 783
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Latin America",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 2840
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Latin America",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 89354
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Middle East",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 39847
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Middle East",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 966
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Middle East",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 1529
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Middle East",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 2259
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Middle East",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 84210
+    },
+    {
+      "date": "2026-12-23",
+      "region": "North America",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 7666680
+    },
+    {
+      "date": "2026-12-23",
+      "region": "North America",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 242011
+    },
+    {
+      "date": "2026-12-23",
+      "region": "North America",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 356486
+    },
+    {
+      "date": "2026-12-23",
+      "region": "North America",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 332770
+    },
+    {
+      "date": "2026-12-23",
+      "region": "North America",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 11431546
+    },
+    {
+      "date": "2026-12-23",
+      "region": "SE Asia",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 150138
+    },
+    {
+      "date": "2026-12-23",
+      "region": "SE Asia",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 12146
+    },
+    {
+      "date": "2026-12-23",
+      "region": "SE Asia",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 4833
+    },
+    {
+      "date": "2026-12-23",
+      "region": "SE Asia",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 9507
+    },
+    {
+      "date": "2026-12-23",
+      "region": "SE Asia",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 597135
+    },
+    {
+      "date": "2026-12-23",
+      "region": "South Asia",
+      "package": "anthropic",
+      "provider": "Anthropic",
+      "downloads": 78458
+    },
+    {
+      "date": "2026-12-23",
+      "region": "South Asia",
+      "package": "google-generativeai",
+      "provider": "Google",
+      "downloads": 11387
+    },
+    {
+      "date": "2026-12-23",
+      "region": "South Asia",
+      "package": "mistralai",
+      "provider": "Mistral AI",
+      "downloads": 3336
+    },
+    {
+      "date": "2026-12-23",
+      "region": "South Asia",
+      "package": "ollama",
+      "provider": "Ollama",
+      "downloads": 7082
+    },
+    {
+      "date": "2026-12-23",
+      "region": "South Asia",
+      "package": "openai",
+      "provider": "OpenAI",
+      "downloads": 364623
     }
   ]
 }

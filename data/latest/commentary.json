@@ -1,11 +1,13 @@
 {
-  "headline": "DeepSeek swells to 59.9% of tokens while a wave of new models reshuffles the board",
-  "summary": "DeepSeek is the main character again, holding 59.9% of tokens today and up 23.6% over thirty days, and its flash model sits at the top of the leaderboard with 44.4%. The top two providers, DeepSeek and Anthropic, account for 65.3% between them.",
+  "headline": "DeepSeek still holds 56.1% of tokens, but its share slipped 3.7% in a day",
+  "summary": "DeepSeek remains the runaway leader, with its flagship deepseek-v4.1-flash-20261214 still sitting at No. 1 on 38.9% of tokens. Three newcomers arrived at the back of the top 50 (Google, Meta and Amazon), while Perplexity's pplx-decider climbed nine spots to 24th.",
   "highlights": [
-    "minimax/minimax-m4-20261203 took the biggest one-day fall, dropping 21 places to 37th.",
-    "perplexity/pplx-decider-v1.3-20261112:free was the biggest riser, jumping 12 places in a day to 33rd.",
-    "Two Anthropic newcomers arrived: claude-opus-5.6 debuted at 24th and claude-sonnet-5.6 at 39th.",
-    "Amazon's ergo-1.0 fell off the board from 36th, and no records were set today."
+    "DeepSeek's provider share is 56.1% today, down 3.7% from yesterday.",
+    "The top three providers (DeepSeek, OpenAI, Anthropic) hold 67.6% of tokens between them.",
+    "Perplexity's pplx-decider-v1.3 jumped nine places in a day to rank 24, and 26 places over 30 days.",
+    "New entrants: google/gemini-4-carbon at 45, meta/muse-glimmer-1.5 at 47, and amazon/ergo-1.0 at 48.",
+    "Dropping out of the top 50: scaledown/toolcall, qwen/qwen3.6-35b-a3b and thinkingmachines/inkling-2-small.",
+    "Tencent's hy4-flash climbed to 7th today, but it is still down five places over the last 30 days."
   ],
   "tone": "big_day",
   "source": "llm"
