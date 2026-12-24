@@ -1,0 +1,3400 @@
+{
+  "generated_at": "2026-12-24T07:59:24.077416+00:00",
+  "models": [
+    {
+      "model": "alibaba/tongyi-deepresearch-30b-a3b",
+      "provider_id": "alibaba",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "amazon/ergo-1.0-20261201",
+      "provider_id": "amazon",
+      "catalog_id": "amazon/ergo-1.0",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "amazon/nova-lite-v1",
+      "provider_id": "amazon",
+      "catalog_id": "amazon/nova-lite-v1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "amazon/nova-micro-v1",
+      "provider_id": "amazon",
+      "catalog_id": "amazon/nova-micro-v1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "amazon/nova-pro-v1",
+      "provider_id": "amazon",
+      "catalog_id": "amazon/nova-pro-v1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthracite-org/magnum-v4-72b",
+      "provider_id": "anthracite-org",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "anthropic/claude-3-5-haiku",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-5-haiku-20241022",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-5-haiku-20241022:beta",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-5-haiku:beta",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-7-sonnet-20250219",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-7-sonnet-20250219:beta",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-7-sonnet-20250219:thinking",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-haiku",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-opus",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-sonnet",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3-sonnet:beta",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3.5-sonnet",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3.5-sonnet-20240620",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3.5-sonnet-20240620:beta",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-3.5-sonnet:beta",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-4-opus-20250522",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-4-sonnet-20250522",
+      "provider_id": "anthropic",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "anthropic/claude-4.1-opus-20250805",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-opus-4.1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-4.5-haiku-20251001",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-haiku-4.5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-4.5-opus-20251124",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-opus-4.5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-4.5-sonnet-20250929",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-sonnet-4.5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-4.6-opus-20260205",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-opus-4.6",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-4.6-sonnet-20260217",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-sonnet-4.6",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-4.7-opus-20260416",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-opus-4.7",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-4.8-opus-20260528",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-opus-4.8",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-5-fable-20260609",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-fable-5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-fable-5.1-20260831",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-fable-5.1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-fable-5.2-20261109",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-fable-5.2",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5-20261007",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-haiku-5.5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-opus-5-20260723",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-opus-5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-opus-5.5-20260921",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-opus-5.5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-opus-5.6-20261221",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-opus-5.6",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-sonnet-5-20260630",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-sonnet-5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5-20260928",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-sonnet-5.5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.6-20261221",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-sonnet-5.6",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "arcee-ai/trinity-large-preview:free",
+      "provider_id": "arcee-ai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "arcee-ai/trinity-large-thinking",
+      "provider_id": "arcee-ai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "baai/bge-m3-20251117",
+      "provider_id": "baai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "baidu/ernie-5.5-flash-preview-20261110:free",
+      "provider_id": "baidu",
+      "catalog_id": "baidu/ernie-5.5-flash-preview",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-mini-20260224",
+      "provider_id": "bytedance-seed",
+      "catalog_id": "bytedance-seed/seed-2.0-mini",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "cognitivecomputations/dolphin-mixtral-8x22b",
+      "provider_id": "cognitivecomputations",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "cohere/command-r",
+      "provider_id": "cohere",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "cohere/command-r-08-2024",
+      "provider_id": "cohere",
+      "catalog_id": "cohere/command-r-08-2024",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "cohere/command-r-plus-08-2024",
+      "provider_id": "cohere",
+      "catalog_id": "cohere/command-r-plus-08-2024",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "cohere/command-r7b-12-2024",
+      "provider_id": "cohere",
+      "catalog_id": "cohere/command-r7b-12-2024",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "cohere/north-mini-code-20260617:free",
+      "provider_id": "cohere",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-chat-v3",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-chat",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-chat-v3-0324",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-chat-v3-0324",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-chat-v3-0324:free",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-chat-v3-0324",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-chat-v3.1",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-chat-v3.1",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-chat-v3.1:free",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-chat-v3.1",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-chat-v3:free",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-chat",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-r1",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-r1-0528",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-r1-0528",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-r1-0528-qwen3-8b",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-r1-0528:free",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-r1-0528",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-r1-distill-llama-70b",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-r1-distill-llama-70b:free",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-r1-distill-llama-8b",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-r1-distill-qwen-14b",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-r1-distill-qwen-32b",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-r1-zero:free",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-r1:free",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-v3-base:free",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-v3.1-terminus",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v3.1-terminus",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v3.2-20251201",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v3.2",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v3.2-exp",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v3.2-exp",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v3.2-speciale-20251201",
+      "provider_id": "deepseek",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash-20260423",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash-20260423:free",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash-20260731",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4-flash-0731",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash-20260731:free",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4-flash-0731",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash-vision-exp-20260821",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4-flash-vision-exp",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro-20260423",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4-pro",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro-20260813",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4-pro-0813",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-20260910",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4.1-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-20261017",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4.1-flash-1017",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-20261214",
+      "provider_id": "deepseek",
+      "catalog_id": "deepseek/deepseek-v4.1-flash-1214",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "dots-studio/dots-3-note-preview-20260813:free",
+      "provider_id": "dots-studio",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "google/gemini-2.0-flash-001",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.0-flash-exp:free",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.0-flash-lite-001",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.0-flash-lite-preview-02-05:free",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.0-flash-thinking-exp-01-21:free",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.0-flash-thinking-exp-1219:free",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.0-pro-exp-02-05:free",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-flash",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-flash-image-preview:free",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-2.5-flash-lite",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite-preview-06-17",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite-preview-09-2025",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-flash-preview-04-17",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-flash-preview-04-17:thinking",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-flash-preview-05-20",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-flash-preview-05-20:thinking",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-flash-preview-09-2025",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-pro-exp-03-25",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-pro-exp-03-25:free",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-pro-preview-03-25",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-2.5-pro-preview-06-05",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-2.5-pro-preview",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3-flash-preview-20251217",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3-flash-preview",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3-pro-preview-20251117",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-3.1-flash-lite-20260507",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3.1-flash-lite",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3.1-flash-lite-preview-20260303",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3.1-flash-lite-preview",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3.1-pro-preview-20260219",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3.1-pro-preview",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3.1-pro-preview-customtools-20260219",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3.1-pro-preview-customtools",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3.5-flash-20260519",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3.5-flash",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite-20260721",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3.5-flash-lite",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3.6-flash-20260721",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3.6-flash",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3.7-flash-20260813",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3.7-flash",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-3.8-flash-20260902",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-3.8-flash",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-4-argon-20261013",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-4-argon",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-4-carbon-20261110",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-4-carbon",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-4-hydrogen-20261112",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-4-hydrogen",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-4-neon-20261118",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-4-neon",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-decision-1-20261111",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-embedding-001",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-exp-1206:free",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-flash-1.5",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-flash-1.5-8b",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-flash-1.5-exp",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-helium-20261218",
+      "provider_id": "google",
+      "catalog_id": "google/gemini-helium",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemini-pro-1.5",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemini-pro-1.5-exp",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemma-2-27b-it",
+      "provider_id": "google",
+      "catalog_id": "google/gemma-2-27b-it",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemma-2-9b-it",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemma-3-12b-it",
+      "provider_id": "google",
+      "catalog_id": "google/gemma-3-12b-it",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemma-3-27b-it",
+      "provider_id": "google",
+      "catalog_id": "google/gemma-3-27b-it",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemma-3-27b-it:free",
+      "provider_id": "google",
+      "catalog_id": "google/gemma-3-27b-it",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemma-3-4b-it",
+      "provider_id": "google",
+      "catalog_id": "google/gemma-3-4b-it",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemma-3n-e4b-it",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "google/gemma-4-26b-a4b-it-20260403",
+      "provider_id": "google",
+      "catalog_id": "google/gemma-4-26b-a4b-it",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/gemma-4-31b-it-20260402",
+      "provider_id": "google",
+      "catalog_id": "google/gemma-4-31b-it",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "google/learnlm-1.5-pro-experimental:free",
+      "provider_id": "google",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "gryphe/mythomax-l2-13b",
+      "provider_id": "gryphe",
+      "catalog_id": "gryphe/mythomax-l2-13b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "inclusionai/ling-2.6-1t-20260423:free",
+      "provider_id": "inclusionai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "inclusionai/ling-2.6-flash-20260421",
+      "provider_id": "inclusionai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "inclusionai/ling-2.6-flash-20260421:free",
+      "provider_id": "inclusionai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "inclusionai/ling-3.0-flash-20260723:free",
+      "provider_id": "inclusionai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "inclusionai/ling-3.0-flash-fin-20260827:free",
+      "provider_id": "inclusionai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "inclusionai/ling-3.0-flash-sante-20260904:free",
+      "provider_id": "inclusionai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "inclusionai/ling-3.0-flash-vl-20260910:free",
+      "provider_id": "inclusionai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "inclusionai/ling-3.1-flash-20261002",
+      "provider_id": "inclusionai",
+      "catalog_id": "inclusionai/ling-3.1-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "inclusionai/ling-3.2-flash-20261113:free",
+      "provider_id": "inclusionai",
+      "catalog_id": "inclusionai/ling-3.2-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "inclusionai/ring-2.6-1t-20260508:free",
+      "provider_id": "inclusionai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "infermatic/mn-inferor-12b",
+      "provider_id": "infermatic",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "intfloat/multilingual-e5-large-20251117",
+      "provider_id": "intfloat",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "kwaipilot/kat-coder-pro-v1:free",
+      "provider_id": "kwaipilot",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "langchain/raven-1-20261208:free",
+      "provider_id": "langchain",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "liquid/d1-ultra-20261015",
+      "provider_id": "liquid",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "liquid/lfm-3b",
+      "provider_id": "liquid",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "liquid/lfm-40b",
+      "provider_id": "liquid",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "liquid/lfm-7b",
+      "provider_id": "liquid",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "meta-llama/llama-3-70b-instruct",
+      "provider_id": "meta",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "meta-llama/llama-3-8b-instruct",
+      "provider_id": "meta",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "meta-llama/llama-3-8b-instruct:extended",
+      "provider_id": "meta",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "meta-llama/llama-3.1-405b-instruct",
+      "provider_id": "meta",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "meta-llama/llama-3.1-70b-instruct",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-3.1-70b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-3.1-70b-instruct:free",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-3.1-70b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-3.1-8b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-3.2-11b-vision-instruct",
+      "provider_id": "meta",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "meta-llama/llama-3.2-1b-instruct",
+      "provider_id": "meta",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "meta-llama/llama-3.2-3b-instruct",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-3.2-3b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-3.3-70b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-3.3-70b-instruct:free",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-3.3-70b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-4-maverick-17b-128e-instruct",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-4-maverick",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-4-maverick-17b-128e-instruct:free",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-4-maverick",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-4-scout",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct:free",
+      "provider_id": "meta",
+      "catalog_id": "meta-llama/llama-4-scout",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta-llama/llama-guard-3-8b",
+      "provider_id": "meta",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "meta/muse-ember-1.1-20261208",
+      "provider_id": "meta",
+      "catalog_id": "meta/muse-ember-1.1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta/muse-ember-1.1-20261208:free",
+      "provider_id": "meta",
+      "catalog_id": "meta/muse-ember-1.1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta/muse-ember-20261109",
+      "provider_id": "meta",
+      "catalog_id": "meta/muse-ember",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta/muse-glimmer-1.5-20261218",
+      "provider_id": "meta",
+      "catalog_id": "meta/muse-glimmer-1.5",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta/muse-spark-1.1-20260709",
+      "provider_id": "meta",
+      "catalog_id": "meta/muse-spark-1.1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta/muse-spark-1.2-20260805",
+      "provider_id": "meta",
+      "catalog_id": "meta/muse-spark-1.2",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta/muse-spark-1.2-contributor-20260805",
+      "provider_id": "meta",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "meta/muse-spark-1.3-20260902",
+      "provider_id": "meta",
+      "catalog_id": "meta/muse-spark-1.3",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "meta/muse-spark-1.3-contributor-20260902",
+      "provider_id": "meta",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "meta/muse-wonder-20261012",
+      "provider_id": "meta",
+      "catalog_id": "meta/muse-wonder",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "microsoft/mai-ds-r1:free",
+      "provider_id": "microsoft",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "microsoft/phi-4",
+      "provider_id": "microsoft",
+      "catalog_id": "microsoft/phi-4",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "microsoft/wizardlm-2-7b",
+      "provider_id": "microsoft",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "microsoft/wizardlm-2-8x22b",
+      "provider_id": "microsoft",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "minimax/minimax-01",
+      "provider_id": "minimax",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "minimax/minimax-m2",
+      "provider_id": "minimax",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "minimax/minimax-m2.1",
+      "provider_id": "minimax",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "minimax/minimax-m2.5-20260211",
+      "provider_id": "minimax",
+      "catalog_id": "minimax/minimax-m2.5",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "minimax/minimax-m2.5-20260211:free",
+      "provider_id": "minimax",
+      "catalog_id": "minimax/minimax-m2.5",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "minimax/minimax-m2.7-20260318",
+      "provider_id": "minimax",
+      "catalog_id": "minimax/minimax-m2.7",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "minimax/minimax-m2.7-20260318:free",
+      "provider_id": "minimax",
+      "catalog_id": "minimax/minimax-m2.7",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "provider_id": "minimax",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "minimax/minimax-m3-20260531",
+      "provider_id": "minimax",
+      "catalog_id": "minimax/minimax-m3",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "minimax/minimax-m3-20260531:free",
+      "provider_id": "minimax",
+      "catalog_id": "minimax/minimax-m3",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "minimax/minimax-m3.1-flash-20261019",
+      "provider_id": "minimax",
+      "catalog_id": "minimax/minimax-m3.1-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "minimax/minimax-m3.1-flash-20261019:free",
+      "provider_id": "minimax",
+      "catalog_id": "minimax/minimax-m3.1-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "minimax/minimax-m4-20261203",
+      "provider_id": "minimax",
+      "catalog_id": "minimax/minimax-m4",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/codestral-2501",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "mistralai/codestral-2508",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/codestral-2508",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/devstral-2512:free",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "mistralai/devstral-small-2505",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "mistralai/devstral-small-2505:free",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "mistralai/devstral-small-2507",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "mistralai/ministral-14b-2512",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/ministral-14b-2512",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/ministral-3b",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "mistralai/ministral-8b",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "mistralai/ministral-8b-2512",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/ministral-8b-2512",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-5-flash-20261217",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-5-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-5-nano-20261217",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-5-nano",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-7b-instruct",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "mistralai/mistral-7b-instruct-v0.3",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "mistralai/mistral-large-2407",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "mistralai/mistral-large-2411",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "mistralai/mistral-large-2512",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-large-2512",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-large-4-0-20261006",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-large-4-0",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-medium-3.5-20260430",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-medium-3-5",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-nemo",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-nemo",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-small",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "mistralai/mistral-small-24b-instruct-2501",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-small-24b-instruct-2501",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-small-3.1-24b-instruct-2503",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-small-3.1-24b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-small-3.1-24b-instruct-2503:free",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-small-3.1-24b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-small-3.2-24b-instruct-2506",
+      "provider_id": "mistralai",
+      "catalog_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "mistralai/mistral-tiny",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "mistralai/mixtral-8x22b-instruct",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "mistralai/mixtral-8x7b-instruct",
+      "provider_id": "mistralai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "moonshotai/kimi-k2",
+      "provider_id": "moonshotai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "moonshotai/kimi-k2-0905",
+      "provider_id": "moonshotai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "moonshotai/kimi-k2-thinking-20251106",
+      "provider_id": "moonshotai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "moonshotai/kimi-k2.5-0127",
+      "provider_id": "moonshotai",
+      "catalog_id": "moonshotai/kimi-k2.5",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "moonshotai/kimi-k2.6-20260420",
+      "provider_id": "moonshotai",
+      "catalog_id": "moonshotai/kimi-k2.6",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "moonshotai/kimi-k2.7-code-20260612",
+      "provider_id": "moonshotai",
+      "catalog_id": "moonshotai/kimi-k2.7-code",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "moonshotai/kimi-k2:free",
+      "provider_id": "moonshotai",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "moonshotai/kimi-k3-20260715",
+      "provider_id": "moonshotai",
+      "catalog_id": "moonshotai/kimi-k3",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "moonshotai/kimi-k3.1-pro-20261023",
+      "provider_id": "moonshotai",
+      "catalog_id": "moonshotai/kimi-k3.1-pro",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "neversleep/llama-3-lumimaid-8b",
+      "provider_id": "neversleep",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "neversleep/llama-3-lumimaid-8b:extended",
+      "provider_id": "neversleep",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "nex-agi/deepseek-v3.1-nex-n1:free",
+      "provider_id": "nex-agi",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "nex-agi/nex-n2-mini",
+      "provider_id": "nex-agi",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "nex-agi/nex-n2-pro:free",
+      "provider_id": "nex-agi",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "nex-agi/nex-n2.5-pro-20260907:free",
+      "provider_id": "nex-agi",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "nousresearch/hermes-2-pro-llama-3-8b",
+      "provider_id": "nousresearch",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "nousresearch/hermes-3-llama-3.1-405b",
+      "provider_id": "nousresearch",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "nousresearch/hermes-3-llama-3.1-70b",
+      "provider_id": "nousresearch",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "nvidia/llama-3.1-nemotron-70b-instruct",
+      "provider_id": "nvidia",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "nvidia/llama-3.1-nemotron-70b-instruct:free",
+      "provider_id": "nvidia",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "nvidia/nemotron-3-nano-30b-a3b",
+      "provider_id": "nvidia",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "nvidia/nemotron-3-nano-30b-a3b:free",
+      "provider_id": "nvidia",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "nvidia/nemotron-3-super-120b-a12b-20230311:free",
+      "provider_id": "nvidia",
+      "catalog_id": "nvidia/nemotron-3-super-120b-a12b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "provider_id": "nvidia",
+      "catalog_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
+      "provider_id": "nvidia",
+      "catalog_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning-20260807:free",
+      "provider_id": "nvidia",
+      "catalog_id": "nvidia/nemotron-3.5-lightning",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "nvidia/nemotron-3.5-super-vl-20261015",
+      "provider_id": "nvidia",
+      "catalog_id": "nvidia/nemotron-3.5-super-vl",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "nvidia/nemotron-3.5-super-vl-20261015:free",
+      "provider_id": "nvidia",
+      "catalog_id": "nvidia/nemotron-3.5-super-vl",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "nvidia/nemotron-nano-12b-v2-vl:free",
+      "provider_id": "nvidia",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "openai/chatgpt-4o-latest",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/codex-mini",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/gpt-3.5-turbo",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/gpt-4.1-2025-04-14",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-4.1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-4.1-mini-2025-04-14",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-4.1-mini",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-4.1-nano-2025-04-14",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-4.1-nano",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-4o",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-4o",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-4o-2024-08-06",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-4o-2024-08-06",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-4o-2024-11-20",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-4o-2024-11-20",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-4o-mini",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-4o-mini-2024-07-18",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-4o-mini-2024-07-18",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5-2025-08-07",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5-chat-2025-08-07",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/gpt-5-codex",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/gpt-5-mini-2025-08-07",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5-mini",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5-nano-2025-08-07",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5-nano",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.1-20251113",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.1-chat-20251113",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/gpt-5.1-codex-20251113",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.1-codex",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.2-20251211",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.2",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.2-codex-20260114",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.2-codex",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.3-chat-20260303",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/gpt-5.3-codex-20260224",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.3-codex",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.4-20260305",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.4",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.4-mini-20260317",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.4-mini",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.4-nano-20260317",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.4-nano",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.5-20260423",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.6-luna-20260709",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.6-luna",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.6-luna-pro-20260709",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.6-luna-pro",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.6-sol-20260709",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.6-sol",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.6-sol-pro-20260709",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.6-sol-pro",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-5.6-terra-20260709",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-5.6-terra",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-6-astra",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-6-luna-20260922",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-6-luna",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-6-luna-20260922:batch",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/gpt-6-luna-pro-20260922",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-6-luna-pro",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-6-sol-20260922",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-6-sol",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-6.1-sol-20260929",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-6.1-sol",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-6.1-terra-20261026",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-6.1-terra",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-6.2-astra-20261117",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-6.2-astra",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-6.2-sol-20261117",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-6.2-sol",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-6.3-astra-20261211",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-6.3-astra",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-oss-120b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-oss-120b:free",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-oss-120b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-oss-20b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/gpt-oss-safeguard-20b",
+      "provider_id": "openai",
+      "catalog_id": "openai/gpt-oss-safeguard-20b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "openai/o1-2024-12-17",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/o1-mini",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/o1-preview",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/o3-2025-04-16",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/o3-mini-2025-01-31",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/o3-mini-high-2025-01-31",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/o4-mini-2025-04-16",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/o4-mini-high-2025-04-16",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/text-embedding-3-large",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openai/text-embedding-3-small",
+      "provider_id": "openai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openchat/openchat-7b",
+      "provider_id": "openchat",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/andromeda-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/aurora-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/bert-nebulon-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/cypher-alpha:free",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/elephant-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/healer-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/horizon-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/horizon-beta",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/hunter-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/optimus-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/owl-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/pony-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/quasar-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/sherlock-dash-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/sherlock-think-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/sonoma-dusk-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "openrouter/sonoma-sky-alpha",
+      "provider_id": "openrouter",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "particle-ai/particle-1-20261027:free",
+      "provider_id": "particle-ai",
+      "catalog_id": "particle-ai/particle-1",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+      "provider_id": "perplexity",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "provider_id": "perplexity",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "perplexity/pplx-decider-v1.3-20261112:free",
+      "provider_id": "perplexity",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "perplexity/pplx-embed-v1-0.6B",
+      "provider_id": "perplexity",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "poolside/laguna-m.1-20260312:free",
+      "provider_id": "poolside",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "poolside/laguna-s-2.1-20260720",
+      "provider_id": "poolside",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "poolside/laguna-s-2.1-20260720:free",
+      "provider_id": "poolside",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "poolside/laguna-xs-2.1-20260625:free",
+      "provider_id": "poolside",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "poolside/laguna-xs.2-20260421:free",
+      "provider_id": "poolside",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "prime-intellect/intellect-4-20261218",
+      "provider_id": "prime-intellect",
+      "catalog_id": "prime-intellect/intellect-4",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "prime-intellect/intellect-4-20261218:free",
+      "provider_id": "prime-intellect",
+      "catalog_id": "prime-intellect/intellect-4",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen-2-vl-72b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen-2-vl-7b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen-2.5-72b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen-2.5-72b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen-2.5-72b-instruct:free",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen-2.5-72b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen-2.5-7b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen-2.5-coder-32b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen-2.5-coder-32b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen-max-2025-01-25",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen-plus-2025-01-25",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen-plus",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen-turbo-2024-11-01",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen2.5-32b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "qwen/qwen2.5-vl-32b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen2.5-vl-72b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-14b-04-28",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-14b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-235b-a22b-04-28",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-235b-a22b-04-28:free",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-235b-a22b-07-25",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-235b-a22b-2507",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-235b-a22b-07-25:free",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-235b-a22b-2507",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-235b-a22b-thinking-2507",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-30b-a3b-04-28",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-30b-a3b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-30b-a3b-instruct-2507",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-32b-04-28",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-32b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-32b-04-28:free",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-32b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-8b-04-28",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-coder-480b-a35b-07-25",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-coder",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-coder-480b-a35b-07-25:free",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-coder",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-coder-next-2025-02-03",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-coder-next",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-coder-plus",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-embedding-4b",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-embedding-8b",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-next-80b-a3b-instruct-2509",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-next-80b-a3b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-next-80b-a3b-thinking-2509",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3-vl-235b-a22b-thinking",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-vl-32b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3-vl-8b-instruct",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3-vl-8b-instruct",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.5-35b-a3b-20260224",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.5-35b-a3b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.5-397b-a17b-20260216",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.5-397b-a17b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.5-9b-20260310",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.5-9b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.5-flash-20260224",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.5-flash-02-23",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.5-plus-20260216",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.5-plus-02-15",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.6-35b-a3b-20260415",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.6-35b-a3b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.6-flash",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.6-flash",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.6-plus-04-02",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.6-plus",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.6-plus-04-02:free",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.6-plus",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.6-plus-preview:free",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3.7-flash-20260727",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.7-flash",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.7-max-20260520",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.7-max",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.7-plus-20260602",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.7-plus",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.8-27b-20260814",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.8-27b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.8-27b-20260814:free",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.8-27b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.8-flash-20260826",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.8-flash",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen3.8-max-20260803",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwen3.8-max-20260902",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen3.8-max-0902",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen4-35b-a3b-20261203",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen4-35b-a3b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwen4-max-20261115",
+      "provider_id": "qwen",
+      "catalog_id": "qwen/qwen4-max",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "qwen/qwq-32b",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwq-32b-preview",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "qwen/qwq-32b:free",
+      "provider_id": "qwen",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "recursive/flint-v1.1-20261202:free",
+      "provider_id": "recursive",
+      "catalog_id": "recursive/flint-v1.1:free",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "sao10k/l3-euryale-70b",
+      "provider_id": "sao10k",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "sao10k/l3.1-euryale-70b",
+      "provider_id": "sao10k",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "sao10k/l3.3-euryale-70b-v2.3",
+      "provider_id": "sao10k",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "scaledown/toolcall-20261201:free",
+      "provider_id": "scaledown",
+      "catalog_id": "scaledown/toolcall:free",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "sentence-transformers/all-minilm-l6-v2-20251117",
+      "provider_id": "sentence-transformers",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "stealth/crouton-alpha",
+      "provider_id": "stealth",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "stealth/ox-alpha",
+      "provider_id": "stealth",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "stealth/space-bunny-alpha",
+      "provider_id": "stealth",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "stealth/tinsel-alpha",
+      "provider_id": "stealth",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "stealth/union-alpha",
+      "provider_id": "stealth",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "stepfun/step-3.5-flash",
+      "provider_id": "stepfun",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "stepfun/step-3.5-flash:free",
+      "provider_id": "stepfun",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "stepfun/step-3.7-flash-20260528",
+      "provider_id": "stepfun",
+      "catalog_id": "stepfun/step-3.7-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "stepfun/step-5-preview-20261008",
+      "provider_id": "stepfun",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "tencent/hy3-20260706",
+      "provider_id": "tencent",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "tencent/hy3-20260706:free",
+      "provider_id": "tencent",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "tencent/hy3-preview-20260421",
+      "provider_id": "tencent",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "tencent/hy3-preview-20260421:free",
+      "provider_id": "tencent",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "tencent/hy4-20261104",
+      "provider_id": "tencent",
+      "catalog_id": "tencent/hy4",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "tencent/hy4-flash-20261116",
+      "provider_id": "tencent",
+      "catalog_id": "tencent/hy4-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "tencent/hy4-preview-20260827",
+      "provider_id": "tencent",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "thedrummer/rocinante-12b",
+      "provider_id": "thedrummer",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "thedrummer/unslopnemo-12b",
+      "provider_id": "thedrummer",
+      "catalog_id": "thedrummer/unslopnemo-12b",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "thinkingmachines/inkling-2-mini-20261120",
+      "provider_id": "thinkingmachines",
+      "catalog_id": "thinkingmachines/inkling-2-mini",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "thinkingmachines/inkling-2-small-20261107",
+      "provider_id": "thinkingmachines",
+      "catalog_id": "thinkingmachines/inkling-2-small",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "thinkingmachines/inkling-2-small-20261107:free",
+      "provider_id": "thinkingmachines",
+      "catalog_id": "thinkingmachines/inkling-2-small",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "thinkingmachines/inkling-20260715:free",
+      "provider_id": "thinkingmachines",
+      "catalog_id": "thinkingmachines/inkling",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "tngtech/deepseek-r1t-chimera:free",
+      "provider_id": "tngtech",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "tngtech/deepseek-r1t2-chimera:free",
+      "provider_id": "tngtech",
+      "catalog_id": "tngtech/deepseek-r1t2-chimera",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "tngtech/tng-r1t-chimera:free",
+      "provider_id": "tngtech",
+      "catalog_id": null,
+      "is_open_weight": true,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "typesafe/jev-1.13-20260917",
+      "provider_id": "typesafe",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "typesafe/jev-1.14-20261014",
+      "provider_id": "typesafe",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "typesafe/jev-1.16-20261216",
+      "provider_id": "typesafe",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "upstage/solar-mini-4-5-20261125",
+      "provider_id": "upstage",
+      "catalog_id": "upstage/solar-mini-4-5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "upstage/solar-mini4-20260922",
+      "provider_id": "upstage",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "upstage/solar-pro4-20260810",
+      "provider_id": "upstage",
+      "catalog_id": "upstage/solar-pro4",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "x-ai/grok-2-1212",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "x-ai/grok-3-beta",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "x-ai/grok-3-mini",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "x-ai/grok-3-mini-beta",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "x-ai/grok-4-07-09",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "x-ai/grok-4-fast",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "x-ai/grok-4-fast:free",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "x-ai/grok-4.1-fast",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "x-ai/grok-4.1-fast:free",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "x-ai/grok-4.20-20260309",
+      "provider_id": "x-ai",
+      "catalog_id": "x-ai/grok-4.20",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "x-ai/grok-4.3-20260430",
+      "provider_id": "x-ai",
+      "catalog_id": "x-ai/grok-4.3",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "x-ai/grok-4.5-20260708",
+      "provider_id": "x-ai",
+      "catalog_id": "x-ai/grok-4.5",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "x-ai/grok-4.6-20260810",
+      "provider_id": "x-ai",
+      "catalog_id": "x-ai/grok-4.6",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "x-ai/grok-4.7-20260916",
+      "provider_id": "x-ai",
+      "catalog_id": "x-ai/grok-4.7",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "x-ai/grok-code-fast-1",
+      "provider_id": "x-ai",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
+    },
+    {
+      "model": "xiaomi/mimo-v2-flash-20251210",
+      "provider_id": "xiaomi",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "xiaomi/mimo-v2-flash-20251210:free",
+      "provider_id": "xiaomi",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "xiaomi/mimo-v2-omni-20260318",
+      "provider_id": "xiaomi",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "xiaomi/mimo-v2-pro-20260318",
+      "provider_id": "xiaomi",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "xiaomi/mimo-v2.5-20260422",
+      "provider_id": "xiaomi",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "xiaomi/mimo-v2.5-pro-20260422",
+      "provider_id": "xiaomi",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "xiaomi/mimo-v2.6-flash-20260921",
+      "provider_id": "xiaomi",
+      "catalog_id": "xiaomi/mimo-v2.6-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "xiaomi/mimo-v2.6-pro-20260921",
+      "provider_id": "xiaomi",
+      "catalog_id": "xiaomi/mimo-v2.6-pro",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "xiaomi/mimo-v2.6-pro-ultraspeed-20260921",
+      "provider_id": "xiaomi",
+      "catalog_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-4.5",
+      "provider_id": "z-ai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "z-ai/glm-4.5-air",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-4.5-air",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-4.5-air:free",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-4.5-air",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-4.5v",
+      "provider_id": "z-ai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "z-ai/glm-4.6",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-4.6",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-4.7-20251222",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-4.7",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-4.7-flash-20260119",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-4.7-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-5-20260211",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-5",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-5-turbo-20260315",
+      "provider_id": "z-ai",
+      "catalog_id": null,
+      "is_open_weight": null,
+      "open_weight_basis": null
+    },
+    {
+      "model": "z-ai/glm-5.1-20260406",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-5.1",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-5.2-20260616",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-5.2",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-5.3-20260816",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-5.3",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-5.3-flash-20260826",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-5.3-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-5.3-flashx-20260918",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-5.3-flashx",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-5.4-20261202",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-5.4",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-5v-turbo-20260401",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-5v-turbo",
+      "is_open_weight": false,
+      "open_weight_basis": "catalog"
+    }
+  ]
+}

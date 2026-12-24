@@ -4,9 +4,8 @@ Previously implemented via direct `requests` calls to the legacy public
 ingestion REST API, to keep this repo's dependency footprint small and avoid
 coupling to a fast-moving SDK. Migrated to the SDK for Langfuse's v4 rewrite
 (2026-09) after the legacy ingestion event shape and the `GET /traces` read
-endpoint (see ai_transparency.py) were both deprecated — see work-docs
-Decision Log for the full trade-off writeup. Fails open exactly like
-notify.py: a broken/unreachable Langfuse must never fail a pipeline run.
+endpoint (see ai_transparency.py) were both deprecated. Fails open exactly
+like notify.py: a broken/unreachable Langfuse must never fail a pipeline run.
 """
 
 from datetime import datetime

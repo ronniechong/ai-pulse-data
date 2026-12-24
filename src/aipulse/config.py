@@ -125,6 +125,19 @@ PACKAGE_DOWNLOADS = {
     ("pypi", "transformers"): ("Transformers", "runtime"),
     ("pypi", "vllm"): ("vLLM", "runtime"),
 }
+# SDKs owned by a model provider: (ecosystem, package) -> provider id (see
+# providers.py). Ollama is absent on purpose: it is a runtime, not a provider.
+PACKAGE_PROVIDERS = {
+    ("npm", "openai"): "openai",
+    ("npm", "@anthropic-ai/sdk"): "anthropic",
+    ("npm", "@google/genai"): "google",
+    ("npm", "@mistralai/mistralai"): "mistralai",
+    ("pypi", "openai"): "openai",
+    ("pypi", "anthropic"): "anthropic",
+    ("pypi", "google-genai"): "google",
+    ("pypi", "google-generativeai"): "google",
+    ("pypi", "mistralai"): "mistralai",
+}
 NPM_DOWNLOADS_URL = "https://api.npmjs.org/downloads/range"
 PYPISTATS_URL = "https://pypistats.org/api/packages"
 NPM_MAX_WINDOW_DAYS = 540  # API caps a range at 18 months

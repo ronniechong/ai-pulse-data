@@ -47,6 +47,19 @@ volume (excluding the `other` row) must fall within
 absorbs (or loses) most of the volume — a real data event would still show
 significant token spread across the top 50.
 
+## Provider and model identity — no row-count gate
+
+`providers.json` and `model-identity.json` are derived from the rankings
+history and the model catalog, so no fetch gate applies. Both are computed
+before either is written; any failure leaves the last good pair in place
+(`pipeline.py::run_identity`). A provider prefix missing from
+`providers.py::PROVIDER_MAP` is still published, with `"mapped": false`.
+
+`open_weight_basis` records how each model's open/closed class was reached:
+`catalog` (stated by its listing), `rule` (every current model in its family,
+else its provider, agrees) or `null` (unresolved, never guessed). A class is
+kept after its model leaves the catalog.
+
 ## AI-transparency panel — no row-count gate
 
 `ai-transparency.json` is derived, not fetched (same category as

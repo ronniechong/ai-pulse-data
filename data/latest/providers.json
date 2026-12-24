@@ -1,0 +1,686 @@
+{
+  "generated_at": "2026-12-24T07:59:24.077416+00:00",
+  "providers": [
+    {
+      "id": "aion-labs",
+      "name": "AionLabs",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "aion-labs"
+      ],
+      "packages": []
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "alibaba"
+      ],
+      "packages": []
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "amazon"
+      ],
+      "packages": []
+    },
+    {
+      "id": "anthracite-org",
+      "name": "Anthracite",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "anthracite-org"
+      ],
+      "packages": []
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "anthropic"
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/sdk"
+        },
+        {
+          "ecosystem": "pypi",
+          "package": "anthropic"
+        }
+      ]
+    },
+    {
+      "id": "arcee-ai",
+      "name": "Arcee AI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "arcee-ai"
+      ],
+      "packages": []
+    },
+    {
+      "id": "baai",
+      "name": "BAAI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "baai"
+      ],
+      "packages": []
+    },
+    {
+      "id": "baidu",
+      "name": "Baidu",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "baidu"
+      ],
+      "packages": []
+    },
+    {
+      "id": "bytedance-seed",
+      "name": "ByteDance",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "bytedance-seed",
+        "bytedance"
+      ],
+      "packages": []
+    },
+    {
+      "id": "cognitivecomputations",
+      "name": "Cognitive Computations",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "cognitivecomputations"
+      ],
+      "packages": []
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "cohere"
+      ],
+      "packages": []
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "deepseek"
+      ],
+      "packages": []
+    },
+    {
+      "id": "dots-studio",
+      "name": "Dots Studio",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "dots-studio"
+      ],
+      "packages": []
+    },
+    {
+      "id": "elorian",
+      "name": "Elorian",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "elorian"
+      ],
+      "packages": []
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "fireworks"
+      ],
+      "packages": []
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "google"
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "package": "@google/genai"
+        },
+        {
+          "ecosystem": "pypi",
+          "package": "google-genai"
+        },
+        {
+          "ecosystem": "pypi",
+          "package": "google-generativeai"
+        }
+      ]
+    },
+    {
+      "id": "gryphe",
+      "name": "Gryphe",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "gryphe"
+      ],
+      "packages": []
+    },
+    {
+      "id": "ibm-granite",
+      "name": "IBM",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "ibm-granite"
+      ],
+      "packages": []
+    },
+    {
+      "id": "inclusionai",
+      "name": "InclusionAI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "inclusionai"
+      ],
+      "packages": []
+    },
+    {
+      "id": "inference-net",
+      "name": "Inference.net",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "inference-net"
+      ],
+      "packages": []
+    },
+    {
+      "id": "infermatic",
+      "name": "Infermatic",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "infermatic"
+      ],
+      "packages": []
+    },
+    {
+      "id": "intfloat",
+      "name": "intfloat",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "intfloat"
+      ],
+      "packages": []
+    },
+    {
+      "id": "juice",
+      "name": "MagicPath",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "juice"
+      ],
+      "packages": []
+    },
+    {
+      "id": "kt",
+      "name": "KT",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "kt"
+      ],
+      "packages": []
+    },
+    {
+      "id": "kwaipilot",
+      "name": "Kwaipilot",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "kwaipilot"
+      ],
+      "packages": []
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "langchain"
+      ],
+      "packages": []
+    },
+    {
+      "id": "liquid",
+      "name": "Liquid AI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "liquid"
+      ],
+      "packages": []
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "meta",
+        "meta-llama"
+      ],
+      "packages": []
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "microsoft"
+      ],
+      "packages": []
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "minimax"
+      ],
+      "packages": []
+    },
+    {
+      "id": "mistralai",
+      "name": "Mistral AI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "mistralai"
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "package": "@mistralai/mistralai"
+        },
+        {
+          "ecosystem": "pypi",
+          "package": "mistralai"
+        }
+      ]
+    },
+    {
+      "id": "moonshotai",
+      "name": "Moonshot AI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "moonshotai"
+      ],
+      "packages": []
+    },
+    {
+      "id": "morph",
+      "name": "Morph",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "morph"
+      ],
+      "packages": []
+    },
+    {
+      "id": "motif-technologies",
+      "name": "Motif Technologies",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "motif-technologies"
+      ],
+      "packages": []
+    },
+    {
+      "id": "neversleep",
+      "name": "NeverSleep",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "neversleep"
+      ],
+      "packages": []
+    },
+    {
+      "id": "nex-agi",
+      "name": "Nex AGI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "nex-agi"
+      ],
+      "packages": []
+    },
+    {
+      "id": "nousresearch",
+      "name": "Nous Research",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "nousresearch"
+      ],
+      "packages": []
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "nvidia"
+      ],
+      "packages": []
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "openai"
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "package": "openai"
+        },
+        {
+          "ecosystem": "pypi",
+          "package": "openai"
+        }
+      ]
+    },
+    {
+      "id": "openchat",
+      "name": "OpenChat",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "openchat"
+      ],
+      "packages": []
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "openrouter"
+      ],
+      "packages": []
+    },
+    {
+      "id": "particle-ai",
+      "name": "Particle AI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "particle-ai"
+      ],
+      "packages": []
+    },
+    {
+      "id": "perceptron",
+      "name": "Perceptron",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "perceptron"
+      ],
+      "packages": []
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "perplexity"
+      ],
+      "packages": []
+    },
+    {
+      "id": "poolside",
+      "name": "Poolside",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "poolside"
+      ],
+      "packages": []
+    },
+    {
+      "id": "prime-intellect",
+      "name": "Prime Intellect",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "prime-intellect"
+      ],
+      "packages": []
+    },
+    {
+      "id": "prism-ml",
+      "name": "PrismML",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "prism-ml"
+      ],
+      "packages": []
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "qwen"
+      ],
+      "packages": []
+    },
+    {
+      "id": "radixark",
+      "name": "RadixArk",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "radixark"
+      ],
+      "packages": []
+    },
+    {
+      "id": "recursive",
+      "name": "Recursive",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "recursive"
+      ],
+      "packages": []
+    },
+    {
+      "id": "reflection",
+      "name": "Reflection",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "reflection"
+      ],
+      "packages": []
+    },
+    {
+      "id": "rekaai",
+      "name": "Reka AI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "rekaai"
+      ],
+      "packages": []
+    },
+    {
+      "id": "relace",
+      "name": "Relace",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "relace"
+      ],
+      "packages": []
+    },
+    {
+      "id": "ricursiveai",
+      "name": "Ricursive",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "ricursiveai"
+      ],
+      "packages": []
+    },
+    {
+      "id": "sakana",
+      "name": "Sakana",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "sakana"
+      ],
+      "packages": []
+    },
+    {
+      "id": "sao10k",
+      "name": "Sao10K",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "sao10k"
+      ],
+      "packages": []
+    },
+    {
+      "id": "scaledown",
+      "name": "ScaleDown",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "scaledown"
+      ],
+      "packages": []
+    },
+    {
+      "id": "sentence-transformers",
+      "name": "Sentence Transformers",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "sentence-transformers"
+      ],
+      "packages": []
+    },
+    {
+      "id": "stealth",
+      "name": "Stealth (unnamed)",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "stealth"
+      ],
+      "packages": []
+    },
+    {
+      "id": "stepfun",
+      "name": "StepFun",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "stepfun"
+      ],
+      "packages": []
+    },
+    {
+      "id": "subquadratic",
+      "name": "Subquadratic",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "subquadratic"
+      ],
+      "packages": []
+    },
+    {
+      "id": "tencent",
+      "name": "Tencent",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "tencent"
+      ],
+      "packages": []
+    },
+    {
+      "id": "thedrummer",
+      "name": "TheDrummer",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "thedrummer"
+      ],
+      "packages": []
+    },
+    {
+      "id": "thinkingmachines",
+      "name": "Thinking Machines",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "thinkingmachines"
+      ],
+      "packages": []
+    },
+    {
+      "id": "tngtech",
+      "name": "TNG Technology Consulting",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "tngtech"
+      ],
+      "packages": []
+    },
+    {
+      "id": "typesafe",
+      "name": "TypeSafe",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "typesafe"
+      ],
+      "packages": []
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "upstage"
+      ],
+      "packages": []
+    },
+    {
+      "id": "writer",
+      "name": "Writer",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "writer"
+      ],
+      "packages": []
+    },
+    {
+      "id": "x-ai",
+      "name": "xAI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "x-ai"
+      ],
+      "packages": []
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "xiaomi"
+      ],
+      "packages": []
+    },
+    {
+      "id": "z-ai",
+      "name": "Zhipu AI",
+      "mapped": true,
+      "openrouter_prefixes": [
+        "z-ai"
+      ],
+      "packages": []
+    }
+  ]
+}

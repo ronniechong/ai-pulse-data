@@ -17,6 +17,8 @@ SOURCE_FILENAMES = {
     "facts": "facts.json",
     "commentary": "commentary.json",
     "ai_transparency": "ai-transparency.json",
+    "providers": "providers.json",
+    "model_identity": "model-identity.json",
 }
 
 
@@ -36,6 +38,13 @@ def write_source(source_key: str, normalized: dict, date_str: str) -> None:
     payload = json.dumps(normalized, indent=2, sort_keys=False) + "\n"
     (dated_dir / filename).write_text(payload)
     (LATEST_DIR / filename).write_text(payload)
+
+
+def write_latest(source_key: str, normalized: dict) -> None:
+    """Publishes to data/latest only, for reference data that describes the
+    whole history and so has no meaningful daily snapshot."""
+    LATEST_DIR.mkdir(parents=True, exist_ok=True)
+    (LATEST_DIR / SOURCE_FILENAMES[source_key]).write_text(json.dumps(normalized, indent=2) + "\n")
 
 
 def load_manifest() -> dict:

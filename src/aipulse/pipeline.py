@@ -16,6 +16,7 @@ from aipulse.errors import SourceFetchError
 from aipulse.facts import compute_facts
 from aipulse.fetchers import clickpy, huggingface, openrouter, package_downloads
 from aipulse.geo_regions import compute_geo_regions
+from aipulse.identity import compute_model_identity, compute_providers
 from aipulse.sdk_geo_trend import compute_sdk_geo_trend
 from aipulse.transform import (
     transform_apps,
@@ -226,6 +227,40 @@ def run_geo_regions(today_str: str) -> dict:
         return {"status": "degraded", "last_success": last_success, "path": path, "error": str(e)}
 
 
+def run_identity(today_str: str) -> dict[str, dict]:
+    """Derives providers.json and model-identity.json from the rankings
+    history and the model catalog already on disk. Pure computation: a
+    failure keeps the last good files and never blocks the pipeline."""
+    keys = ("providers", "model_identity")
+    paths = {k: f"data/latest/{publish.SOURCE_FILENAMES[k]}" for k in keys}
+    try:
+        rows = history_rollup.load_rollup("rankings")["rows"]
+        catalog = (publish.load_previous("models") or {}).get("models", [])
+        if not rows or not catalog:
+            raise ValueError("rankings history or model catalog is missing")
+        generated_at = datetime.now(UTC).isoformat()
+        slugs = {r["model"] for r in rows}
+        # Compute both before writing either, so the two files never disagree.
+        identity = compute_model_identity(slugs, catalog, publish.load_previous("model_identity"), generated_at)
+        providers = compute_providers(slugs, catalog, generated_at)
+        publish.write_latest("model_identity", identity)
+        publish.write_latest("providers", providers)
+        print("[identity] published ok")
+        return {k: {"status": "ok", "last_success": today_str, "path": paths[k]} for k in keys}
+    except Exception as e:  # noqa: BLE001 - derived data, must never take down the pipeline
+        prior = publish.load_manifest().get("sources", {})
+        print(f"[identity] DEGRADED: {e}", file=sys.stderr)
+        return {
+            k: {
+                "status": "degraded",
+                "last_success": prior.get(k, {}).get("last_success"),
+                "path": paths[k],
+                "error": str(e),
+            }
+            for k in keys
+        }
+
+
 def run_facts_and_commentary(today_str: str, rankings_status: dict, rollup_status: dict) -> dict:
     """Deterministic facts diff + LLM (or template) narration. Never raises —
     any failure here degrades this step alone, never the whole pipeline.
@@ -337,6 +372,7 @@ def main() -> None:
     statuses["sdk_geo_trend"] = run_sdk_geo_trend(today_str)
     statuses["package_downloads"] = run_package_downloads_rollup(today_str)
     statuses["geo_regions"] = run_geo_regions(today_str)
+    statuses.update(run_identity(today_str))
     statuses["facts"] = run_facts_and_commentary(today_str, statuses["rankings"], statuses["rankings_history"])
     statuses["commentary_archive"] = run_commentary_archive(today_str)
     statuses["ai_transparency"] = run_ai_transparency(today_str)
