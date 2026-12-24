@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:54:34.651538+00:00",
+  "generated_at": "2026-12-24T08:13:34.460992+00:00",
   "data_version": "2026-12-24",
   "schema_version": 2,
   "sources": {
@@ -77,6 +77,31 @@
       "status": "ok",
       "last_success": "2026-12-24",
       "path": "data/latest/package-downloads-history.json"
+    },
+    "ai_usage_poll": {
+      "status": "ok",
+      "last_success": "2026-12-24",
+      "path": "data/latest/ai-usage-poll.json"
+    },
+    "gateway_labs": {
+      "status": "ok",
+      "last_success": "2026-12-24",
+      "path": "data/latest/gateway-labs-history.json"
+    },
+    "gateway_models": {
+      "status": "ok",
+      "last_success": "2026-12-24",
+      "path": "data/latest/gateway-models-history.json"
+    },
+    "providers": {
+      "status": "ok",
+      "last_success": "2026-12-24",
+      "path": "data/latest/providers.json"
+    },
+    "model_identity": {
+      "status": "ok",
+      "last_success": "2026-12-24",
+      "path": "data/latest/model-identity.json"
     }
   }
 }

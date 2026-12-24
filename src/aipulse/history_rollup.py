@@ -192,6 +192,15 @@ def merge_package_download_rows(existing_rows: list[dict], new_rows: list[dict],
     return sorted(merged.values(), key=lambda r: (r["date"], r["ecosystem"], r["package"]))
 
 
+def merge_gateway_rows(existing_rows: list[dict], new_rows: list[dict]) -> list[dict]:
+    """Replaces whole days instead of single rows: a day's listed models can
+    change when Vercel revises it, and merging by name would leave the old
+    ones behind and push the day's total past 100%."""
+    fetched = {r["date"] for r in new_rows}
+    rows = [r for r in existing_rows if r["date"] not in fetched] + new_rows
+    return sorted(rows, key=lambda r: (r["date"], -(r["tokens"] or 0), r["name"]))
+
+
 def rollup_to_history(source_key: str) -> list[tuple[str, dict]]:
     """Reshape the rollup into the (date_str, {"models": [...]}) format
     facts.compute_facts already expects."""

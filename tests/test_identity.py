@@ -1,10 +1,16 @@
 import pytest
 
 from aipulse import history_rollup, pipeline, publish
-from aipulse.config import PACKAGE_DOWNLOADS, PACKAGE_PROVIDERS
+from aipulse.config import PACKAGE_DOWNLOADS, PACKAGE_PROVIDERS, VERCEL_LAB_ALIASES
 from aipulse.facts import compute_facts
-from aipulse.identity import build_catalog_index, compute_model_identity, compute_providers, lookup_model
-from aipulse.providers import PREFIX_ALIASES, PROVIDER_MAP, provider_id, resolve_provider
+from aipulse.identity import (
+    build_catalog_index,
+    compute_model_identity,
+    compute_providers,
+    describe_gateway_models,
+    lookup_model,
+)
+from aipulse.providers import GATEWAY_ONLY_PROVIDERS, PREFIX_ALIASES, PROVIDER_MAP, provider_id, resolve_provider
 
 NOW = "2026-01-01T00:00:00+00:00"
 
@@ -22,6 +28,8 @@ def test_registry_is_consistent():
     assert not any("/" in name for name in PROVIDER_MAP.values())
     assert set(PREFIX_ALIASES.values()) <= set(PROVIDER_MAP)
     assert not set(PREFIX_ALIASES) & set(PROVIDER_MAP)
+    assert not set(GATEWAY_ONLY_PROVIDERS) & (set(PROVIDER_MAP) | set(PREFIX_ALIASES))
+    assert set(VERCEL_LAB_ALIASES.values()) <= set(PROVIDER_MAP)
     assert set(PACKAGE_PROVIDERS.values()) <= set(PROVIDER_MAP)
     assert set(PACKAGE_PROVIDERS) <= set(PACKAGE_DOWNLOADS)
 
@@ -97,12 +105,34 @@ def test_providers_crosswalk():
     assert "other" not in providers
 
 
+def test_providers_crosswalk_includes_gateway_labs():
+    data = compute_providers([], [], NOW, ["alibaba", "callstack", "brand-new-lab"])
+    providers = {p["id"]: p for p in data["providers"]}
+    assert providers["qwen"]["vercel_labs"] == ["alibaba"]
+    assert (providers["callstack"]["name"], providers["callstack"]["openrouter_prefixes"]) == ("Callstack", [])
+    assert providers["callstack"]["mapped"] is True
+    assert providers["brand-new-lab"]["mapped"] is False
+
+
+def test_gateway_models_match_catalog_then_name_rule():
+    catalog = [
+        listing("openai/gpt-6:batch") | {"name": "OpenAI: GPT-6"},
+        listing("openai/gpt-6") | {"name": "OpenAI: GPT-6"},
+    ]
+    got = {m["name"]: m for m in describe_gateway_models(["GPT 6", "Claude Old 1", "Mystery", "Other"], catalog)}
+    assert got["GPT 6"] == {"name": "GPT 6", "provider_id": "openai", "catalog_id": "openai/gpt-6"}
+    assert (got["Claude Old 1"]["provider_id"], got["Claude Old 1"]["catalog_id"]) == ("anthropic", None)
+    assert got["Mystery"]["provider_id"] is None
+    assert "Other" not in got
+
+
 @pytest.fixture
 def written(monkeypatch):
     out = {}
     monkeypatch.setattr(publish, "write_latest", lambda key, data: out.update({key: data}))
     monkeypatch.setattr(publish, "load_manifest", lambda: {"sources": {"providers": {"last_success": "2025-12-31"}}})
-    monkeypatch.setattr(history_rollup, "load_rollup", lambda key: {"rows": [{"model": "a/x"}]})
+    rollups = {"rankings": [{"model": "a/x"}], "gateway_labs": [{"name": "zai"}]}
+    monkeypatch.setattr(history_rollup, "load_rollup", lambda key: {"rows": rollups[key]})
     return out
 
 
@@ -113,6 +143,8 @@ def test_run_identity_publishes_both(monkeypatch, written):
     statuses = pipeline.run_identity("2026-01-01")
     assert {k: v["status"] for k, v in statuses.items()} == {"providers": "ok", "model_identity": "ok"}
     assert set(written) == {"providers", "model_identity"}
+    providers = {p["id"]: p for p in written["providers"]["providers"]}
+    assert providers["z-ai"]["vercel_labs"] == ["zai"]
 
 
 def test_run_identity_degrades_without_catalog(monkeypatch, written):

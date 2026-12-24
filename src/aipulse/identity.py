@@ -9,8 +9,37 @@ the join.
 import re
 from collections.abc import Callable, Iterable
 
-from aipulse.config import PACKAGE_PROVIDERS
-from aipulse.providers import OTHER_PROVIDER_KEY, PREFIX_ALIASES, PROVIDER_MAP, provider_id, resolve_provider
+from aipulse.config import PACKAGE_PROVIDERS, VERCEL_LAB_ALIASES
+from aipulse.providers import (
+    GATEWAY_ONLY_PROVIDERS,
+    OTHER_PROVIDER_KEY,
+    PREFIX_ALIASES,
+    PROVIDER_MAP,
+    provider_id,
+    resolve_provider,
+)
+
+# Model-name openings that only one provider uses. Needed because Vercel names
+# models without a lab, and retired models are no longer in the catalog.
+_NAME_RULES = (
+    (r"claude", "anthropic"),
+    (r"gpt|o\d|codex", "openai"),
+    (r"gemini|gemma|nano banana", "google"),
+    (r"deepseek", "deepseek"),
+    (r"glm", "z-ai"),
+    (r"kimi", "moonshotai"),
+    (r"minimax", "minimax"),
+    (r"grok", "x-ai"),
+    (r"step", "stepfun"),
+    (r"nemotron", "nvidia"),
+    (r"beam", "reflection"),
+    (r"muse|llama", "meta"),
+    (r"qwen", "qwen"),
+    (r"nova|ergo", "amazon"),
+    (r"mistral|ministral|devstral|codestral|magistral|pixtral", "mistralai"),
+    (r"mimo", "xiaomi"),
+    (r"sonar", "perplexity"),
+)
 
 
 def build_catalog_index(catalog: list[dict]) -> dict[str, dict]:
@@ -95,22 +124,63 @@ def compute_model_identity(
     return {"generated_at": generated_at, "models": models}
 
 
-def compute_providers(slugs: Iterable[str], catalog: list[dict], generated_at: str) -> dict:
+def lab_provider_id(lab: str) -> str:
+    return VERCEL_LAB_ALIASES.get(lab, lab)
+
+
+def _name_key(name: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def describe_gateway_models(names: Iterable[str], catalog: list[dict]) -> list[dict]:
+    """Provider and catalog listing for Vercel's bare model names. Unmatched
+    names get null, never a guess; "Other" is a bucket, not a model."""
+    by_name: dict[str, dict] = {}
+    for m in sorted(catalog, key=lambda m: ":" in m["id"]):  # standard listing first
+        if not m["id"].startswith("~"):
+            by_name.setdefault(_name_key(m["name"].split(": ", 1)[-1]), m)
+    out = []
+    for name in sorted(set(names) - {"Other"}):
+        listing = by_name.get(_name_key(name))
+        rule = next((pid for pattern, pid in _NAME_RULES if re.match(pattern, name, re.IGNORECASE)), None)
+        out.append(
+            {
+                "name": name,
+                "provider_id": provider_id(listing["id"]) if listing else rule,
+                "catalog_id": listing["id"] if listing else None,
+            }
+        )
+    return out
+
+
+def compute_providers(
+    slugs: Iterable[str], catalog: list[dict], generated_at: str, gateway_labs: Iterable[str] = ()
+) -> dict:
     """Every known provider, plus any unmapped prefix seen in the data
     (flagged, so a new provider is visible instead of silently missing)."""
     seen = {s for s in slugs if s != OTHER_PROVIDER_KEY} | {m["id"] for m in catalog if "/" in m["id"]}
-    names = dict(PROVIDER_MAP)
+    names = PROVIDER_MAP | GATEWAY_ONLY_PROVIDERS
+    known = set(names)
+    labs: dict[str, list[str]] = {}
+    for lab in sorted(set(gateway_labs)):
+        labs.setdefault(lab_provider_id(lab), []).append(lab)
     for slug in sorted(seen):
         if provider_id(slug) not in names:
             names[provider_id(slug)] = resolve_provider(slug)
+    on_openrouter = set(PROVIDER_MAP) | {provider_id(s) for s in seen}
+    for pid in labs:
+        names.setdefault(pid, pid)
     return {
         "generated_at": generated_at,
         "providers": [
             {
                 "id": pid,
                 "name": name,
-                "mapped": pid in PROVIDER_MAP,
-                "openrouter_prefixes": [pid, *sorted(a for a, target in PREFIX_ALIASES.items() if target == pid)],
+                "mapped": pid in known,
+                "openrouter_prefixes": [pid, *sorted(a for a, target in PREFIX_ALIASES.items() if target == pid)]
+                if pid in on_openrouter
+                else [],
+                "vercel_labs": labs.get(pid, []),
                 "packages": [
                     {"ecosystem": eco, "package": pkg}
                     for (eco, pkg), owner in PACKAGE_PROVIDERS.items()

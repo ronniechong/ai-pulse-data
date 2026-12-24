@@ -60,6 +60,25 @@ before either is written; any failure leaves the last good pair in place
 else its provider, agrees) or `null` (unresolved, never guessed). A class is
 kept after its model leaves the catalog.
 
+## Vercel AI Gateway — shares must add up
+
+`gateway-labs-history.json` and `gateway-models-history.json` hold each day's
+share of tokens, spend and requests (text models only). Each file degrades on
+its own (`pipeline.py::run_gateway_rollup`). A fetch is rejected if any day's
+shares for a metric do not add up to 100% (within 0.5 points), or if the
+licence in the payload is no longer CC BY 4.0. Today is never stored, because
+the API serves it while it is still filling up.
+
+Models are fetched one day at a time: for longer ranges the API picks one set
+of models for the whole range, which misstates single days. The file therefore
+holds each day's top 10 per metric plus `Other`; `null` means outside that top
+10, not zero.
+
+Known upstream inconsistency: on some days up to 2026-01-24, Vercel's model
+shares for a provider add up to more than its lab share (by up to 16 points of
+spend). Both files store what Vercel published; do not combine or compare them
+before 2026-01-25.
+
 ## AI-transparency panel — no row-count gate
 
 `ai-transparency.json` is derived, not fetched (same category as

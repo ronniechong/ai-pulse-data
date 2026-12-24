@@ -138,3 +138,18 @@ uv run python scripts/ingest_geo_adoption.py
 uv run python scripts/ingest_occupations.py
 uv run python scripts/ingest_usage_profile.py
 ```
+
+## Monthly AI usage poll
+
+Epoch AI publishes a new wave of its US poll about once a month at
+`epoch.ai/data/polling`. The daily pipeline does not fetch it. When a wave
+appears, ingest it and commit `data/`:
+
+```
+uv run python scripts/ingest_ai_usage_poll.py YYYY-MM
+```
+
+The script stops if a question's wording is new or an AI service is unknown.
+Read the "changes in wording" note on the wave's page first. Only add the new
+wording to `ACCEPTED_WORDING` if the answers are still comparable; the March
+and July 2026 waves asked different questions and must stay out.

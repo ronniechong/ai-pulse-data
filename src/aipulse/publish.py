@@ -19,6 +19,7 @@ SOURCE_FILENAMES = {
     "ai_transparency": "ai-transparency.json",
     "providers": "providers.json",
     "model_identity": "model-identity.json",
+    "ai_usage_poll": "ai-usage-poll.json",
 }
 
 

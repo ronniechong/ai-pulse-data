@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:59:24.077416+00:00",
+  "generated_at": "2026-12-24T08:13:34.450260+00:00",
   "providers": [
     {
       "id": "aion-labs",
@@ -8,6 +8,7 @@
       "openrouter_prefixes": [
         "aion-labs"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -17,6 +18,7 @@
       "openrouter_prefixes": [
         "alibaba"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -24,6 +26,9 @@
       "name": "Amazon",
       "mapped": true,
       "openrouter_prefixes": [
+        "amazon"
+      ],
+      "vercel_labs": [
         "amazon"
       ],
       "packages": []
@@ -35,6 +40,7 @@
       "openrouter_prefixes": [
         "anthracite-org"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -42,6 +48,9 @@
       "name": "Anthropic",
       "mapped": true,
       "openrouter_prefixes": [
+        "anthropic"
+      ],
+      "vercel_labs": [
         "anthropic"
       ],
       "packages": [
@@ -62,6 +71,7 @@
       "openrouter_prefixes": [
         "arcee-ai"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -71,6 +81,7 @@
       "openrouter_prefixes": [
         "baai"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -80,6 +91,7 @@
       "openrouter_prefixes": [
         "baidu"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -90,6 +102,19 @@
         "bytedance-seed",
         "bytedance"
       ],
+      "vercel_labs": [
+        "bytedance"
+      ],
+      "packages": []
+    },
+    {
+      "id": "callstack",
+      "name": "Callstack",
+      "mapped": true,
+      "openrouter_prefixes": [],
+      "vercel_labs": [
+        "callstack"
+      ],
       "packages": []
     },
     {
@@ -99,6 +124,7 @@
       "openrouter_prefixes": [
         "cognitivecomputations"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -106,6 +132,9 @@
       "name": "Cohere",
       "mapped": true,
       "openrouter_prefixes": [
+        "cohere"
+      ],
+      "vercel_labs": [
         "cohere"
       ],
       "packages": []
@@ -117,6 +146,9 @@
       "openrouter_prefixes": [
         "deepseek"
       ],
+      "vercel_labs": [
+        "deepseek"
+      ],
       "packages": []
     },
     {
@@ -126,6 +158,7 @@
       "openrouter_prefixes": [
         "dots-studio"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -133,6 +166,9 @@
       "name": "Elorian",
       "mapped": true,
       "openrouter_prefixes": [
+        "elorian"
+      ],
+      "vercel_labs": [
         "elorian"
       ],
       "packages": []
@@ -144,6 +180,9 @@
       "openrouter_prefixes": [
         "fireworks"
       ],
+      "vercel_labs": [
+        "fireworks"
+      ],
       "packages": []
     },
     {
@@ -151,6 +190,9 @@
       "name": "Google",
       "mapped": true,
       "openrouter_prefixes": [
+        "google"
+      ],
+      "vercel_labs": [
         "google"
       ],
       "packages": [
@@ -175,6 +217,17 @@
       "openrouter_prefixes": [
         "gryphe"
       ],
+      "vercel_labs": [],
+      "packages": []
+    },
+    {
+      "id": "humansand",
+      "name": "Humans&",
+      "mapped": true,
+      "openrouter_prefixes": [],
+      "vercel_labs": [
+        "humansand"
+      ],
       "packages": []
     },
     {
@@ -184,6 +237,17 @@
       "openrouter_prefixes": [
         "ibm-granite"
       ],
+      "vercel_labs": [],
+      "packages": []
+    },
+    {
+      "id": "inception",
+      "name": "Inception",
+      "mapped": true,
+      "openrouter_prefixes": [],
+      "vercel_labs": [
+        "inception"
+      ],
       "packages": []
     },
     {
@@ -191,6 +255,9 @@
       "name": "InclusionAI",
       "mapped": true,
       "openrouter_prefixes": [
+        "inclusionai"
+      ],
+      "vercel_labs": [
         "inclusionai"
       ],
       "packages": []
@@ -202,6 +269,9 @@
       "openrouter_prefixes": [
         "inference-net"
       ],
+      "vercel_labs": [
+        "inference-net"
+      ],
       "packages": []
     },
     {
@@ -210,6 +280,17 @@
       "mapped": true,
       "openrouter_prefixes": [
         "infermatic"
+      ],
+      "vercel_labs": [],
+      "packages": []
+    },
+    {
+      "id": "interfaze",
+      "name": "Interfaze",
+      "mapped": true,
+      "openrouter_prefixes": [],
+      "vercel_labs": [
+        "interfaze"
       ],
       "packages": []
     },
@@ -220,6 +301,7 @@
       "openrouter_prefixes": [
         "intfloat"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -227,6 +309,9 @@
       "name": "MagicPath",
       "mapped": true,
       "openrouter_prefixes": [
+        "juice"
+      ],
+      "vercel_labs": [
         "juice"
       ],
       "packages": []
@@ -238,6 +323,7 @@
       "openrouter_prefixes": [
         "kt"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -247,6 +333,7 @@
       "openrouter_prefixes": [
         "kwaipilot"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -256,6 +343,7 @@
       "openrouter_prefixes": [
         "langchain"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -264,6 +352,19 @@
       "mapped": true,
       "openrouter_prefixes": [
         "liquid"
+      ],
+      "vercel_labs": [
+        "liquid"
+      ],
+      "packages": []
+    },
+    {
+      "id": "meituan",
+      "name": "Meituan",
+      "mapped": true,
+      "openrouter_prefixes": [],
+      "vercel_labs": [
+        "meituan"
       ],
       "packages": []
     },
@@ -275,6 +376,9 @@
         "meta",
         "meta-llama"
       ],
+      "vercel_labs": [
+        "meta"
+      ],
       "packages": []
     },
     {
@@ -284,6 +388,7 @@
       "openrouter_prefixes": [
         "microsoft"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -291,6 +396,9 @@
       "name": "MiniMax",
       "mapped": true,
       "openrouter_prefixes": [
+        "minimax"
+      ],
+      "vercel_labs": [
         "minimax"
       ],
       "packages": []
@@ -301,6 +409,9 @@
       "mapped": true,
       "openrouter_prefixes": [
         "mistralai"
+      ],
+      "vercel_labs": [
+        "mistral"
       ],
       "packages": [
         {
@@ -314,10 +425,23 @@
       ]
     },
     {
+      "id": "mixedbread",
+      "name": "Mixedbread",
+      "mapped": true,
+      "openrouter_prefixes": [],
+      "vercel_labs": [
+        "mixedbread"
+      ],
+      "packages": []
+    },
+    {
       "id": "moonshotai",
       "name": "Moonshot AI",
       "mapped": true,
       "openrouter_prefixes": [
+        "moonshotai"
+      ],
+      "vercel_labs": [
         "moonshotai"
       ],
       "packages": []
@@ -329,6 +453,9 @@
       "openrouter_prefixes": [
         "morph"
       ],
+      "vercel_labs": [
+        "morph"
+      ],
       "packages": []
     },
     {
@@ -338,6 +465,7 @@
       "openrouter_prefixes": [
         "motif-technologies"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -347,6 +475,7 @@
       "openrouter_prefixes": [
         "neversleep"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -356,6 +485,7 @@
       "openrouter_prefixes": [
         "nex-agi"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -365,6 +495,7 @@
       "openrouter_prefixes": [
         "nousresearch"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -374,6 +505,9 @@
       "openrouter_prefixes": [
         "nvidia"
       ],
+      "vercel_labs": [
+        "nvidia"
+      ],
       "packages": []
     },
     {
@@ -381,6 +515,9 @@
       "name": "OpenAI",
       "mapped": true,
       "openrouter_prefixes": [
+        "openai"
+      ],
+      "vercel_labs": [
         "openai"
       ],
       "packages": [
@@ -401,6 +538,7 @@
       "openrouter_prefixes": [
         "openchat"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -409,6 +547,17 @@
       "mapped": true,
       "openrouter_prefixes": [
         "openrouter"
+      ],
+      "vercel_labs": [],
+      "packages": []
+    },
+    {
+      "id": "paperinstruments",
+      "name": "Paper Instruments",
+      "mapped": true,
+      "openrouter_prefixes": [],
+      "vercel_labs": [
+        "paperinstruments"
       ],
       "packages": []
     },
@@ -419,6 +568,9 @@
       "openrouter_prefixes": [
         "particle-ai"
       ],
+      "vercel_labs": [
+        "particle"
+      ],
       "packages": []
     },
     {
@@ -428,6 +580,7 @@
       "openrouter_prefixes": [
         "perceptron"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -435,6 +588,9 @@
       "name": "Perplexity",
       "mapped": true,
       "openrouter_prefixes": [
+        "perplexity"
+      ],
+      "vercel_labs": [
         "perplexity"
       ],
       "packages": []
@@ -446,6 +602,7 @@
       "openrouter_prefixes": [
         "poolside"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -455,6 +612,7 @@
       "openrouter_prefixes": [
         "prime-intellect"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -463,6 +621,17 @@
       "mapped": true,
       "openrouter_prefixes": [
         "prism-ml"
+      ],
+      "vercel_labs": [],
+      "packages": []
+    },
+    {
+      "id": "quiverai",
+      "name": "QuiverAI",
+      "mapped": true,
+      "openrouter_prefixes": [],
+      "vercel_labs": [
+        "quiverai"
       ],
       "packages": []
     },
@@ -473,6 +642,9 @@
       "openrouter_prefixes": [
         "qwen"
       ],
+      "vercel_labs": [
+        "alibaba"
+      ],
       "packages": []
     },
     {
@@ -482,6 +654,7 @@
       "openrouter_prefixes": [
         "radixark"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -489,6 +662,9 @@
       "name": "Recursive",
       "mapped": true,
       "openrouter_prefixes": [
+        "recursive"
+      ],
+      "vercel_labs": [
         "recursive"
       ],
       "packages": []
@@ -500,6 +676,9 @@
       "openrouter_prefixes": [
         "reflection"
       ],
+      "vercel_labs": [
+        "reflection"
+      ],
       "packages": []
     },
     {
@@ -509,6 +688,7 @@
       "openrouter_prefixes": [
         "rekaai"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -518,6 +698,7 @@
       "openrouter_prefixes": [
         "relace"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -527,6 +708,7 @@
       "openrouter_prefixes": [
         "ricursiveai"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -534,6 +716,9 @@
       "name": "Sakana",
       "mapped": true,
       "openrouter_prefixes": [
+        "sakana"
+      ],
+      "vercel_labs": [
         "sakana"
       ],
       "packages": []
@@ -545,6 +730,7 @@
       "openrouter_prefixes": [
         "sao10k"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -552,6 +738,9 @@
       "name": "ScaleDown",
       "mapped": true,
       "openrouter_prefixes": [
+        "scaledown"
+      ],
+      "vercel_labs": [
         "scaledown"
       ],
       "packages": []
@@ -563,6 +752,7 @@
       "openrouter_prefixes": [
         "sentence-transformers"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -570,6 +760,9 @@
       "name": "Stealth (unnamed)",
       "mapped": true,
       "openrouter_prefixes": [
+        "stealth"
+      ],
+      "vercel_labs": [
         "stealth"
       ],
       "packages": []
@@ -581,6 +774,9 @@
       "openrouter_prefixes": [
         "stepfun"
       ],
+      "vercel_labs": [
+        "stepfun"
+      ],
       "packages": []
     },
     {
@@ -588,6 +784,9 @@
       "name": "Subquadratic",
       "mapped": true,
       "openrouter_prefixes": [
+        "subquadratic"
+      ],
+      "vercel_labs": [
         "subquadratic"
       ],
       "packages": []
@@ -599,6 +798,9 @@
       "openrouter_prefixes": [
         "tencent"
       ],
+      "vercel_labs": [
+        "tencent"
+      ],
       "packages": []
     },
     {
@@ -608,6 +810,7 @@
       "openrouter_prefixes": [
         "thedrummer"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -615,6 +818,9 @@
       "name": "Thinking Machines",
       "mapped": true,
       "openrouter_prefixes": [
+        "thinkingmachines"
+      ],
+      "vercel_labs": [
         "thinkingmachines"
       ],
       "packages": []
@@ -626,6 +832,7 @@
       "openrouter_prefixes": [
         "tngtech"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -635,6 +842,7 @@
       "openrouter_prefixes": [
         "typesafe"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -642,6 +850,9 @@
       "name": "Upstage",
       "mapped": true,
       "openrouter_prefixes": [
+        "upstage"
+      ],
+      "vercel_labs": [
         "upstage"
       ],
       "packages": []
@@ -653,6 +864,7 @@
       "openrouter_prefixes": [
         "writer"
       ],
+      "vercel_labs": [],
       "packages": []
     },
     {
@@ -661,6 +873,9 @@
       "mapped": true,
       "openrouter_prefixes": [
         "x-ai"
+      ],
+      "vercel_labs": [
+        "spacexai"
       ],
       "packages": []
     },
@@ -671,6 +886,9 @@
       "openrouter_prefixes": [
         "xiaomi"
       ],
+      "vercel_labs": [
+        "xiaomi"
+      ],
       "packages": []
     },
     {
@@ -679,6 +897,9 @@
       "mapped": true,
       "openrouter_prefixes": [
         "z-ai"
+      ],
+      "vercel_labs": [
+        "zai"
       ],
       "packages": []
     }

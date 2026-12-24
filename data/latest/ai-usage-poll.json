@@ -1,0 +1,240 @@
+{
+  "generated_at": "2026-12-24T08:07:10.590629+00:00",
+  "source": "Epoch AI, 'Polling on AI usage', in collaboration with Ipsos (epoch.ai/data/polling, CC BY)",
+  "population": "US adults",
+  "confidence_level": 0.9,
+  "waves": [
+    {
+      "wave": "2026-10",
+      "source_url": "https://epoch.ai/data/polling/2026-10",
+      "personal": {
+        "question": "This question is about personal use only. By \"personal use\" we mean any activity you do that is not part of a paid job. Which, if any, of the following AI services have you used in the past 7 days for personal use? Please select all that apply.",
+        "respondents": 2015,
+        "none": 0.4002,
+        "services": [
+          {
+            "service": "ChatGPT",
+            "provider_id": "openai",
+            "share": 0.3257,
+            "ci_low": 0.3084,
+            "ci_high": 0.3435
+          },
+          {
+            "service": "Google Gemini",
+            "provider_id": "google",
+            "share": 0.3109,
+            "ci_low": 0.2938,
+            "ci_high": 0.3284
+          },
+          {
+            "service": "Meta AI",
+            "provider_id": "meta",
+            "share": 0.108,
+            "ci_low": 0.0969,
+            "ci_high": 0.1202
+          },
+          {
+            "service": "Microsoft Copilot",
+            "provider_id": "microsoft",
+            "share": 0.1048,
+            "ci_low": 0.0939,
+            "ci_high": 0.1168
+          },
+          {
+            "service": "Claude",
+            "provider_id": "anthropic",
+            "share": 0.0651,
+            "ci_low": 0.0565,
+            "ci_high": 0.075
+          },
+          {
+            "service": "Grok",
+            "provider_id": "x-ai",
+            "share": 0.04,
+            "ci_low": 0.0333,
+            "ci_high": 0.0481
+          },
+          {
+            "service": "Perplexity",
+            "provider_id": "perplexity",
+            "share": 0.0217,
+            "ci_low": 0.0169,
+            "ci_high": 0.0279
+          }
+        ]
+      },
+      "work": {
+        "question": "This question is about work use only. By \"work\" we mean any activity you do to earn money: a full-time or part-time job, freelance or contract work, or running your own business, whether formal or informal. Which, if any, of these AI services have you used for work in the past 7 days? Please select all that apply.",
+        "respondents": 1291,
+        "none": 0.554,
+        "services": [
+          {
+            "service": "ChatGPT",
+            "provider_id": "openai",
+            "share": 0.1907,
+            "ci_low": 0.173,
+            "ci_high": 0.2097
+          },
+          {
+            "service": "Google Gemini",
+            "provider_id": "google",
+            "share": 0.1553,
+            "ci_low": 0.1392,
+            "ci_high": 0.173
+          },
+          {
+            "service": "Microsoft Copilot",
+            "provider_id": "microsoft",
+            "share": 0.149,
+            "ci_low": 0.1331,
+            "ci_high": 0.1664
+          },
+          {
+            "service": "Claude",
+            "provider_id": "anthropic",
+            "share": 0.0781,
+            "ci_low": 0.0664,
+            "ci_high": 0.0915
+          },
+          {
+            "service": "Meta AI",
+            "provider_id": "meta",
+            "share": 0.0306,
+            "ci_low": 0.0235,
+            "ci_high": 0.0397
+          },
+          {
+            "service": "Grok",
+            "provider_id": "x-ai",
+            "share": 0.0148,
+            "ci_low": 0.0101,
+            "ci_high": 0.0216
+          },
+          {
+            "service": "Perplexity",
+            "provider_id": "perplexity",
+            "share": 0.0054,
+            "ci_low": 0.0029,
+            "ci_high": 0.0101
+          }
+        ]
+      }
+    },
+    {
+      "wave": "2026-11",
+      "source_url": "https://epoch.ai/data/polling/2026-11",
+      "personal": {
+        "question": "This question is about personal use only. By \"personal use\" we mean any activity you do that is not part of a paid job. Which, if any, of the following AI services have you used for personal use in the past 7 days? Please select all that apply.",
+        "respondents": 2013,
+        "none": 0.3828,
+        "services": [
+          {
+            "service": "ChatGPT",
+            "provider_id": "openai",
+            "share": 0.3547,
+            "ci_low": 0.3368,
+            "ci_high": 0.3729
+          },
+          {
+            "service": "Google Gemini",
+            "provider_id": "google",
+            "share": 0.2923,
+            "ci_low": 0.2754,
+            "ci_high": 0.3098
+          },
+          {
+            "service": "Meta AI",
+            "provider_id": "meta",
+            "share": 0.1204,
+            "ci_low": 0.1087,
+            "ci_high": 0.1333
+          },
+          {
+            "service": "Microsoft Copilot",
+            "provider_id": "microsoft",
+            "share": 0.1064,
+            "ci_low": 0.0953,
+            "ci_high": 0.1187
+          },
+          {
+            "service": "Claude",
+            "provider_id": "anthropic",
+            "share": 0.0698,
+            "ci_low": 0.0608,
+            "ci_high": 0.0801
+          },
+          {
+            "service": "Grok",
+            "provider_id": "x-ai",
+            "share": 0.0423,
+            "ci_low": 0.0354,
+            "ci_high": 0.0506
+          },
+          {
+            "service": "Perplexity",
+            "provider_id": "perplexity",
+            "share": 0.0155,
+            "ci_low": 0.0115,
+            "ci_high": 0.021
+          }
+        ]
+      },
+      "work": {
+        "question": "This question is about work use only. By \"work\" we mean any activity you do to earn money: a full-time or part-time job, freelance or contract work, or running your own business, whether formal or informal. Which, if any, of these AI services have you used for work in the past 7 days? Please select all that apply.",
+        "respondents": 1298,
+        "none": 0.522,
+        "services": [
+          {
+            "service": "ChatGPT",
+            "provider_id": "openai",
+            "share": 0.2067,
+            "ci_low": 0.1883,
+            "ci_high": 0.2265
+          },
+          {
+            "service": "Microsoft Copilot",
+            "provider_id": "microsoft",
+            "share": 0.1835,
+            "ci_low": 0.166,
+            "ci_high": 0.2024
+          },
+          {
+            "service": "Google Gemini",
+            "provider_id": "google",
+            "share": 0.1441,
+            "ci_low": 0.1284,
+            "ci_high": 0.1615
+          },
+          {
+            "service": "Claude",
+            "provider_id": "anthropic",
+            "share": 0.0846,
+            "ci_low": 0.0724,
+            "ci_high": 0.0987
+          },
+          {
+            "service": "Meta AI",
+            "provider_id": "meta",
+            "share": 0.0289,
+            "ci_low": 0.022,
+            "ci_high": 0.0379
+          },
+          {
+            "service": "Grok",
+            "provider_id": "x-ai",
+            "share": 0.0086,
+            "ci_low": 0.0052,
+            "ci_high": 0.0141
+          },
+          {
+            "service": "Perplexity",
+            "provider_id": "perplexity",
+            "share": 0.0069,
+            "ci_low": 0.0039,
+            "ci_high": 0.012
+          }
+        ]
+      }
+    }
+  ]
+}

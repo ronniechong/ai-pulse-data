@@ -92,6 +92,19 @@ PROVIDER_MAP: dict[str, str] = {
     "writer": "Writer",
 }
 
+# Providers seen on Vercel AI Gateway but in no OpenRouter ranking or catalog.
+# Their id is Vercel's lab id.
+GATEWAY_ONLY_PROVIDERS: dict[str, str] = {
+    "callstack": "Callstack",
+    "humansand": "Humans&",
+    "inception": "Inception",
+    "interfaze": "Interfaze",
+    "meituan": "Meituan",
+    "mixedbread": "Mixedbread",
+    "paperinstruments": "Paper Instruments",
+    "quiverai": "QuiverAI",
+}
+
 # other prefix -> provider id. Meta's models moved from meta-llama to meta.
 PREFIX_ALIASES: dict[str, str] = {
     "meta-llama": "meta",

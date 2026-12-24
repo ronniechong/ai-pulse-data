@@ -59,6 +59,8 @@ ROLLUP_FILENAMES = {
     "rankings_daily_totals": "rankings-totals-history.json",
     # ~20 rows/day, small enough to stay one file and be served as-is.
     "package_downloads": "package-downloads-history.json",
+    "gateway_labs": "gateway-labs-history.json",
+    "gateway_models": "gateway-models-history.json",
 }
 
 # Trailing window (days) re-fetched from ClickPy into sdk-geo-history on every
@@ -138,6 +140,22 @@ PACKAGE_PROVIDERS = {
     ("pypi", "google-generativeai"): "google",
     ("pypi", "mistralai"): "mistralai",
 }
+
+# Vercel AI Gateway leaderboard export (no key, CC BY 4.0, cached 24h).
+VERCEL_LEADERBOARD_URL = "https://vercel.com/api/ai/leaderboard-export"
+VERCEL_HISTORY_FLOOR = "2025-10-01"  # earliest date the API accepts
+VERCEL_MAX_WINDOW_DAYS = 60
+VERCEL_WINDOW_DAYS = 7  # trailing days re-fetched each run, so revisions heal
+# Vercel lab id -> provider id, only where the two differ.
+VERCEL_LAB_ALIASES = {
+    "alibaba": "qwen",
+    "bytedance": "bytedance-seed",
+    "mistral": "mistralai",
+    "particle": "particle-ai",
+    "spacexai": "x-ai",
+    "zai": "z-ai",
+}
+
 NPM_DOWNLOADS_URL = "https://api.npmjs.org/downloads/range"
 PYPISTATS_URL = "https://pypistats.org/api/packages"
 NPM_MAX_WINDOW_DAYS = 540  # API caps a range at 18 months

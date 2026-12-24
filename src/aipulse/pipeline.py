@@ -11,12 +11,14 @@ from aipulse.config import (
     ROLLUP_FILENAMES,
     SDK_GEO_HISTORY_WINDOW_DAYS,
     SDK_PACKAGES,
+    VERCEL_HISTORY_FLOOR,
+    VERCEL_WINDOW_DAYS,
 )
 from aipulse.errors import SourceFetchError
 from aipulse.facts import compute_facts
-from aipulse.fetchers import clickpy, huggingface, openrouter, package_downloads
+from aipulse.fetchers import clickpy, huggingface, openrouter, package_downloads, vercel_gateway
 from aipulse.geo_regions import compute_geo_regions
-from aipulse.identity import compute_model_identity, compute_providers
+from aipulse.identity import compute_model_identity, compute_providers, describe_gateway_models
 from aipulse.sdk_geo_trend import compute_sdk_geo_trend
 from aipulse.transform import (
     transform_apps,
@@ -186,6 +188,38 @@ def run_package_downloads_rollup(today_str: str) -> dict:
     return {"status": "degraded", "last_success": prior_entry.get("last_success"), "path": path, "error": error}
 
 
+def run_gateway_rollup(source_key: str, fetch: Callable, today_str: str) -> dict:
+    """Extends one Vercel AI Gateway history file. Seeds itself from
+    VERCEL_HISTORY_FLOOR, and reaches back past the usual window if earlier
+    runs were missed. Ends yesterday (UTC): the API also serves today, but
+    that day is still filling up."""
+    path = f"data/latest/{ROLLUP_FILENAMES[source_key]}"
+    try:
+        existing = history_rollup.load_rollup(source_key)["rows"]
+        end = datetime.now(UTC).date() - timedelta(days=1)
+        if existing:
+            last = date.fromisoformat(max(r["date"] for r in existing))
+            start = min(end - timedelta(days=VERCEL_WINDOW_DAYS - 1), last + timedelta(days=1))
+        else:
+            start = date.fromisoformat(VERCEL_HISTORY_FLOOR)
+        new_rows = fetch(start, end)
+        if not new_rows:
+            raise SourceFetchError(f"Vercel returned no rows for {start}..{end}")
+        merged = history_rollup.merge_gateway_rows(existing, new_rows)
+        extra = {"source": "Vercel AI Gateway Leaderboard Data (vercel.com/ai-gateway/leaderboards, CC BY 4.0)"}
+        if source_key == "gateway_models":
+            catalog = (publish.load_previous("models") or {}).get("models", [])
+            extra["models"] = describe_gateway_models((r["name"] for r in merged), catalog)
+        history_rollup.save_rollup(source_key, merged, extra=extra)
+        print(f"[{source_key}] published ok")
+        return {"status": "ok", "last_success": today_str, "path": path}
+    except SourceFetchError as e:
+        prior_entry = publish.load_manifest().get("sources", {}).get(source_key, {})
+        print(f"[{source_key}] DEGRADED: {e}", file=sys.stderr)
+        notify.notify(title=f"AI Pulse: {source_key} degraded", message=str(e), priority="high", tags="warning")
+        return {"status": "degraded", "last_success": prior_entry.get("last_success"), "path": path, "error": str(e)}
+
+
 def run_sdk_geo_trend(today_str: str) -> dict:
     """Derives sdk-geo-trend.json (small per-region/per-package daily
     summary) from whatever is currently in the sdk-geo-history rollup — pure
@@ -242,7 +276,8 @@ def run_identity(today_str: str) -> dict[str, dict]:
         slugs = {r["model"] for r in rows}
         # Compute both before writing either, so the two files never disagree.
         identity = compute_model_identity(slugs, catalog, publish.load_previous("model_identity"), generated_at)
-        providers = compute_providers(slugs, catalog, generated_at)
+        labs = {r["name"] for r in history_rollup.load_rollup("gateway_labs")["rows"]}
+        providers = compute_providers(slugs, catalog, generated_at, labs)
         publish.write_latest("model_identity", identity)
         publish.write_latest("providers", providers)
         print("[identity] published ok")
@@ -372,6 +407,8 @@ def main() -> None:
     statuses["sdk_geo_trend"] = run_sdk_geo_trend(today_str)
     statuses["package_downloads"] = run_package_downloads_rollup(today_str)
     statuses["geo_regions"] = run_geo_regions(today_str)
+    statuses["gateway_labs"] = run_gateway_rollup("gateway_labs", vercel_gateway.fetch_labs, today_str)
+    statuses["gateway_models"] = run_gateway_rollup("gateway_models", vercel_gateway.fetch_models, today_str)
     statuses.update(run_identity(today_str))
     statuses["facts"] = run_facts_and_commentary(today_str, statuses["rankings"], statuses["rankings_history"])
     statuses["commentary_archive"] = run_commentary_archive(today_str)
