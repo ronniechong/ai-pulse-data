@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:13:34.450260+00:00",
+  "generated_at": "2026-12-25T07:12:33.316515+00:00",
   "models": [
     {
       "model": "alibaba/tongyi-deepresearch-30b-a3b",
@@ -3010,6 +3010,13 @@
       "catalog_id": null,
       "is_open_weight": true,
       "open_weight_basis": "rule"
+    },
+    {
+      "model": "tencent/hy4.1-flash-20261224",
+      "provider_id": "tencent",
+      "catalog_id": "tencent/hy4.1-flash",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
     },
     {
       "model": "thedrummer/rocinante-12b",

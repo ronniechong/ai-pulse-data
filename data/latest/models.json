@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:53:54.983991+00:00",
+  "generated_at": "2026-12-25T07:11:59.374283+00:00",
   "source": "OpenRouter (openrouter.ai/models); benchmarks: Artificial Analysis via OpenRouter",
   "models": [
     {
@@ -183,8 +183,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.5,
-      "price_completion_per_m": 1.33,
+      "price_prompt_per_m": 0.485,
+      "price_completion_per_m": 1.466,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1579,7 +1579,7 @@
         "text"
       ],
       "price_prompt_per_m": 0.89,
-      "price_completion_per_m": 1.5016,
+      "price_completion_per_m": 1.5069,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1601,8 +1601,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.55,
-      "price_completion_per_m": 2.0,
+      "price_prompt_per_m": 1.32,
+      "price_completion_per_m": 3.96,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1649,8 +1649,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.098,
-      "price_completion_per_m": 0.294,
+      "price_prompt_per_m": 0.04,
+      "price_completion_per_m": 0.3,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1733,13 +1733,13 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.02,
-      "price_completion_per_m": 0.1,
+      "price_prompt_per_m": 0.013,
+      "price_completion_per_m": 0.21,
       "free": false,
       "reasoning": true,
       "tools": true,
       "benchmarks": {
-        "intelligence_index": 38,
+        "intelligence_index": 40,
         "coding_index": null,
         "agentic_index": null
       }
@@ -1761,13 +1761,13 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.035,
-      "price_completion_per_m": 0.133,
+      "price_prompt_per_m": 0.027,
+      "price_completion_per_m": 0.159,
       "free": false,
       "reasoning": true,
       "tools": true,
       "benchmarks": {
-        "intelligence_index": 38,
+        "intelligence_index": 40,
         "coding_index": null,
         "agentic_index": null
       }
@@ -1795,7 +1795,7 @@
       "reasoning": true,
       "tools": true,
       "benchmarks": {
-        "intelligence_index": 38,
+        "intelligence_index": 40,
         "coding_index": null,
         "agentic_index": null
       }
@@ -2729,7 +2729,7 @@
       "reasoning": true,
       "tools": true,
       "benchmarks": {
-        "intelligence_index": 50,
+        "intelligence_index": 51,
         "coding_index": null,
         "agentic_index": null
       }
@@ -2760,7 +2760,7 @@
       "reasoning": true,
       "tools": true,
       "benchmarks": {
-        "intelligence_index": 50,
+        "intelligence_index": 51,
         "coding_index": null,
         "agentic_index": null
       }
@@ -3229,8 +3229,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.2,
-      "price_completion_per_m": 0.4,
+      "price_prompt_per_m": 0.069,
+      "price_completion_per_m": 0.115,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3477,7 +3477,7 @@
       "reasoning": true,
       "tools": true,
       "benchmarks": {
-        "intelligence_index": 29,
+        "intelligence_index": 30,
         "coding_index": null,
         "agentic_index": null
       }
@@ -3707,8 +3707,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.05,
-      "price_completion_per_m": 0.08,
+      "price_prompt_per_m": 0.02,
+      "price_completion_per_m": 0.04,
       "free": false,
       "reasoning": false,
       "tools": true,
@@ -4479,7 +4479,7 @@
       "reasoning": true,
       "tools": true,
       "benchmarks": {
-        "intelligence_index": 33,
+        "intelligence_index": 34,
         "coding_index": null,
         "agentic_index": null
       }
@@ -5030,8 +5030,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 1.85,
-      "price_completion_per_m": 9.5,
+      "price_prompt_per_m": 2.3,
+      "price_completion_per_m": 12.0,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -7965,7 +7965,7 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.1,
+      "price_prompt_per_m": 0.09,
       "price_completion_per_m": 0.3,
       "free": false,
       "reasoning": false,
@@ -9401,7 +9401,7 @@
       "reasoning": true,
       "tools": true,
       "benchmarks": {
-        "intelligence_index": 36,
+        "intelligence_index": 37,
         "coding_index": null,
         "agentic_index": null
       }
@@ -9430,7 +9430,7 @@
       "reasoning": true,
       "tools": true,
       "benchmarks": {
-        "intelligence_index": 37,
+        "intelligence_index": 38,
         "coding_index": null,
         "agentic_index": null
       }
@@ -9789,31 +9789,6 @@
         "coding_index": null,
         "agentic_index": null
       }
-    },
-    {
-      "id": "thinkingmachines/inkling-small",
-      "canonical_slug": "thinkingmachines/inkling-small-20260730",
-      "name": "Thinking Machines: Inkling Small",
-      "provider": "thinkingmachines",
-      "created": "2026-07-30",
-      "context_length": 524288,
-      "is_open_weight": true,
-      "hugging_face_id": "thinkingmachines/Inkling-Small",
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.45,
-      "price_completion_per_m": 1.2,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
     },
     {
       "id": "thinkingmachines/inkling-small:batch",
@@ -10529,8 +10504,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.0774,
-      "price_completion_per_m": 1.554,
+      "price_prompt_per_m": 0.45,
+      "price_completion_per_m": 2.0,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -10936,8 +10911,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.02,
-      "price_completion_per_m": 0.1,
+      "price_prompt_per_m": 0.013,
+      "price_completion_per_m": 0.21,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -10983,8 +10958,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.55,
-      "price_completion_per_m": 2.0,
+      "price_prompt_per_m": 1.32,
+      "price_completion_per_m": 3.96,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -11191,8 +11166,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 1.85,
-      "price_completion_per_m": 9.5,
+      "price_prompt_per_m": 2.3,
+      "price_completion_per_m": 12.0,
       "free": false,
       "reasoning": true,
       "tools": true,
