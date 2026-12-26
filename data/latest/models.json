@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:11:59.374283+00:00",
+  "generated_at": "2026-12-26T06:52:04.856827+00:00",
   "source": "OpenRouter (openrouter.ai/models); benchmarks: Artificial Analysis via OpenRouter",
   "models": [
     {
@@ -1733,8 +1733,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.013,
-      "price_completion_per_m": 0.21,
+      "price_prompt_per_m": 0.02,
+      "price_completion_per_m": 0.1,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1761,8 +1761,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.027,
-      "price_completion_per_m": 0.159,
+      "price_prompt_per_m": 0.026,
+      "price_completion_per_m": 0.151,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3154,8 +3154,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.075,
-      "price_completion_per_m": 0.225,
+      "price_prompt_per_m": 0.05625,
+      "price_completion_per_m": 0.16875,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3230,7 +3230,7 @@
         "text"
       ],
       "price_prompt_per_m": 0.069,
-      "price_completion_per_m": 0.115,
+      "price_completion_per_m": 0.116,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -4983,6 +4983,35 @@
       "tools": true,
       "benchmarks": {
         "intelligence_index": 43,
+        "coding_index": null,
+        "agentic_index": null
+      }
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "canonical_slug": "moonshotai/kimi-k3.2-flash-20261221",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "provider": "moonshotai",
+      "created": "2026-12-25",
+      "context_length": 1048576,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "knowledge_cutoff": null,
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.3,
+      "price_completion_per_m": 1.2,
+      "free": false,
+      "reasoning": true,
+      "tools": true,
+      "benchmarks": {
+        "intelligence_index": 44,
         "coding_index": null,
         "agentic_index": null
       }
@@ -8300,8 +8329,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.45,
-      "price_completion_per_m": 3.0,
+      "price_prompt_per_m": 0.5,
+      "price_completion_per_m": 3.6,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -9579,6 +9608,30 @@
       ],
       "price_prompt_per_m": 0.035,
       "price_completion_per_m": 0.1405,
+      "free": false,
+      "reasoning": true,
+      "tools": true,
+      "benchmarks": null
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "canonical_slug": "tencent/hy4.1-flash-20261224",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "provider": "tencent",
+      "created": "2026-12-24",
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "hugging_face_id": "tencent/Hy4.1-flash",
+      "knowledge_cutoff": null,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.15,
+      "price_completion_per_m": 0.6,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -10911,8 +10964,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.013,
-      "price_completion_per_m": 0.21,
+      "price_prompt_per_m": 0.02,
+      "price_completion_per_m": 0.1,
       "free": false,
       "reasoning": true,
       "tools": true,

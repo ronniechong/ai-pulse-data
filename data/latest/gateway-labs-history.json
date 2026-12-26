@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:12:28.356260+00:00",
+  "generated_at": "2026-12-26T06:52:34.641344+00:00",
   "source": "Vercel AI Gateway Leaderboard Data (vercel.com/ai-gateway/leaderboards, CC BY 4.0)",
   "rows": [
     {
@@ -63278,72 +63278,72 @@
     {
       "date": "2026-12-22",
       "name": "deepseek",
-      "tokens": 0.244691,
+      "tokens": 0.244685,
       "spend": 0.043985,
-      "requests": 0.321419
+      "requests": 0.321409
     },
     {
       "date": "2026-12-22",
       "name": "zai",
-      "tokens": 0.171566,
-      "spend": 0.114818,
-      "requests": 0.091434
+      "tokens": 0.171561,
+      "spend": 0.114817,
+      "requests": 0.091431
     },
     {
       "date": "2026-12-22",
       "name": "reflection",
-      "tokens": 0.14921,
+      "tokens": 0.149207,
       "spend": 8e-06,
       "requests": 0.030326
     },
     {
       "date": "2026-12-22",
       "name": "anthropic",
-      "tokens": 0.141078,
-      "spend": 0.457736,
-      "requests": 0.124439
+      "tokens": 0.141075,
+      "spend": 0.457733,
+      "requests": 0.124435
     },
     {
       "date": "2026-12-22",
       "name": "openai",
-      "tokens": 0.117985,
-      "spend": 0.196071,
-      "requests": 0.221049
+      "tokens": 0.117982,
+      "spend": 0.196069,
+      "requests": 0.221042
     },
     {
       "date": "2026-12-22",
       "name": "nvidia",
-      "tokens": 0.059467,
+      "tokens": 0.059465,
       "spend": 0.000311,
-      "requests": 0.024576
+      "requests": 0.024575
     },
     {
       "date": "2026-12-22",
       "name": "google",
-      "tokens": 0.034452,
-      "spend": 0.100444,
-      "requests": 0.098059
+      "tokens": 0.034451,
+      "spend": 0.100443,
+      "requests": 0.098056
     },
     {
       "date": "2026-12-22",
       "name": "meta",
-      "tokens": 0.030128,
+      "tokens": 0.030127,
       "spend": 0.008386,
-      "requests": 0.029002
+      "requests": 0.029001
     },
     {
       "date": "2026-12-22",
       "name": "alibaba",
       "tokens": 0.011962,
       "spend": 0.015388,
-      "requests": 0.034326
+      "requests": 0.034325
     },
     {
       "date": "2026-12-22",
       "name": "moonshotai",
-      "tokens": 0.010766,
-      "spend": 0.031187,
-      "requests": 0.006577
+      "tokens": 0.010792,
+      "spend": 0.031194,
+      "requests": 0.006607
     },
     {
       "date": "2026-12-22",
@@ -63504,7 +63504,7 @@
       "name": "sakana",
       "tokens": 1e-06,
       "spend": 5.9e-05,
-      "requests": 3.3e-05
+      "requests": 3.2e-05
     },
     {
       "date": "2026-12-22",
@@ -63880,14 +63880,14 @@
     {
       "date": "2026-12-24",
       "name": "deepseek",
-      "tokens": 0.266453,
+      "tokens": 0.266452,
       "spend": 0.046524,
       "requests": 0.267531
     },
     {
       "date": "2026-12-24",
       "name": "zai",
-      "tokens": 0.217746,
+      "tokens": 0.217745,
       "spend": 0.198496,
       "requests": 0.130282
     },
@@ -63901,21 +63901,21 @@
     {
       "date": "2026-12-24",
       "name": "anthropic",
-      "tokens": 0.109618,
+      "tokens": 0.109617,
       "spend": 0.383702,
       "requests": 0.124187
     },
     {
       "date": "2026-12-24",
       "name": "openai",
-      "tokens": 0.090072,
+      "tokens": 0.090075,
       "spend": 0.157432,
       "requests": 0.207032
     },
     {
       "date": "2026-12-24",
       "name": "nvidia",
-      "tokens": 0.061731,
+      "tokens": 0.06173,
       "spend": 0.000317,
       "requests": 0.030893
     },
@@ -64177,6 +64177,307 @@
       "tokens": 0.0,
       "spend": 0.0,
       "requests": 2.3e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "deepseek",
+      "tokens": 0.273903,
+      "spend": 0.050279,
+      "requests": 0.274458
+    },
+    {
+      "date": "2026-12-25",
+      "name": "zai",
+      "tokens": 0.211627,
+      "spend": 0.196967,
+      "requests": 0.109399
+    },
+    {
+      "date": "2026-12-25",
+      "name": "reflection",
+      "tokens": 0.180934,
+      "spend": 0.000411,
+      "requests": 0.055129
+    },
+    {
+      "date": "2026-12-25",
+      "name": "anthropic",
+      "tokens": 0.091911,
+      "spend": 0.384366,
+      "requests": 0.115946
+    },
+    {
+      "date": "2026-12-25",
+      "name": "openai",
+      "tokens": 0.084523,
+      "spend": 0.184387,
+      "requests": 0.205342
+    },
+    {
+      "date": "2026-12-25",
+      "name": "nvidia",
+      "tokens": 0.066137,
+      "spend": 0.000192,
+      "requests": 0.03515
+    },
+    {
+      "date": "2026-12-25",
+      "name": "google",
+      "tokens": 0.03149,
+      "spend": 0.116458,
+      "requests": 0.126111
+    },
+    {
+      "date": "2026-12-25",
+      "name": "meta",
+      "tokens": 0.024408,
+      "spend": 0.006372,
+      "requests": 0.023143
+    },
+    {
+      "date": "2026-12-25",
+      "name": "stealth",
+      "tokens": 0.010511,
+      "spend": 0.0,
+      "requests": 0.006605
+    },
+    {
+      "date": "2026-12-25",
+      "name": "spacexai",
+      "tokens": 0.0052,
+      "spend": 0.035431,
+      "requests": 0.005198
+    },
+    {
+      "date": "2026-12-25",
+      "name": "moonshotai",
+      "tokens": 0.003123,
+      "spend": 0.019339,
+      "requests": 0.005507
+    },
+    {
+      "date": "2026-12-25",
+      "name": "alibaba",
+      "tokens": 0.003085,
+      "spend": 0.001652,
+      "requests": 0.02431
+    },
+    {
+      "date": "2026-12-25",
+      "name": "mistral",
+      "tokens": 0.002766,
+      "spend": 0.001016,
+      "requests": 0.002576
+    },
+    {
+      "date": "2026-12-25",
+      "name": "recursive",
+      "tokens": 0.002449,
+      "spend": 0.0,
+      "requests": 0.00242
+    },
+    {
+      "date": "2026-12-25",
+      "name": "xiaomi",
+      "tokens": 0.001782,
+      "spend": 0.000217,
+      "requests": 0.001494
+    },
+    {
+      "date": "2026-12-25",
+      "name": "amazon",
+      "tokens": 0.001496,
+      "spend": 0.000875,
+      "requests": 0.001354
+    },
+    {
+      "date": "2026-12-25",
+      "name": "minimax",
+      "tokens": 0.001379,
+      "spend": 0.000641,
+      "requests": 0.001361
+    },
+    {
+      "date": "2026-12-25",
+      "name": "tencent",
+      "tokens": 0.001101,
+      "spend": 0.000574,
+      "requests": 0.001607
+    },
+    {
+      "date": "2026-12-25",
+      "name": "subquadratic",
+      "tokens": 0.00096,
+      "spend": 6.4e-05,
+      "requests": 0.000726
+    },
+    {
+      "date": "2026-12-25",
+      "name": "thinkingmachines",
+      "tokens": 0.000926,
+      "spend": 0.000267,
+      "requests": 0.000932
+    },
+    {
+      "date": "2026-12-25",
+      "name": "particle",
+      "tokens": 8.8e-05,
+      "spend": 2.6e-05,
+      "requests": 0.00024
+    },
+    {
+      "date": "2026-12-25",
+      "name": "inception",
+      "tokens": 8.2e-05,
+      "spend": 4.4e-05,
+      "requests": 0.000124
+    },
+    {
+      "date": "2026-12-25",
+      "name": "perplexity",
+      "tokens": 6.3e-05,
+      "spend": 0.000161,
+      "requests": 0.000397
+    },
+    {
+      "date": "2026-12-25",
+      "name": "humansand",
+      "tokens": 2.6e-05,
+      "spend": 5.5e-05,
+      "requests": 6.8e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "meituan",
+      "tokens": 7e-06,
+      "spend": 6e-06,
+      "requests": 2.2e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "upstage",
+      "tokens": 7e-06,
+      "spend": 1e-06,
+      "requests": 3.4e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "morph",
+      "tokens": 4e-06,
+      "spend": 2.8e-05,
+      "requests": 2.6e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "scaledown",
+      "tokens": 3e-06,
+      "spend": 0.0,
+      "requests": 1.4e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "inclusionai",
+      "tokens": 1e-06,
+      "spend": 3e-06,
+      "requests": 3.2e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "interfaze",
+      "tokens": 1e-06,
+      "spend": 6e-06,
+      "requests": 1.3e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "juice",
+      "tokens": 1e-06,
+      "spend": 8.2e-05,
+      "requests": 1e-06
+    },
+    {
+      "date": "2026-12-25",
+      "name": "paperinstruments",
+      "tokens": 1e-06,
+      "spend": 2e-06,
+      "requests": 3.2e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "sakana",
+      "tokens": 1e-06,
+      "spend": 4.1e-05,
+      "requests": 5.2e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "stepfun",
+      "tokens": 1e-06,
+      "spend": 3e-06,
+      "requests": 5.6e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "bytedance",
+      "tokens": 0.0,
+      "spend": 1e-06,
+      "requests": 1.3e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "callstack",
+      "tokens": 0.0,
+      "spend": 1e-06,
+      "requests": 1.3e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "cohere",
+      "tokens": 0.0,
+      "spend": 1e-06,
+      "requests": 1.4e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "elorian",
+      "tokens": 0.0,
+      "spend": 0.0,
+      "requests": 1.3e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "fireworks",
+      "tokens": 0.0,
+      "spend": 2e-06,
+      "requests": 1.3e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "inference-net",
+      "tokens": 0.0,
+      "spend": 0.0,
+      "requests": 2.6e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "liquid",
+      "tokens": 0.0,
+      "spend": 0.0,
+      "requests": 9e-06
+    },
+    {
+      "date": "2026-12-25",
+      "name": "mixedbread",
+      "tokens": 0.0,
+      "spend": 0.0,
+      "requests": 1.3e-05
+    },
+    {
+      "date": "2026-12-25",
+      "name": "quiverai",
+      "tokens": 0.0,
+      "spend": 2.7e-05,
+      "requests": 6e-06
     }
   ]
 }

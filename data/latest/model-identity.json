@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:12:33.316515+00:00",
+  "generated_at": "2026-12-26T06:52:39.503504+00:00",
   "models": [
     {
       "model": "alibaba/tongyi-deepresearch-30b-a3b",
@@ -3370,6 +3370,13 @@
     },
     {
       "model": "z-ai/glm-5.3-20260816",
+      "provider_id": "z-ai",
+      "catalog_id": "z-ai/glm-5.3",
+      "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "z-ai/glm-5.3-20260816:free",
       "provider_id": "z-ai",
       "catalog_id": "z-ai/glm-5.3",
       "is_open_weight": true,
