@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:52:04.856827+00:00",
+  "generated_at": "2026-12-27T06:43:38.366556+00:00",
   "source": "OpenRouter (openrouter.ai/models); benchmarks: Artificial Analysis via OpenRouter",
   "models": [
     {
@@ -210,8 +210,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.85,
-      "price_completion_per_m": 2.65,
+      "price_prompt_per_m": 1.6,
+      "price_completion_per_m": 5.05,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1470,6 +1470,29 @@
       "benchmarks": null
     },
     {
+      "id": "deepseek/deepseek-v3.2:tee",
+      "canonical_slug": "deepseek/deepseek-v3.2-20251201",
+      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "provider": "deepseek",
+      "created": "2025-12-01",
+      "context_length": 163840,
+      "is_open_weight": true,
+      "hugging_face_id": "deepseek-ai/DeepSeek-V3.2",
+      "knowledge_cutoff": null,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 1.42,
+      "price_completion_per_m": 4.7,
+      "free": false,
+      "reasoning": true,
+      "tools": true,
+      "benchmarks": null
+    },
+    {
       "id": "deepseek/deepseek-v4-flash",
       "canonical_slug": "deepseek/deepseek-v4-flash-20260423",
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
@@ -1625,8 +1648,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.13,
-      "price_completion_per_m": 0.59,
+      "price_prompt_per_m": 0.05,
+      "price_completion_per_m": 0.24,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1705,8 +1728,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.21,
-      "price_completion_per_m": 1.1,
+      "price_prompt_per_m": 0.3,
+      "price_completion_per_m": 1.2,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1761,8 +1784,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.026,
-      "price_completion_per_m": 0.151,
+      "price_prompt_per_m": 0.022,
+      "price_completion_per_m": 0.128,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3106,7 +3129,7 @@
         "text"
       ],
       "price_prompt_per_m": 0.08,
-      "price_completion_per_m": 0.16,
+      "price_completion_per_m": 0.45,
       "free": false,
       "reasoning": false,
       "tools": true,
@@ -3229,8 +3252,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.069,
-      "price_completion_per_m": 0.116,
+      "price_prompt_per_m": 0.2,
+      "price_completion_per_m": 0.4,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3279,8 +3302,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.096,
-      "price_completion_per_m": 0.296,
+      "price_prompt_per_m": 0.095,
+      "price_completion_per_m": 0.29,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3894,6 +3917,35 @@
       "id": "meta/muse-glimmer-1.5",
       "canonical_slug": "meta/muse-glimmer-1.5-20261218",
       "name": "Meta: Muse Glimmer 1.5",
+      "provider": "meta",
+      "created": "2026-12-18",
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "hugging_face_id": "meta-models/Muse-Glimmer-1.5-30B",
+      "knowledge_cutoff": "2026-02-28",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.29,
+      "price_completion_per_m": 1.2,
+      "free": false,
+      "reasoning": true,
+      "tools": true,
+      "benchmarks": {
+        "intelligence_index": 31,
+        "coding_index": null,
+        "agentic_index": null
+      }
+    },
+    {
+      "id": "meta/muse-glimmer-1.5:tee",
+      "canonical_slug": "meta/muse-glimmer-1.5-20261218",
+      "name": "Meta: Muse Glimmer 1.5 (TEE)",
       "provider": "meta",
       "created": "2026-12-18",
       "context_length": 1048576,
@@ -4636,6 +4688,29 @@
       "benchmarks": null
     },
     {
+      "id": "mistralai/mistral-nemo:tee",
+      "canonical_slug": "mistralai/mistral-nemo",
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "provider": "mistralai",
+      "created": "2024-07-19",
+      "context_length": 131072,
+      "is_open_weight": true,
+      "hugging_face_id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "knowledge_cutoff": "2024-04-30",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.03,
+      "price_completion_per_m": 0.03,
+      "free": false,
+      "reasoning": false,
+      "tools": true,
+      "benchmarks": null
+    },
+    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "canonical_slug": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
@@ -4976,8 +5051,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 4.0,
-      "price_completion_per_m": 20.0,
+      "price_prompt_per_m": 2.7,
+      "price_completion_per_m": 13.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -5036,31 +5111,6 @@
       ],
       "price_prompt_per_m": 2.28,
       "price_completion_per_m": 11.4,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "moonshotai/kimi-k3:tee",
-      "canonical_slug": "moonshotai/kimi-k3-20260715",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "provider": "moonshotai",
-      "created": "2026-07-16",
-      "context_length": 1048576,
-      "is_open_weight": true,
-      "hugging_face_id": "moonshotai/Kimi-K3",
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 2.3,
-      "price_completion_per_m": 12.0,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -7282,6 +7332,29 @@
       "benchmarks": null
     },
     {
+      "id": "openai/gpt-oss-120b:tee",
+      "canonical_slug": "openai/gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b (TEE)",
+      "provider": "openai",
+      "created": "2025-08-05",
+      "context_length": 131072,
+      "is_open_weight": true,
+      "hugging_face_id": "openai/gpt-oss-120b",
+      "knowledge_cutoff": "2024-06-30",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.12,
+      "price_completion_per_m": 0.5,
+      "free": false,
+      "reasoning": true,
+      "tools": true,
+      "benchmarks": null
+    },
+    {
       "id": "openai/gpt-oss-20b",
       "canonical_slug": "openai/gpt-oss-20b",
       "name": "OpenAI: gpt-oss-20b",
@@ -8002,6 +8075,29 @@
       "benchmarks": null
     },
     {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "canonical_slug": "qwen/qwen3-30b-a3b-instruct-2507",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "provider": "qwen",
+      "created": "2025-07-29",
+      "context_length": 262144,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "knowledge_cutoff": "2025-06-30",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.1,
+      "price_completion_per_m": 0.32,
+      "free": false,
+      "reasoning": false,
+      "tools": true,
+      "benchmarks": null
+    },
+    {
       "id": "qwen/qwen3-32b",
       "canonical_slug": "qwen/qwen3-32b-04-28",
       "name": "Qwen: Qwen3 32B",
@@ -8117,6 +8213,29 @@
       "benchmarks": null
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "canonical_slug": "qwen/qwen3-coder-next-2025-02-03",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "provider": "qwen",
+      "created": "2026-02-04",
+      "context_length": 262144,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3-Coder-Next",
+      "knowledge_cutoff": null,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.11,
+      "price_completion_per_m": 0.8,
+      "free": false,
+      "reasoning": false,
+      "tools": true,
+      "benchmarks": null
+    },
+    {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "canonical_slug": "qwen/qwen3-next-80b-a3b-instruct-2509",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
@@ -8182,6 +8301,30 @@
       ],
       "price_prompt_per_m": 0.15,
       "price_completion_per_m": 0.6,
+      "free": false,
+      "reasoning": false,
+      "tools": true,
+      "benchmarks": null
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "canonical_slug": "qwen/qwen3-vl-30b-a3b-instruct",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "provider": "qwen",
+      "created": "2025-10-06",
+      "context_length": 262144,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+      "knowledge_cutoff": "2025-03-31",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.17,
+      "price_completion_per_m": 0.65,
       "free": false,
       "reasoning": false,
       "tools": true,
@@ -8698,8 +8841,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.06,
-      "price_completion_per_m": 1.96,
+      "price_prompt_per_m": 0.035,
+      "price_completion_per_m": 1.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -9630,8 +9773,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.15,
-      "price_completion_per_m": 0.6,
+      "price_prompt_per_m": 0.6,
+      "price_completion_per_m": 2.4,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -10488,8 +10631,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.966,
-      "price_completion_per_m": 3.036,
+      "price_prompt_per_m": 1.95,
+      "price_completion_per_m": 6.2,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -10511,8 +10654,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 1.25,
-      "price_completion_per_m": 4.0,
+      "price_prompt_per_m": 1.95,
+      "price_completion_per_m": 6.2,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -11202,31 +11345,6 @@
       "benchmarks": null
     },
     {
-      "id": "~moonshotai/kimi-latest:tee",
-      "canonical_slug": "~moonshotai/kimi-latest",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "provider": "moonshotai",
-      "created": "2026-04-27",
-      "context_length": 1048576,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 2.3,
-      "price_completion_per_m": 12.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "~moonshotai/kimi-pro-latest",
       "canonical_slug": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
@@ -11269,8 +11387,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 4.0,
-      "price_completion_per_m": 20.0,
+      "price_prompt_per_m": 2.7,
+      "price_completion_per_m": 13.5,
       "free": false,
       "reasoning": true,
       "tools": true,

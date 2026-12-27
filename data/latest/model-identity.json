@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:52:39.503504+00:00",
+  "generated_at": "2026-12-27T06:44:09.764335+00:00",
   "models": [
     {
       "model": "alibaba/tongyi-deepresearch-30b-a3b",
@@ -1686,6 +1686,13 @@
       "provider_id": "moonshotai",
       "catalog_id": "moonshotai/kimi-k3.1-pro",
       "is_open_weight": true,
+      "open_weight_basis": "catalog"
+    },
+    {
+      "model": "moonshotai/kimi-k3.2-flash-20261221",
+      "provider_id": "moonshotai",
+      "catalog_id": "moonshotai/kimi-k3.2-flash",
+      "is_open_weight": false,
       "open_weight_basis": "catalog"
     },
     {

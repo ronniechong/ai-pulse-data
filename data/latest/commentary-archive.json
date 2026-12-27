@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-26T06:52:45.839007+00:00",
+  "generated_at": "2026-12-27T06:44:17.343851+00:00",
   "entries": [
+    {
+      "date": "2026-12-27",
+      "headline": "Tencent keeps its all-time share record rolling as three newcomers crash the leaderboard",
+      "summary": "Tencent's hy4.1-flash sits at a record 10.7% of tokens for a second straight day, while DeepSeek still runs the show with 54.8% across its provider lineup. Moonshot's kimi-k3.2-flash debuts at #15, with Mistral Nemo and Particle AI arriving near the bottom as Anthropic's claude-fable-5.2, Recursive's flint-v1.1 and xAI's grok-4.7 drop off.",
+      "highlights": [
+        "tencent/hy4.1-flash-20261224 holds the all-time token-share record at 10.7%, now on day 2 of the streak.",
+        "DeepSeek's provider share is 54.8% today, and the top two providers (DeepSeek and Tencent) together hold 65.5%.",
+        "New entrants: moonshotai/kimi-k3.2-flash debuts at #15 (1.0%), mistralai/mistral-nemo at #50, and particle-ai/particle-1 at #51.",
+        "Dropouts: anthropic/claude-fable-5.2 (last at #47), recursive/flint-v1.1 (#50), and x-ai/grok-4.7 (#51).",
+        "Perplexity's pplx-decider-v1.3 climbed 22 places over 7 days to #14, the biggest 7-day move on the board."
+      ],
+      "tone": "notable",
+      "source": "llm"
+    },
     {
       "date": "2026-12-26",
       "headline": "Tencent's hy4.1-flash sets an all-time token-share record at 8.8% and sits at No. 2",

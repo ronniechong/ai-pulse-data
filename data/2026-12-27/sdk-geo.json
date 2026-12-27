@@ -1,0 +1,4412 @@
+{
+  "generated_at": "2026-12-27T06:43:39.535728+00:00",
+  "source": "ClickPy / PyPI downloads (clickpy.clickhouse.com)",
+  "window_days": 30,
+  "packages": {
+    "openai": {
+      "provider": "OpenAI",
+      "countries": [
+        {
+          "country_code": "US",
+          "downloads": 295823449
+        },
+        {
+          "country_code": "SG",
+          "downloads": 15527696
+        },
+        {
+          "country_code": "DE",
+          "downloads": 11992669
+        },
+        {
+          "country_code": "GB",
+          "downloads": 10834514
+        },
+        {
+          "country_code": "NL",
+          "downloads": 7326777
+        },
+        {
+          "country_code": "JP",
+          "downloads": 7129590
+        },
+        {
+          "country_code": "IN",
+          "downloads": 6777492
+        },
+        {
+          "country_code": "IE",
+          "downloads": 5740918
+        },
+        {
+          "country_code": "CA",
+          "downloads": 5370777
+        },
+        {
+          "country_code": "SE",
+          "downloads": 4895079
+        },
+        {
+          "country_code": "FI",
+          "downloads": 4219689
+        },
+        {
+          "country_code": "IT",
+          "downloads": 3995159
+        },
+        {
+          "country_code": "HK",
+          "downloads": 3255837
+        },
+        {
+          "country_code": "FR",
+          "downloads": 3213766
+        },
+        {
+          "country_code": "KR",
+          "downloads": 2981804
+        },
+        {
+          "country_code": "ES",
+          "downloads": 2804538
+        },
+        {
+          "country_code": "CN",
+          "downloads": 2628777
+        },
+        {
+          "country_code": "BE",
+          "downloads": 2394999
+        },
+        {
+          "country_code": "AU",
+          "downloads": 2333126
+        },
+        {
+          "country_code": "PL",
+          "downloads": 2091157
+        },
+        {
+          "country_code": "NO",
+          "downloads": 1460152
+        },
+        {
+          "country_code": "BR",
+          "downloads": 1458202
+        },
+        {
+          "country_code": "ZA",
+          "downloads": 1136289
+        },
+        {
+          "country_code": "MY",
+          "downloads": 736625
+        },
+        {
+          "country_code": "RU",
+          "downloads": 624909
+        },
+        {
+          "country_code": "CH",
+          "downloads": 524169
+        },
+        {
+          "country_code": "IL",
+          "downloads": 510466
+        },
+        {
+          "country_code": "TW",
+          "downloads": 491258
+        },
+        {
+          "country_code": "ID",
+          "downloads": 449791
+        },
+        {
+          "country_code": "VN",
+          "downloads": 380616
+        },
+        {
+          "country_code": "AE",
+          "downloads": 287038
+        },
+        {
+          "country_code": "TH",
+          "downloads": 265921
+        },
+        {
+          "country_code": "AT",
+          "downloads": 244726
+        },
+        {
+          "country_code": "TR",
+          "downloads": 243456
+        },
+        {
+          "country_code": "MX",
+          "downloads": 217064
+        },
+        {
+          "country_code": "DK",
+          "downloads": 166598
+        },
+        {
+          "country_code": "CZ",
+          "downloads": 157858
+        },
+        {
+          "country_code": "CL",
+          "downloads": 156701
+        },
+        {
+          "country_code": "PT",
+          "downloads": 149280
+        },
+        {
+          "country_code": "RO",
+          "downloads": 147817
+        },
+        {
+          "country_code": "SA",
+          "downloads": 126204
+        },
+        {
+          "country_code": "UA",
+          "downloads": 111763
+        },
+        {
+          "country_code": "NZ",
+          "downloads": 107605
+        },
+        {
+          "country_code": "PK",
+          "downloads": 106148
+        },
+        {
+          "country_code": "CO",
+          "downloads": 102799
+        },
+        {
+          "country_code": "AR",
+          "downloads": 91180
+        },
+        {
+          "country_code": "KZ",
+          "downloads": 89280
+        },
+        {
+          "country_code": "EG",
+          "downloads": 86490
+        },
+        {
+          "country_code": "LT",
+          "downloads": 73022
+        },
+        {
+          "country_code": "IS",
+          "downloads": 70391
+        },
+        {
+          "country_code": "EE",
+          "downloads": 70268
+        },
+        {
+          "country_code": "PH",
+          "downloads": 60051
+        },
+        {
+          "country_code": "BD",
+          "downloads": 59015
+        },
+        {
+          "country_code": "HU",
+          "downloads": 57360
+        },
+        {
+          "country_code": "MA",
+          "downloads": 53561
+        },
+        {
+          "country_code": "GR",
+          "downloads": 51490
+        },
+        {
+          "country_code": "UZ",
+          "downloads": 46445
+        },
+        {
+          "country_code": "BG",
+          "downloads": 43533
+        },
+        {
+          "country_code": "JO",
+          "downloads": 41996
+        },
+        {
+          "country_code": "RS",
+          "downloads": 40966
+        },
+        {
+          "country_code": "SK",
+          "downloads": 37987
+        },
+        {
+          "country_code": "LU",
+          "downloads": 35136
+        },
+        {
+          "country_code": "UY",
+          "downloads": 34125
+        },
+        {
+          "country_code": "LB",
+          "downloads": 34039
+        },
+        {
+          "country_code": "IR",
+          "downloads": 33046
+        },
+        {
+          "country_code": "PE",
+          "downloads": 32683
+        },
+        {
+          "country_code": "HR",
+          "downloads": 30804
+        },
+        {
+          "country_code": "QA",
+          "downloads": 30732
+        },
+        {
+          "country_code": "LV",
+          "downloads": 30475
+        },
+        {
+          "country_code": "NG",
+          "downloads": 29780
+        },
+        {
+          "country_code": "AM",
+          "downloads": 25671
+        },
+        {
+          "country_code": "LK",
+          "downloads": 25312
+        },
+        {
+          "country_code": "EC",
+          "downloads": 24785
+        },
+        {
+          "country_code": "SI",
+          "downloads": 24201
+        },
+        {
+          "country_code": "TN",
+          "downloads": 23125
+        },
+        {
+          "country_code": "BY",
+          "downloads": 22941
+        },
+        {
+          "country_code": "DZ",
+          "downloads": 21594
+        },
+        {
+          "country_code": "NP",
+          "downloads": 21560
+        },
+        {
+          "country_code": "GE",
+          "downloads": 19999
+        },
+        {
+          "country_code": "CY",
+          "downloads": 19845
+        },
+        {
+          "country_code": "KE",
+          "downloads": 19354
+        },
+        {
+          "country_code": "AD",
+          "downloads": 14519
+        },
+        {
+          "country_code": "AZ",
+          "downloads": 13254
+        },
+        {
+          "country_code": "PR",
+          "downloads": 13081
+        },
+        {
+          "country_code": "IQ",
+          "downloads": 12403
+        },
+        {
+          "country_code": "MD",
+          "downloads": 12288
+        },
+        {
+          "country_code": "PA",
+          "downloads": 12119
+        },
+        {
+          "country_code": "DO",
+          "downloads": 11944
+        },
+        {
+          "country_code": "BH",
+          "downloads": 10934
+        },
+        {
+          "country_code": "AL",
+          "downloads": 10044
+        },
+        {
+          "country_code": "CR",
+          "downloads": 9695
+        },
+        {
+          "country_code": "GH",
+          "downloads": 8926
+        },
+        {
+          "country_code": "PY",
+          "downloads": 8581
+        },
+        {
+          "country_code": "KG",
+          "downloads": 8225
+        },
+        {
+          "country_code": "KW",
+          "downloads": 7663
+        },
+        {
+          "country_code": "KH",
+          "downloads": 7229
+        },
+        {
+          "country_code": "BO",
+          "downloads": 7161
+        },
+        {
+          "country_code": "ET",
+          "downloads": 7087
+        },
+        {
+          "country_code": "GT",
+          "downloads": 6995
+        },
+        {
+          "country_code": "OM",
+          "downloads": 6440
+        },
+        {
+          "country_code": "VE",
+          "downloads": 6170
+        },
+        {
+          "country_code": "BA",
+          "downloads": 5790
+        },
+        {
+          "country_code": "MT",
+          "downloads": 5617
+        },
+        {
+          "country_code": "CM",
+          "downloads": 5020
+        },
+        {
+          "country_code": "MK",
+          "downloads": 4944
+        },
+        {
+          "country_code": "PS",
+          "downloads": 4772
+        },
+        {
+          "country_code": "MN",
+          "downloads": 4506
+        },
+        {
+          "country_code": "CI",
+          "downloads": 4416
+        },
+        {
+          "country_code": "SV",
+          "downloads": 4155
+        },
+        {
+          "country_code": "UG",
+          "downloads": 3915
+        },
+        {
+          "country_code": "TZ",
+          "downloads": 3716
+        },
+        {
+          "country_code": "MG",
+          "downloads": 3670
+        },
+        {
+          "country_code": "SN",
+          "downloads": 3562
+        },
+        {
+          "country_code": "TJ",
+          "downloads": 3365
+        },
+        {
+          "country_code": "HN",
+          "downloads": 3277
+        },
+        {
+          "country_code": "YE",
+          "downloads": 3152
+        },
+        {
+          "country_code": "LY",
+          "downloads": 2874
+        },
+        {
+          "country_code": "MU",
+          "downloads": 2780
+        },
+        {
+          "country_code": "MO",
+          "downloads": 2670
+        },
+        {
+          "country_code": "JM",
+          "downloads": 2550
+        },
+        {
+          "country_code": "ME",
+          "downloads": 2298
+        },
+        {
+          "country_code": "BJ",
+          "downloads": 2206
+        },
+        {
+          "country_code": "AO",
+          "downloads": 2171
+        },
+        {
+          "country_code": "ZM",
+          "downloads": 2148
+        },
+        {
+          "country_code": "RE",
+          "downloads": 2098
+        },
+        {
+          "country_code": "ZW",
+          "downloads": 2018
+        },
+        {
+          "country_code": "RW",
+          "downloads": 1993
+        },
+        {
+          "country_code": "NI",
+          "downloads": 1959
+        },
+        {
+          "country_code": "CD",
+          "downloads": 1815
+        },
+        {
+          "country_code": "GP",
+          "downloads": 1666
+        },
+        {
+          "country_code": "TT",
+          "downloads": 1576
+        },
+        {
+          "country_code": "MV",
+          "downloads": 1559
+        },
+        {
+          "country_code": "MM",
+          "downloads": 1518
+        },
+        {
+          "country_code": "NA",
+          "downloads": 1456
+        },
+        {
+          "country_code": "TG",
+          "downloads": 1444
+        },
+        {
+          "country_code": "LA",
+          "downloads": 1404
+        },
+        {
+          "country_code": "SY",
+          "downloads": 1404
+        },
+        {
+          "country_code": "MC",
+          "downloads": 1363
+        },
+        {
+          "country_code": "BF",
+          "downloads": 1345
+        },
+        {
+          "country_code": "KY",
+          "downloads": 1310
+        },
+        {
+          "country_code": "MZ",
+          "downloads": 1187
+        },
+        {
+          "country_code": "BT",
+          "downloads": 1012
+        },
+        {
+          "country_code": "GY",
+          "downloads": 993
+        },
+        {
+          "country_code": "MQ",
+          "downloads": 979
+        },
+        {
+          "country_code": "SD",
+          "downloads": 838
+        },
+        {
+          "country_code": "IM",
+          "downloads": 833
+        },
+        {
+          "country_code": "SR",
+          "downloads": 821
+        },
+        {
+          "country_code": "GA",
+          "downloads": 814
+        },
+        {
+          "country_code": "AF",
+          "downloads": 739
+        },
+        {
+          "country_code": "PF",
+          "downloads": 738
+        },
+        {
+          "country_code": "BN",
+          "downloads": 642
+        },
+        {
+          "country_code": "SO",
+          "downloads": 635
+        },
+        {
+          "country_code": "GN",
+          "downloads": 628
+        },
+        {
+          "country_code": "BB",
+          "downloads": 608
+        },
+        {
+          "country_code": "ML",
+          "downloads": 597
+        },
+        {
+          "country_code": "GI",
+          "downloads": 569
+        },
+        {
+          "country_code": "NE",
+          "downloads": 558
+        },
+        {
+          "country_code": "CU",
+          "downloads": 545
+        },
+        {
+          "country_code": "HT",
+          "downloads": 543
+        },
+        {
+          "country_code": "CG",
+          "downloads": 502
+        },
+        {
+          "country_code": "MW",
+          "downloads": 496
+        },
+        {
+          "country_code": "MR",
+          "downloads": 476
+        },
+        {
+          "country_code": "JE",
+          "downloads": 475
+        },
+        {
+          "country_code": "NC",
+          "downloads": 442
+        },
+        {
+          "country_code": "SC",
+          "downloads": 423
+        },
+        {
+          "country_code": "BW",
+          "downloads": 410
+        },
+        {
+          "country_code": "BS",
+          "downloads": 407
+        },
+        {
+          "country_code": "EU",
+          "downloads": 400
+        },
+        {
+          "country_code": "LI",
+          "downloads": 353
+        },
+        {
+          "country_code": "SL",
+          "downloads": 348
+        },
+        {
+          "country_code": "PG",
+          "downloads": 346
+        },
+        {
+          "country_code": "TD",
+          "downloads": 342
+        },
+        {
+          "country_code": "BZ",
+          "downloads": 322
+        },
+        {
+          "country_code": "AW",
+          "downloads": 280
+        },
+        {
+          "country_code": "CW",
+          "downloads": 277
+        },
+        {
+          "country_code": "FJ",
+          "downloads": 251
+        },
+        {
+          "country_code": "CV",
+          "downloads": 248
+        },
+        {
+          "country_code": "VG",
+          "downloads": 238
+        },
+        {
+          "country_code": "GG",
+          "downloads": 232
+        },
+        {
+          "country_code": "TM",
+          "downloads": 215
+        },
+        {
+          "country_code": "SZ",
+          "downloads": 208
+        },
+        {
+          "country_code": "GU",
+          "downloads": 186
+        },
+        {
+          "country_code": "BI",
+          "downloads": 183
+        },
+        {
+          "country_code": "BM",
+          "downloads": 183
+        },
+        {
+          "country_code": "TL",
+          "downloads": 179
+        },
+        {
+          "country_code": "KN",
+          "downloads": 165
+        },
+        {
+          "country_code": "GM",
+          "downloads": 163
+        },
+        {
+          "country_code": "LC",
+          "downloads": 157
+        },
+        {
+          "country_code": "AQ",
+          "downloads": 153
+        },
+        {
+          "country_code": "SX",
+          "downloads": 153
+        },
+        {
+          "country_code": "SS",
+          "downloads": 139
+        },
+        {
+          "country_code": "FO",
+          "downloads": 136
+        },
+        {
+          "country_code": "DJ",
+          "downloads": 135
+        },
+        {
+          "country_code": "LR",
+          "downloads": 133
+        },
+        {
+          "country_code": "VI",
+          "downloads": 133
+        },
+        {
+          "country_code": "DM",
+          "downloads": 132
+        },
+        {
+          "country_code": "LS",
+          "downloads": 112
+        },
+        {
+          "country_code": "SM",
+          "downloads": 106
+        },
+        {
+          "country_code": "GF",
+          "downloads": 96
+        },
+        {
+          "country_code": "GL",
+          "downloads": 92
+        },
+        {
+          "country_code": "AG",
+          "downloads": 83
+        },
+        {
+          "country_code": "GD",
+          "downloads": 83
+        },
+        {
+          "country_code": "CF",
+          "downloads": 76
+        },
+        {
+          "country_code": "AX",
+          "downloads": 72
+        },
+        {
+          "country_code": "ST",
+          "downloads": 62
+        },
+        {
+          "country_code": "BQ",
+          "downloads": 60
+        },
+        {
+          "country_code": "GQ",
+          "downloads": 57
+        },
+        {
+          "country_code": "VU",
+          "downloads": 55
+        },
+        {
+          "country_code": "YT",
+          "downloads": 50
+        },
+        {
+          "country_code": "MH",
+          "downloads": 47
+        },
+        {
+          "country_code": "TC",
+          "downloads": 46
+        },
+        {
+          "country_code": "MF",
+          "downloads": 40
+        },
+        {
+          "country_code": "KM",
+          "downloads": 39
+        },
+        {
+          "country_code": "KP",
+          "downloads": 36
+        },
+        {
+          "country_code": "GW",
+          "downloads": 34
+        },
+        {
+          "country_code": "ER",
+          "downloads": 27
+        },
+        {
+          "country_code": "PW",
+          "downloads": 23
+        },
+        {
+          "country_code": "SB",
+          "downloads": 23
+        },
+        {
+          "country_code": "VC",
+          "downloads": 23
+        },
+        {
+          "country_code": "BL",
+          "downloads": 20
+        },
+        {
+          "country_code": "WS",
+          "downloads": 17
+        },
+        {
+          "country_code": "AI",
+          "downloads": 15
+        },
+        {
+          "country_code": "MP",
+          "downloads": 14
+        },
+        {
+          "country_code": "PM",
+          "downloads": 10
+        },
+        {
+          "country_code": "TO",
+          "downloads": 9
+        },
+        {
+          "country_code": "AS",
+          "downloads": 7
+        },
+        {
+          "country_code": "CK",
+          "downloads": 7
+        },
+        {
+          "country_code": "FM",
+          "downloads": 6
+        },
+        {
+          "country_code": "NR",
+          "downloads": 4
+        },
+        {
+          "country_code": "KI",
+          "downloads": 3
+        },
+        {
+          "country_code": "TV",
+          "downloads": 3
+        },
+        {
+          "country_code": "VA",
+          "downloads": 3
+        },
+        {
+          "country_code": "MS",
+          "downloads": 2
+        },
+        {
+          "country_code": "IO",
+          "downloads": 1
+        },
+        {
+          "country_code": "WF",
+          "downloads": 1
+        }
+      ]
+    },
+    "anthropic": {
+      "provider": "Anthropic",
+      "countries": [
+        {
+          "country_code": "US",
+          "downloads": 179174910
+        },
+        {
+          "country_code": "DE",
+          "downloads": 8151800
+        },
+        {
+          "country_code": "SG",
+          "downloads": 4276776
+        },
+        {
+          "country_code": "NL",
+          "downloads": 2898193
+        },
+        {
+          "country_code": "GB",
+          "downloads": 2650259
+        },
+        {
+          "country_code": "CA",
+          "downloads": 2194264
+        },
+        {
+          "country_code": "IE",
+          "downloads": 2040717
+        },
+        {
+          "country_code": "JP",
+          "downloads": 1886872
+        },
+        {
+          "country_code": "FR",
+          "downloads": 1846147
+        },
+        {
+          "country_code": "IN",
+          "downloads": 1730038
+        },
+        {
+          "country_code": "KR",
+          "downloads": 1190157
+        },
+        {
+          "country_code": "BE",
+          "downloads": 1188374
+        },
+        {
+          "country_code": "FI",
+          "downloads": 1161673
+        },
+        {
+          "country_code": "CN",
+          "downloads": 1120620
+        },
+        {
+          "country_code": "SE",
+          "downloads": 1042776
+        },
+        {
+          "country_code": "AU",
+          "downloads": 907347
+        },
+        {
+          "country_code": "HK",
+          "downloads": 736475
+        },
+        {
+          "country_code": "BR",
+          "downloads": 732851
+        },
+        {
+          "country_code": "ES",
+          "downloads": 611075
+        },
+        {
+          "country_code": "IT",
+          "downloads": 544904
+        },
+        {
+          "country_code": "PL",
+          "downloads": 412023
+        },
+        {
+          "country_code": "CH",
+          "downloads": 318964
+        },
+        {
+          "country_code": "IL",
+          "downloads": 316107
+        },
+        {
+          "country_code": "MY",
+          "downloads": 261712
+        },
+        {
+          "country_code": "ID",
+          "downloads": 241260
+        },
+        {
+          "country_code": "VN",
+          "downloads": 208918
+        },
+        {
+          "country_code": "TW",
+          "downloads": 203324
+        },
+        {
+          "country_code": "AT",
+          "downloads": 162787
+        },
+        {
+          "country_code": "RU",
+          "downloads": 143451
+        },
+        {
+          "country_code": "ZA",
+          "downloads": 135259
+        },
+        {
+          "country_code": "AE",
+          "downloads": 134628
+        },
+        {
+          "country_code": "TR",
+          "downloads": 132943
+        },
+        {
+          "country_code": "MX",
+          "downloads": 130469
+        },
+        {
+          "country_code": "CZ",
+          "downloads": 126305
+        },
+        {
+          "country_code": "NO",
+          "downloads": 125023
+        },
+        {
+          "country_code": "LT",
+          "downloads": 119644
+        },
+        {
+          "country_code": "TH",
+          "downloads": 110207
+        },
+        {
+          "country_code": "CL",
+          "downloads": 100900
+        },
+        {
+          "country_code": "PT",
+          "downloads": 100155
+        },
+        {
+          "country_code": "RO",
+          "downloads": 92289
+        },
+        {
+          "country_code": "NZ",
+          "downloads": 87823
+        },
+        {
+          "country_code": "UA",
+          "downloads": 67229
+        },
+        {
+          "country_code": "DK",
+          "downloads": 63959
+        },
+        {
+          "country_code": "AR",
+          "downloads": 60777
+        },
+        {
+          "country_code": "CO",
+          "downloads": 57439
+        },
+        {
+          "country_code": "KZ",
+          "downloads": 53058
+        },
+        {
+          "country_code": "PK",
+          "downloads": 51783
+        },
+        {
+          "country_code": "SA",
+          "downloads": 44013
+        },
+        {
+          "country_code": "HU",
+          "downloads": 38149
+        },
+        {
+          "country_code": "EG",
+          "downloads": 37323
+        },
+        {
+          "country_code": "GR",
+          "downloads": 32789
+        },
+        {
+          "country_code": "PH",
+          "downloads": 31841
+        },
+        {
+          "country_code": "BG",
+          "downloads": 31834
+        },
+        {
+          "country_code": "HR",
+          "downloads": 30818
+        },
+        {
+          "country_code": "UZ",
+          "downloads": 29398
+        },
+        {
+          "country_code": "LU",
+          "downloads": 29314
+        },
+        {
+          "country_code": "EE",
+          "downloads": 24774
+        },
+        {
+          "country_code": "RS",
+          "downloads": 22333
+        },
+        {
+          "country_code": "IS",
+          "downloads": 21523
+        },
+        {
+          "country_code": "MA",
+          "downloads": 21488
+        },
+        {
+          "country_code": "BD",
+          "downloads": 20541
+        },
+        {
+          "country_code": "SK",
+          "downloads": 19635
+        },
+        {
+          "country_code": "PR",
+          "downloads": 18206
+        },
+        {
+          "country_code": "SI",
+          "downloads": 17544
+        },
+        {
+          "country_code": "PE",
+          "downloads": 17438
+        },
+        {
+          "country_code": "AM",
+          "downloads": 17305
+        },
+        {
+          "country_code": "LK",
+          "downloads": 15562
+        },
+        {
+          "country_code": "NG",
+          "downloads": 13745
+        },
+        {
+          "country_code": "GE",
+          "downloads": 12937
+        },
+        {
+          "country_code": "TN",
+          "downloads": 12447
+        },
+        {
+          "country_code": "LV",
+          "downloads": 12429
+        },
+        {
+          "country_code": "EC",
+          "downloads": 11964
+        },
+        {
+          "country_code": "CY",
+          "downloads": 11756
+        },
+        {
+          "country_code": "NP",
+          "downloads": 11489
+        },
+        {
+          "country_code": "KE",
+          "downloads": 11101
+        },
+        {
+          "country_code": "JO",
+          "downloads": 9870
+        },
+        {
+          "country_code": "UY",
+          "downloads": 9609
+        },
+        {
+          "country_code": "IR",
+          "downloads": 9343
+        },
+        {
+          "country_code": "PY",
+          "downloads": 8913
+        },
+        {
+          "country_code": "DZ",
+          "downloads": 8614
+        },
+        {
+          "country_code": "DO",
+          "downloads": 8254
+        },
+        {
+          "country_code": "QA",
+          "downloads": 7960
+        },
+        {
+          "country_code": "MD",
+          "downloads": 7255
+        },
+        {
+          "country_code": "CR",
+          "downloads": 7063
+        },
+        {
+          "country_code": "AL",
+          "downloads": 6785
+        },
+        {
+          "country_code": "LB",
+          "downloads": 5914
+        },
+        {
+          "country_code": "IQ",
+          "downloads": 5627
+        },
+        {
+          "country_code": "GT",
+          "downloads": 5557
+        },
+        {
+          "country_code": "BY",
+          "downloads": 5358
+        },
+        {
+          "country_code": "AZ",
+          "downloads": 5260
+        },
+        {
+          "country_code": "KG",
+          "downloads": 5234
+        },
+        {
+          "country_code": "BH",
+          "downloads": 5030
+        },
+        {
+          "country_code": "PA",
+          "downloads": 4660
+        },
+        {
+          "country_code": "GH",
+          "downloads": 4588
+        },
+        {
+          "country_code": "MT",
+          "downloads": 4027
+        },
+        {
+          "country_code": "KH",
+          "downloads": 3858
+        },
+        {
+          "country_code": "OM",
+          "downloads": 3858
+        },
+        {
+          "country_code": "BO",
+          "downloads": 3729
+        },
+        {
+          "country_code": "KW",
+          "downloads": 3339
+        },
+        {
+          "country_code": "BA",
+          "downloads": 3246
+        },
+        {
+          "country_code": "ET",
+          "downloads": 3215
+        },
+        {
+          "country_code": "MN",
+          "downloads": 3196
+        },
+        {
+          "country_code": "MK",
+          "downloads": 3145
+        },
+        {
+          "country_code": "CM",
+          "downloads": 2538
+        },
+        {
+          "country_code": "TZ",
+          "downloads": 2537
+        },
+        {
+          "country_code": "CI",
+          "downloads": 2535
+        },
+        {
+          "country_code": "SV",
+          "downloads": 2449
+        },
+        {
+          "country_code": "PS",
+          "downloads": 2404
+        },
+        {
+          "country_code": "VE",
+          "downloads": 2292
+        },
+        {
+          "country_code": "MU",
+          "downloads": 2146
+        },
+        {
+          "country_code": "HN",
+          "downloads": 2046
+        },
+        {
+          "country_code": "MQ",
+          "downloads": 2034
+        },
+        {
+          "country_code": "UG",
+          "downloads": 2032
+        },
+        {
+          "country_code": "SN",
+          "downloads": 1909
+        },
+        {
+          "country_code": "AD",
+          "downloads": 1733
+        },
+        {
+          "country_code": "JM",
+          "downloads": 1714
+        },
+        {
+          "country_code": "VG",
+          "downloads": 1633
+        },
+        {
+          "country_code": "ME",
+          "downloads": 1527
+        },
+        {
+          "country_code": "RE",
+          "downloads": 1472
+        },
+        {
+          "country_code": "TJ",
+          "downloads": 1458
+        },
+        {
+          "country_code": "MG",
+          "downloads": 1432
+        },
+        {
+          "country_code": "RW",
+          "downloads": 1337
+        },
+        {
+          "country_code": "KY",
+          "downloads": 1239
+        },
+        {
+          "country_code": "CD",
+          "downloads": 1206
+        },
+        {
+          "country_code": "BJ",
+          "downloads": 1161
+        },
+        {
+          "country_code": "LY",
+          "downloads": 1158
+        },
+        {
+          "country_code": "ZM",
+          "downloads": 1136
+        },
+        {
+          "country_code": "MV",
+          "downloads": 1099
+        },
+        {
+          "country_code": "ZW",
+          "downloads": 1087
+        },
+        {
+          "country_code": "AO",
+          "downloads": 936
+        },
+        {
+          "country_code": "GP",
+          "downloads": 883
+        },
+        {
+          "country_code": "YE",
+          "downloads": 874
+        },
+        {
+          "country_code": "MO",
+          "downloads": 867
+        },
+        {
+          "country_code": "NA",
+          "downloads": 859
+        },
+        {
+          "country_code": "TG",
+          "downloads": 760
+        },
+        {
+          "country_code": "NI",
+          "downloads": 739
+        },
+        {
+          "country_code": "BF",
+          "downloads": 694
+        },
+        {
+          "country_code": "LA",
+          "downloads": 666
+        },
+        {
+          "country_code": "GA",
+          "downloads": 631
+        },
+        {
+          "country_code": "MZ",
+          "downloads": 614
+        },
+        {
+          "country_code": "SY",
+          "downloads": 607
+        },
+        {
+          "country_code": "MC",
+          "downloads": 593
+        },
+        {
+          "country_code": "TT",
+          "downloads": 542
+        },
+        {
+          "country_code": "SR",
+          "downloads": 519
+        },
+        {
+          "country_code": "MM",
+          "downloads": 463
+        },
+        {
+          "country_code": "SD",
+          "downloads": 458
+        },
+        {
+          "country_code": "IM",
+          "downloads": 445
+        },
+        {
+          "country_code": "GU",
+          "downloads": 402
+        },
+        {
+          "country_code": "JE",
+          "downloads": 394
+        },
+        {
+          "country_code": "ML",
+          "downloads": 384
+        },
+        {
+          "country_code": "SO",
+          "downloads": 350
+        },
+        {
+          "country_code": "GN",
+          "downloads": 316
+        },
+        {
+          "country_code": "NE",
+          "downloads": 293
+        },
+        {
+          "country_code": "CG",
+          "downloads": 274
+        },
+        {
+          "country_code": "BN",
+          "downloads": 250
+        },
+        {
+          "country_code": "BW",
+          "downloads": 248
+        },
+        {
+          "country_code": "PF",
+          "downloads": 245
+        },
+        {
+          "country_code": "BB",
+          "downloads": 233
+        },
+        {
+          "country_code": "MR",
+          "downloads": 231
+        },
+        {
+          "country_code": "BS",
+          "downloads": 230
+        },
+        {
+          "country_code": "LI",
+          "downloads": 228
+        },
+        {
+          "country_code": "HT",
+          "downloads": 227
+        },
+        {
+          "country_code": "NC",
+          "downloads": 206
+        },
+        {
+          "country_code": "BT",
+          "downloads": 201
+        },
+        {
+          "country_code": "GY",
+          "downloads": 188
+        },
+        {
+          "country_code": "SL",
+          "downloads": 176
+        },
+        {
+          "country_code": "CU",
+          "downloads": 164
+        },
+        {
+          "country_code": "AW",
+          "downloads": 161
+        },
+        {
+          "country_code": "PG",
+          "downloads": 160
+        },
+        {
+          "country_code": "BM",
+          "downloads": 157
+        },
+        {
+          "country_code": "TD",
+          "downloads": 155
+        },
+        {
+          "country_code": "AF",
+          "downloads": 150
+        },
+        {
+          "country_code": "BZ",
+          "downloads": 149
+        },
+        {
+          "country_code": "SC",
+          "downloads": 142
+        },
+        {
+          "country_code": "MW",
+          "downloads": 141
+        },
+        {
+          "country_code": "LC",
+          "downloads": 134
+        },
+        {
+          "country_code": "FJ",
+          "downloads": 133
+        },
+        {
+          "country_code": "EU",
+          "downloads": 119
+        },
+        {
+          "country_code": "CW",
+          "downloads": 118
+        },
+        {
+          "country_code": "VI",
+          "downloads": 118
+        },
+        {
+          "country_code": "GI",
+          "downloads": 114
+        },
+        {
+          "country_code": "SX",
+          "downloads": 110
+        },
+        {
+          "country_code": "TL",
+          "downloads": 109
+        },
+        {
+          "country_code": "CV",
+          "downloads": 99
+        },
+        {
+          "country_code": "BI",
+          "downloads": 98
+        },
+        {
+          "country_code": "GG",
+          "downloads": 91
+        },
+        {
+          "country_code": "FO",
+          "downloads": 84
+        },
+        {
+          "country_code": "AQ",
+          "downloads": 82
+        },
+        {
+          "country_code": "LR",
+          "downloads": 81
+        },
+        {
+          "country_code": "SS",
+          "downloads": 81
+        },
+        {
+          "country_code": "TM",
+          "downloads": 79
+        },
+        {
+          "country_code": "GM",
+          "downloads": 75
+        },
+        {
+          "country_code": "KN",
+          "downloads": 69
+        },
+        {
+          "country_code": "LS",
+          "downloads": 68
+        },
+        {
+          "country_code": "DJ",
+          "downloads": 63
+        },
+        {
+          "country_code": "SM",
+          "downloads": 62
+        },
+        {
+          "country_code": "GF",
+          "downloads": 59
+        },
+        {
+          "country_code": "AG",
+          "downloads": 56
+        },
+        {
+          "country_code": "DM",
+          "downloads": 53
+        },
+        {
+          "country_code": "GL",
+          "downloads": 49
+        },
+        {
+          "country_code": "SZ",
+          "downloads": 47
+        },
+        {
+          "country_code": "BQ",
+          "downloads": 46
+        },
+        {
+          "country_code": "GD",
+          "downloads": 46
+        },
+        {
+          "country_code": "MH",
+          "downloads": 45
+        },
+        {
+          "country_code": "CF",
+          "downloads": 42
+        },
+        {
+          "country_code": "SB",
+          "downloads": 41
+        },
+        {
+          "country_code": "GQ",
+          "downloads": 29
+        },
+        {
+          "country_code": "TC",
+          "downloads": 27
+        },
+        {
+          "country_code": "VC",
+          "downloads": 21
+        },
+        {
+          "country_code": "YT",
+          "downloads": 20
+        },
+        {
+          "country_code": "VU",
+          "downloads": 16
+        },
+        {
+          "country_code": "GW",
+          "downloads": 12
+        },
+        {
+          "country_code": "AI",
+          "downloads": 9
+        },
+        {
+          "country_code": "KM",
+          "downloads": 8
+        },
+        {
+          "country_code": "KP",
+          "downloads": 8
+        },
+        {
+          "country_code": "AX",
+          "downloads": 7
+        },
+        {
+          "country_code": "MF",
+          "downloads": 7
+        },
+        {
+          "country_code": "MP",
+          "downloads": 7
+        },
+        {
+          "country_code": "ST",
+          "downloads": 7
+        },
+        {
+          "country_code": "CK",
+          "downloads": 5
+        },
+        {
+          "country_code": "FM",
+          "downloads": 5
+        },
+        {
+          "country_code": "PM",
+          "downloads": 5
+        },
+        {
+          "country_code": "WS",
+          "downloads": 5
+        },
+        {
+          "country_code": "AS",
+          "downloads": 4
+        },
+        {
+          "country_code": "TO",
+          "downloads": 4
+        },
+        {
+          "country_code": "VA",
+          "downloads": 4
+        },
+        {
+          "country_code": "PW",
+          "downloads": 3
+        },
+        {
+          "country_code": "BL",
+          "downloads": 2
+        },
+        {
+          "country_code": "ER",
+          "downloads": 2
+        },
+        {
+          "country_code": "FK",
+          "downloads": 1
+        },
+        {
+          "country_code": "IO",
+          "downloads": 1
+        },
+        {
+          "country_code": "KI",
+          "downloads": 1
+        },
+        {
+          "country_code": "NR",
+          "downloads": 1
+        },
+        {
+          "country_code": "TV",
+          "downloads": 1
+        }
+      ]
+    },
+    "google-generativeai": {
+      "provider": "Google",
+      "countries": [
+        {
+          "country_code": "US",
+          "downloads": 5562471
+        },
+        {
+          "country_code": "DE",
+          "downloads": 294471
+        },
+        {
+          "country_code": "IN",
+          "downloads": 233452
+        },
+        {
+          "country_code": "SG",
+          "downloads": 182934
+        },
+        {
+          "country_code": "JP",
+          "downloads": 106972
+        },
+        {
+          "country_code": "NL",
+          "downloads": 73314
+        },
+        {
+          "country_code": "GB",
+          "downloads": 61977
+        },
+        {
+          "country_code": "KR",
+          "downloads": 55492
+        },
+        {
+          "country_code": "FR",
+          "downloads": 48196
+        },
+        {
+          "country_code": "SE",
+          "downloads": 46765
+        },
+        {
+          "country_code": "CA",
+          "downloads": 43857
+        },
+        {
+          "country_code": "IE",
+          "downloads": 41886
+        },
+        {
+          "country_code": "AU",
+          "downloads": 40749
+        },
+        {
+          "country_code": "ES",
+          "downloads": 32295
+        },
+        {
+          "country_code": "BE",
+          "downloads": 30725
+        },
+        {
+          "country_code": "FI",
+          "downloads": 27532
+        },
+        {
+          "country_code": "HK",
+          "downloads": 22962
+        },
+        {
+          "country_code": "BR",
+          "downloads": 21326
+        },
+        {
+          "country_code": "PL",
+          "downloads": 12971
+        },
+        {
+          "country_code": "IT",
+          "downloads": 12656
+        },
+        {
+          "country_code": "VN",
+          "downloads": 12183
+        },
+        {
+          "country_code": "TW",
+          "downloads": 11949
+        },
+        {
+          "country_code": "ID",
+          "downloads": 11741
+        },
+        {
+          "country_code": "CH",
+          "downloads": 8435
+        },
+        {
+          "country_code": "CN",
+          "downloads": 8032
+        },
+        {
+          "country_code": "IL",
+          "downloads": 7457
+        },
+        {
+          "country_code": "RU",
+          "downloads": 7415
+        },
+        {
+          "country_code": "MX",
+          "downloads": 6905
+        },
+        {
+          "country_code": "NO",
+          "downloads": 5965
+        },
+        {
+          "country_code": "TR",
+          "downloads": 5433
+        },
+        {
+          "country_code": "MY",
+          "downloads": 4856
+        },
+        {
+          "country_code": "TH",
+          "downloads": 4157
+        },
+        {
+          "country_code": "BD",
+          "downloads": 3510
+        },
+        {
+          "country_code": "PK",
+          "downloads": 3083
+        },
+        {
+          "country_code": "PT",
+          "downloads": 2962
+        },
+        {
+          "country_code": "ZA",
+          "downloads": 2887
+        },
+        {
+          "country_code": "CL",
+          "downloads": 2545
+        },
+        {
+          "country_code": "RO",
+          "downloads": 2171
+        },
+        {
+          "country_code": "AT",
+          "downloads": 2135
+        },
+        {
+          "country_code": "EG",
+          "downloads": 2013
+        },
+        {
+          "country_code": "DK",
+          "downloads": 1886
+        },
+        {
+          "country_code": "AR",
+          "downloads": 1866
+        },
+        {
+          "country_code": "SA",
+          "downloads": 1537
+        },
+        {
+          "country_code": "UA",
+          "downloads": 1482
+        },
+        {
+          "country_code": "CZ",
+          "downloads": 1421
+        },
+        {
+          "country_code": "AE",
+          "downloads": 1355
+        },
+        {
+          "country_code": "PR",
+          "downloads": 1297
+        },
+        {
+          "country_code": "CO",
+          "downloads": 1212
+        },
+        {
+          "country_code": "UZ",
+          "downloads": 1192
+        },
+        {
+          "country_code": "NP",
+          "downloads": 1120
+        },
+        {
+          "country_code": "BG",
+          "downloads": 1063
+        },
+        {
+          "country_code": "PE",
+          "downloads": 988
+        },
+        {
+          "country_code": "NZ",
+          "downloads": 986
+        },
+        {
+          "country_code": "PH",
+          "downloads": 942
+        },
+        {
+          "country_code": "MA",
+          "downloads": 907
+        },
+        {
+          "country_code": "GR",
+          "downloads": 734
+        },
+        {
+          "country_code": "KZ",
+          "downloads": 710
+        },
+        {
+          "country_code": "LT",
+          "downloads": 702
+        },
+        {
+          "country_code": "KE",
+          "downloads": 695
+        },
+        {
+          "country_code": "NG",
+          "downloads": 572
+        },
+        {
+          "country_code": "EC",
+          "downloads": 557
+        },
+        {
+          "country_code": "QA",
+          "downloads": 555
+        },
+        {
+          "country_code": "HR",
+          "downloads": 522
+        },
+        {
+          "country_code": "HU",
+          "downloads": 517
+        },
+        {
+          "country_code": "TN",
+          "downloads": 473
+        },
+        {
+          "country_code": "SK",
+          "downloads": 454
+        },
+        {
+          "country_code": "LK",
+          "downloads": 451
+        },
+        {
+          "country_code": "IR",
+          "downloads": 425
+        },
+        {
+          "country_code": "EE",
+          "downloads": 424
+        },
+        {
+          "country_code": "RS",
+          "downloads": 402
+        },
+        {
+          "country_code": "DZ",
+          "downloads": 327
+        },
+        {
+          "country_code": "IS",
+          "downloads": 324
+        },
+        {
+          "country_code": "BY",
+          "downloads": 321
+        },
+        {
+          "country_code": "IQ",
+          "downloads": 316
+        },
+        {
+          "country_code": "JO",
+          "downloads": 300
+        },
+        {
+          "country_code": "LU",
+          "downloads": 280
+        },
+        {
+          "country_code": "AZ",
+          "downloads": 276
+        },
+        {
+          "country_code": "AM",
+          "downloads": 222
+        },
+        {
+          "country_code": "LV",
+          "downloads": 221
+        },
+        {
+          "country_code": "CY",
+          "downloads": 211
+        },
+        {
+          "country_code": "VE",
+          "downloads": 209
+        },
+        {
+          "country_code": "KH",
+          "downloads": 206
+        },
+        {
+          "country_code": "GE",
+          "downloads": 193
+        },
+        {
+          "country_code": "GH",
+          "downloads": 193
+        },
+        {
+          "country_code": "MD",
+          "downloads": 180
+        },
+        {
+          "country_code": "ET",
+          "downloads": 169
+        },
+        {
+          "country_code": "JM",
+          "downloads": 168
+        },
+        {
+          "country_code": "SI",
+          "downloads": 164
+        },
+        {
+          "country_code": "DO",
+          "downloads": 162
+        },
+        {
+          "country_code": "LB",
+          "downloads": 141
+        },
+        {
+          "country_code": "BO",
+          "downloads": 136
+        },
+        {
+          "country_code": "OM",
+          "downloads": 120
+        },
+        {
+          "country_code": "CR",
+          "downloads": 118
+        },
+        {
+          "country_code": "KW",
+          "downloads": 106
+        },
+        {
+          "country_code": "MN",
+          "downloads": 100
+        },
+        {
+          "country_code": "SN",
+          "downloads": 99
+        },
+        {
+          "country_code": "UY",
+          "downloads": 97
+        },
+        {
+          "country_code": "YE",
+          "downloads": 94
+        },
+        {
+          "country_code": "CM",
+          "downloads": 88
+        },
+        {
+          "country_code": "PY",
+          "downloads": 84
+        },
+        {
+          "country_code": "AL",
+          "downloads": 83
+        },
+        {
+          "country_code": "UG",
+          "downloads": 78
+        },
+        {
+          "country_code": "KG",
+          "downloads": 77
+        },
+        {
+          "country_code": "CI",
+          "downloads": 70
+        },
+        {
+          "country_code": "MT",
+          "downloads": 70
+        },
+        {
+          "country_code": "PS",
+          "downloads": 67
+        },
+        {
+          "country_code": "GT",
+          "downloads": 66
+        },
+        {
+          "country_code": "SY",
+          "downloads": 66
+        },
+        {
+          "country_code": "PA",
+          "downloads": 64
+        },
+        {
+          "country_code": "TZ",
+          "downloads": 62
+        },
+        {
+          "country_code": "BA",
+          "downloads": 61
+        },
+        {
+          "country_code": "RW",
+          "downloads": 57
+        },
+        {
+          "country_code": "ZW",
+          "downloads": 57
+        },
+        {
+          "country_code": "SV",
+          "downloads": 51
+        },
+        {
+          "country_code": "BH",
+          "downloads": 48
+        },
+        {
+          "country_code": "AO",
+          "downloads": 45
+        },
+        {
+          "country_code": "LY",
+          "downloads": 45
+        },
+        {
+          "country_code": "BB",
+          "downloads": 43
+        },
+        {
+          "country_code": "MM",
+          "downloads": 43
+        },
+        {
+          "country_code": "BJ",
+          "downloads": 42
+        },
+        {
+          "country_code": "TJ",
+          "downloads": 42
+        },
+        {
+          "country_code": "MG",
+          "downloads": 39
+        },
+        {
+          "country_code": "GP",
+          "downloads": 36
+        },
+        {
+          "country_code": "MZ",
+          "downloads": 35
+        },
+        {
+          "country_code": "MU",
+          "downloads": 34
+        },
+        {
+          "country_code": "IM",
+          "downloads": 30
+        },
+        {
+          "country_code": "ZM",
+          "downloads": 30
+        },
+        {
+          "country_code": "ME",
+          "downloads": 27
+        },
+        {
+          "country_code": "MK",
+          "downloads": 27
+        },
+        {
+          "country_code": "AD",
+          "downloads": 25
+        },
+        {
+          "country_code": "RE",
+          "downloads": 23
+        },
+        {
+          "country_code": "SD",
+          "downloads": 23
+        },
+        {
+          "country_code": "BF",
+          "downloads": 22
+        },
+        {
+          "country_code": "HN",
+          "downloads": 22
+        },
+        {
+          "country_code": "MO",
+          "downloads": 22
+        },
+        {
+          "country_code": "NI",
+          "downloads": 21
+        },
+        {
+          "country_code": "SX",
+          "downloads": 21
+        },
+        {
+          "country_code": "CD",
+          "downloads": 19
+        },
+        {
+          "country_code": "TG",
+          "downloads": 19
+        },
+        {
+          "country_code": "AF",
+          "downloads": 18
+        },
+        {
+          "country_code": "CG",
+          "downloads": 18
+        },
+        {
+          "country_code": "LA",
+          "downloads": 18
+        },
+        {
+          "country_code": "TT",
+          "downloads": 18
+        },
+        {
+          "country_code": "CU",
+          "downloads": 15
+        },
+        {
+          "country_code": "SO",
+          "downloads": 15
+        },
+        {
+          "country_code": "AW",
+          "downloads": 13
+        },
+        {
+          "country_code": "BT",
+          "downloads": 11
+        },
+        {
+          "country_code": "ML",
+          "downloads": 10
+        },
+        {
+          "country_code": "MV",
+          "downloads": 10
+        },
+        {
+          "country_code": "NA",
+          "downloads": 10
+        },
+        {
+          "country_code": "SC",
+          "downloads": 10
+        },
+        {
+          "country_code": "BN",
+          "downloads": 9
+        },
+        {
+          "country_code": "GA",
+          "downloads": 9
+        },
+        {
+          "country_code": "MW",
+          "downloads": 8
+        },
+        {
+          "country_code": "BW",
+          "downloads": 5
+        },
+        {
+          "country_code": "EU",
+          "downloads": 5
+        },
+        {
+          "country_code": "GN",
+          "downloads": 5
+        },
+        {
+          "country_code": "HT",
+          "downloads": 5
+        },
+        {
+          "country_code": "MC",
+          "downloads": 5
+        },
+        {
+          "country_code": "MQ",
+          "downloads": 5
+        },
+        {
+          "country_code": "SZ",
+          "downloads": 5
+        },
+        {
+          "country_code": "BI",
+          "downloads": 4
+        },
+        {
+          "country_code": "GL",
+          "downloads": 4
+        },
+        {
+          "country_code": "KN",
+          "downloads": 4
+        },
+        {
+          "country_code": "PG",
+          "downloads": 4
+        },
+        {
+          "country_code": "BS",
+          "downloads": 3
+        },
+        {
+          "country_code": "CV",
+          "downloads": 3
+        },
+        {
+          "country_code": "CW",
+          "downloads": 3
+        },
+        {
+          "country_code": "FJ",
+          "downloads": 3
+        },
+        {
+          "country_code": "LS",
+          "downloads": 3
+        },
+        {
+          "country_code": "NE",
+          "downloads": 3
+        },
+        {
+          "country_code": "PF",
+          "downloads": 3
+        },
+        {
+          "country_code": "TM",
+          "downloads": 3
+        },
+        {
+          "country_code": "BZ",
+          "downloads": 2
+        },
+        {
+          "country_code": "DJ",
+          "downloads": 2
+        },
+        {
+          "country_code": "GG",
+          "downloads": 2
+        },
+        {
+          "country_code": "GM",
+          "downloads": 2
+        },
+        {
+          "country_code": "GQ",
+          "downloads": 2
+        },
+        {
+          "country_code": "GY",
+          "downloads": 2
+        },
+        {
+          "country_code": "JE",
+          "downloads": 2
+        },
+        {
+          "country_code": "KY",
+          "downloads": 2
+        },
+        {
+          "country_code": "LI",
+          "downloads": 2
+        },
+        {
+          "country_code": "MR",
+          "downloads": 2
+        },
+        {
+          "country_code": "NC",
+          "downloads": 2
+        },
+        {
+          "country_code": "SL",
+          "downloads": 2
+        },
+        {
+          "country_code": "VG",
+          "downloads": 2
+        },
+        {
+          "country_code": "AG",
+          "downloads": 1
+        },
+        {
+          "country_code": "AI",
+          "downloads": 1
+        },
+        {
+          "country_code": "BQ",
+          "downloads": 1
+        },
+        {
+          "country_code": "DM",
+          "downloads": 1
+        },
+        {
+          "country_code": "GD",
+          "downloads": 1
+        },
+        {
+          "country_code": "GF",
+          "downloads": 1
+        },
+        {
+          "country_code": "GI",
+          "downloads": 1
+        },
+        {
+          "country_code": "GU",
+          "downloads": 1
+        },
+        {
+          "country_code": "LR",
+          "downloads": 1
+        },
+        {
+          "country_code": "PM",
+          "downloads": 1
+        },
+        {
+          "country_code": "SB",
+          "downloads": 1
+        },
+        {
+          "country_code": "SM",
+          "downloads": 1
+        },
+        {
+          "country_code": "SR",
+          "downloads": 1
+        },
+        {
+          "country_code": "SS",
+          "downloads": 1
+        },
+        {
+          "country_code": "TD",
+          "downloads": 1
+        },
+        {
+          "country_code": "VC",
+          "downloads": 1
+        },
+        {
+          "country_code": "VI",
+          "downloads": 1
+        },
+        {
+          "country_code": "WS",
+          "downloads": 1
+        }
+      ]
+    },
+    "ollama": {
+      "provider": "Ollama",
+      "countries": [
+        {
+          "country_code": "US",
+          "downloads": 10219811
+        },
+        {
+          "country_code": "JP",
+          "downloads": 500780
+        },
+        {
+          "country_code": "DE",
+          "downloads": 452776
+        },
+        {
+          "country_code": "IN",
+          "downloads": 205603
+        },
+        {
+          "country_code": "NL",
+          "downloads": 171779
+        },
+        {
+          "country_code": "CA",
+          "downloads": 150204
+        },
+        {
+          "country_code": "SG",
+          "downloads": 145721
+        },
+        {
+          "country_code": "SE",
+          "downloads": 104052
+        },
+        {
+          "country_code": "FI",
+          "downloads": 98702
+        },
+        {
+          "country_code": "FR",
+          "downloads": 96395
+        },
+        {
+          "country_code": "AU",
+          "downloads": 96110
+        },
+        {
+          "country_code": "HK",
+          "downloads": 89115
+        },
+        {
+          "country_code": "GB",
+          "downloads": 88648
+        },
+        {
+          "country_code": "BE",
+          "downloads": 69038
+        },
+        {
+          "country_code": "CN",
+          "downloads": 64778
+        },
+        {
+          "country_code": "IE",
+          "downloads": 60163
+        },
+        {
+          "country_code": "CH",
+          "downloads": 44954
+        },
+        {
+          "country_code": "KR",
+          "downloads": 37858
+        },
+        {
+          "country_code": "IT",
+          "downloads": 36072
+        },
+        {
+          "country_code": "ES",
+          "downloads": 35590
+        },
+        {
+          "country_code": "PL",
+          "downloads": 33300
+        },
+        {
+          "country_code": "BR",
+          "downloads": 30909
+        },
+        {
+          "country_code": "ID",
+          "downloads": 22426
+        },
+        {
+          "country_code": "RU",
+          "downloads": 19924
+        },
+        {
+          "country_code": "UY",
+          "downloads": 18322
+        },
+        {
+          "country_code": "TW",
+          "downloads": 17059
+        },
+        {
+          "country_code": "ZA",
+          "downloads": 16306
+        },
+        {
+          "country_code": "IL",
+          "downloads": 14436
+        },
+        {
+          "country_code": "NO",
+          "downloads": 13781
+        },
+        {
+          "country_code": "VN",
+          "downloads": 12958
+        },
+        {
+          "country_code": "PT",
+          "downloads": 12760
+        },
+        {
+          "country_code": "TR",
+          "downloads": 11438
+        },
+        {
+          "country_code": "AT",
+          "downloads": 11266
+        },
+        {
+          "country_code": "DK",
+          "downloads": 10824
+        },
+        {
+          "country_code": "UA",
+          "downloads": 10326
+        },
+        {
+          "country_code": "LT",
+          "downloads": 9855
+        },
+        {
+          "country_code": "PK",
+          "downloads": 8066
+        },
+        {
+          "country_code": "MX",
+          "downloads": 7266
+        },
+        {
+          "country_code": "RO",
+          "downloads": 6805
+        },
+        {
+          "country_code": "GR",
+          "downloads": 6515
+        },
+        {
+          "country_code": "CZ",
+          "downloads": 6474
+        },
+        {
+          "country_code": "AD",
+          "downloads": 6282
+        },
+        {
+          "country_code": "BG",
+          "downloads": 6220
+        },
+        {
+          "country_code": "MY",
+          "downloads": 6144
+        },
+        {
+          "country_code": "AE",
+          "downloads": 4905
+        },
+        {
+          "country_code": "CL",
+          "downloads": 4892
+        },
+        {
+          "country_code": "SA",
+          "downloads": 4785
+        },
+        {
+          "country_code": "TH",
+          "downloads": 4588
+        },
+        {
+          "country_code": "CO",
+          "downloads": 4479
+        },
+        {
+          "country_code": "EG",
+          "downloads": 4464
+        },
+        {
+          "country_code": "NZ",
+          "downloads": 4292
+        },
+        {
+          "country_code": "MA",
+          "downloads": 4100
+        },
+        {
+          "country_code": "AR",
+          "downloads": 3734
+        },
+        {
+          "country_code": "BD",
+          "downloads": 3661
+        },
+        {
+          "country_code": "NP",
+          "downloads": 2813
+        },
+        {
+          "country_code": "PH",
+          "downloads": 2750
+        },
+        {
+          "country_code": "CY",
+          "downloads": 2686
+        },
+        {
+          "country_code": "PE",
+          "downloads": 2222
+        },
+        {
+          "country_code": "TN",
+          "downloads": 2159
+        },
+        {
+          "country_code": "DZ",
+          "downloads": 2036
+        },
+        {
+          "country_code": "IR",
+          "downloads": 1992
+        },
+        {
+          "country_code": "HU",
+          "downloads": 1893
+        },
+        {
+          "country_code": "QA",
+          "downloads": 1844
+        },
+        {
+          "country_code": "NG",
+          "downloads": 1683
+        },
+        {
+          "country_code": "KZ",
+          "downloads": 1677
+        },
+        {
+          "country_code": "SK",
+          "downloads": 1646
+        },
+        {
+          "country_code": "LK",
+          "downloads": 1532
+        },
+        {
+          "country_code": "RS",
+          "downloads": 1507
+        },
+        {
+          "country_code": "HR",
+          "downloads": 1505
+        },
+        {
+          "country_code": "EE",
+          "downloads": 1437
+        },
+        {
+          "country_code": "LU",
+          "downloads": 1325
+        },
+        {
+          "country_code": "EC",
+          "downloads": 1247
+        },
+        {
+          "country_code": "UZ",
+          "downloads": 1222
+        },
+        {
+          "country_code": "KE",
+          "downloads": 1180
+        },
+        {
+          "country_code": "BY",
+          "downloads": 1017
+        },
+        {
+          "country_code": "IQ",
+          "downloads": 950
+        },
+        {
+          "country_code": "CR",
+          "downloads": 913
+        },
+        {
+          "country_code": "JO",
+          "downloads": 906
+        },
+        {
+          "country_code": "SI",
+          "downloads": 861
+        },
+        {
+          "country_code": "BO",
+          "downloads": 795
+        },
+        {
+          "country_code": "ET",
+          "downloads": 742
+        },
+        {
+          "country_code": "LV",
+          "downloads": 734
+        },
+        {
+          "country_code": "IS",
+          "downloads": 722
+        },
+        {
+          "country_code": "AM",
+          "downloads": 701
+        },
+        {
+          "country_code": "MD",
+          "downloads": 633
+        },
+        {
+          "country_code": "DO",
+          "downloads": 623
+        },
+        {
+          "country_code": "GE",
+          "downloads": 588
+        },
+        {
+          "country_code": "GH",
+          "downloads": 578
+        },
+        {
+          "country_code": "VE",
+          "downloads": 554
+        },
+        {
+          "country_code": "KH",
+          "downloads": 545
+        },
+        {
+          "country_code": "UG",
+          "downloads": 520
+        },
+        {
+          "country_code": "AZ",
+          "downloads": 518
+        },
+        {
+          "country_code": "TZ",
+          "downloads": 492
+        },
+        {
+          "country_code": "ZW",
+          "downloads": 488
+        },
+        {
+          "country_code": "LB",
+          "downloads": 481
+        },
+        {
+          "country_code": "PR",
+          "downloads": 473
+        },
+        {
+          "country_code": "OM",
+          "downloads": 469
+        },
+        {
+          "country_code": "SN",
+          "downloads": 465
+        },
+        {
+          "country_code": "AL",
+          "downloads": 430
+        },
+        {
+          "country_code": "YE",
+          "downloads": 359
+        },
+        {
+          "country_code": "MG",
+          "downloads": 350
+        },
+        {
+          "country_code": "CM",
+          "downloads": 328
+        },
+        {
+          "country_code": "GT",
+          "downloads": 315
+        },
+        {
+          "country_code": "CI",
+          "downloads": 310
+        },
+        {
+          "country_code": "CD",
+          "downloads": 267
+        },
+        {
+          "country_code": "MQ",
+          "downloads": 267
+        },
+        {
+          "country_code": "ZM",
+          "downloads": 267
+        },
+        {
+          "country_code": "KG",
+          "downloads": 266
+        },
+        {
+          "country_code": "AO",
+          "downloads": 229
+        },
+        {
+          "country_code": "SY",
+          "downloads": 223
+        },
+        {
+          "country_code": "KW",
+          "downloads": 222
+        },
+        {
+          "country_code": "MK",
+          "downloads": 219
+        },
+        {
+          "country_code": "MN",
+          "downloads": 213
+        },
+        {
+          "country_code": "SD",
+          "downloads": 209
+        },
+        {
+          "country_code": "MT",
+          "downloads": 207
+        },
+        {
+          "country_code": "PS",
+          "downloads": 200
+        },
+        {
+          "country_code": "PA",
+          "downloads": 197
+        },
+        {
+          "country_code": "BA",
+          "downloads": 190
+        },
+        {
+          "country_code": "PY",
+          "downloads": 188
+        },
+        {
+          "country_code": "NA",
+          "downloads": 185
+        },
+        {
+          "country_code": "MM",
+          "downloads": 182
+        },
+        {
+          "country_code": "RW",
+          "downloads": 181
+        },
+        {
+          "country_code": "SV",
+          "downloads": 181
+        },
+        {
+          "country_code": "BH",
+          "downloads": 170
+        },
+        {
+          "country_code": "BJ",
+          "downloads": 160
+        },
+        {
+          "country_code": "LY",
+          "downloads": 159
+        },
+        {
+          "country_code": "MZ",
+          "downloads": 157
+        },
+        {
+          "country_code": "HN",
+          "downloads": 137
+        },
+        {
+          "country_code": "NI",
+          "downloads": 126
+        },
+        {
+          "country_code": "TG",
+          "downloads": 124
+        },
+        {
+          "country_code": "MO",
+          "downloads": 120
+        },
+        {
+          "country_code": "RE",
+          "downloads": 116
+        },
+        {
+          "country_code": "BF",
+          "downloads": 113
+        },
+        {
+          "country_code": "MU",
+          "downloads": 109
+        },
+        {
+          "country_code": "TJ",
+          "downloads": 106
+        },
+        {
+          "country_code": "ME",
+          "downloads": 100
+        },
+        {
+          "country_code": "JM",
+          "downloads": 92
+        },
+        {
+          "country_code": "ML",
+          "downloads": 83
+        },
+        {
+          "country_code": "SO",
+          "downloads": 80
+        },
+        {
+          "country_code": "AF",
+          "downloads": 72
+        },
+        {
+          "country_code": "CG",
+          "downloads": 71
+        },
+        {
+          "country_code": "LA",
+          "downloads": 70
+        },
+        {
+          "country_code": "JE",
+          "downloads": 66
+        },
+        {
+          "country_code": "HT",
+          "downloads": 57
+        },
+        {
+          "country_code": "TT",
+          "downloads": 54
+        },
+        {
+          "country_code": "MR",
+          "downloads": 53
+        },
+        {
+          "country_code": "BT",
+          "downloads": 52
+        },
+        {
+          "country_code": "CU",
+          "downloads": 52
+        },
+        {
+          "country_code": "NE",
+          "downloads": 51
+        },
+        {
+          "country_code": "GA",
+          "downloads": 50
+        },
+        {
+          "country_code": "GN",
+          "downloads": 38
+        },
+        {
+          "country_code": "BW",
+          "downloads": 37
+        },
+        {
+          "country_code": "MV",
+          "downloads": 37
+        },
+        {
+          "country_code": "TD",
+          "downloads": 33
+        },
+        {
+          "country_code": "AW",
+          "downloads": 32
+        },
+        {
+          "country_code": "SL",
+          "downloads": 32
+        },
+        {
+          "country_code": "BI",
+          "downloads": 30
+        },
+        {
+          "country_code": "PG",
+          "downloads": 29
+        },
+        {
+          "country_code": "GY",
+          "downloads": 28
+        },
+        {
+          "country_code": "MW",
+          "downloads": 28
+        },
+        {
+          "country_code": "SC",
+          "downloads": 25
+        },
+        {
+          "country_code": "BN",
+          "downloads": 24
+        },
+        {
+          "country_code": "CW",
+          "downloads": 23
+        },
+        {
+          "country_code": "SR",
+          "downloads": 23
+        },
+        {
+          "country_code": "SS",
+          "downloads": 23
+        },
+        {
+          "country_code": "GP",
+          "downloads": 22
+        },
+        {
+          "country_code": "LI",
+          "downloads": 21
+        },
+        {
+          "country_code": "LR",
+          "downloads": 21
+        },
+        {
+          "country_code": "MC",
+          "downloads": 21
+        },
+        {
+          "country_code": "SZ",
+          "downloads": 19
+        },
+        {
+          "country_code": "BS",
+          "downloads": 18
+        },
+        {
+          "country_code": "PF",
+          "downloads": 18
+        },
+        {
+          "country_code": "TL",
+          "downloads": 16
+        },
+        {
+          "country_code": "VG",
+          "downloads": 16
+        },
+        {
+          "country_code": "EU",
+          "downloads": 15
+        },
+        {
+          "country_code": "NC",
+          "downloads": 15
+        },
+        {
+          "country_code": "BB",
+          "downloads": 14
+        },
+        {
+          "country_code": "IM",
+          "downloads": 14
+        },
+        {
+          "country_code": "KY",
+          "downloads": 14
+        },
+        {
+          "country_code": "LS",
+          "downloads": 14
+        },
+        {
+          "country_code": "CF",
+          "downloads": 13
+        },
+        {
+          "country_code": "GM",
+          "downloads": 13
+        },
+        {
+          "country_code": "CV",
+          "downloads": 12
+        },
+        {
+          "country_code": "FJ",
+          "downloads": 11
+        },
+        {
+          "country_code": "DJ",
+          "downloads": 10
+        },
+        {
+          "country_code": "GW",
+          "downloads": 9
+        },
+        {
+          "country_code": "GG",
+          "downloads": 8
+        },
+        {
+          "country_code": "GU",
+          "downloads": 8
+        },
+        {
+          "country_code": "KN",
+          "downloads": 8
+        },
+        {
+          "country_code": "TM",
+          "downloads": 8
+        },
+        {
+          "country_code": "DM",
+          "downloads": 7
+        },
+        {
+          "country_code": "LC",
+          "downloads": 6
+        },
+        {
+          "country_code": "SX",
+          "downloads": 6
+        },
+        {
+          "country_code": "GL",
+          "downloads": 5
+        },
+        {
+          "country_code": "AG",
+          "downloads": 4
+        },
+        {
+          "country_code": "BM",
+          "downloads": 4
+        },
+        {
+          "country_code": "BZ",
+          "downloads": 4
+        },
+        {
+          "country_code": "FO",
+          "downloads": 4
+        },
+        {
+          "country_code": "SB",
+          "downloads": 4
+        },
+        {
+          "country_code": "YT",
+          "downloads": 4
+        },
+        {
+          "country_code": "BQ",
+          "downloads": 3
+        },
+        {
+          "country_code": "ER",
+          "downloads": 3
+        },
+        {
+          "country_code": "GQ",
+          "downloads": 3
+        },
+        {
+          "country_code": "SM",
+          "downloads": 3
+        },
+        {
+          "country_code": "ST",
+          "downloads": 3
+        },
+        {
+          "country_code": "AQ",
+          "downloads": 2
+        },
+        {
+          "country_code": "GF",
+          "downloads": 2
+        },
+        {
+          "country_code": "GI",
+          "downloads": 2
+        },
+        {
+          "country_code": "KM",
+          "downloads": 2
+        },
+        {
+          "country_code": "TC",
+          "downloads": 2
+        },
+        {
+          "country_code": "VI",
+          "downloads": 2
+        },
+        {
+          "country_code": "WS",
+          "downloads": 2
+        },
+        {
+          "country_code": "AX",
+          "downloads": 1
+        },
+        {
+          "country_code": "KI",
+          "downloads": 1
+        },
+        {
+          "country_code": "MF",
+          "downloads": 1
+        },
+        {
+          "country_code": "TO",
+          "downloads": 1
+        },
+        {
+          "country_code": "VC",
+          "downloads": 1
+        },
+        {
+          "country_code": "VU",
+          "downloads": 1
+        }
+      ]
+    },
+    "mistralai": {
+      "provider": "Mistral AI",
+      "countries": [
+        {
+          "country_code": "US",
+          "downloads": 9081466
+        },
+        {
+          "country_code": "SE",
+          "downloads": 2039519
+        },
+        {
+          "country_code": "NL",
+          "downloads": 397393
+        },
+        {
+          "country_code": "DE",
+          "downloads": 300102
+        },
+        {
+          "country_code": "FR",
+          "downloads": 295938
+        },
+        {
+          "country_code": "IE",
+          "downloads": 194168
+        },
+        {
+          "country_code": "CN",
+          "downloads": 178093
+        },
+        {
+          "country_code": "ES",
+          "downloads": 112885
+        },
+        {
+          "country_code": "GB",
+          "downloads": 106582
+        },
+        {
+          "country_code": "DK",
+          "downloads": 86869
+        },
+        {
+          "country_code": "SG",
+          "downloads": 84002
+        },
+        {
+          "country_code": "FI",
+          "downloads": 72790
+        },
+        {
+          "country_code": "CA",
+          "downloads": 60694
+        },
+        {
+          "country_code": "BE",
+          "downloads": 45680
+        },
+        {
+          "country_code": "IN",
+          "downloads": 39221
+        },
+        {
+          "country_code": "JP",
+          "downloads": 31821
+        },
+        {
+          "country_code": "HK",
+          "downloads": 24850
+        },
+        {
+          "country_code": "AU",
+          "downloads": 24627
+        },
+        {
+          "country_code": "IT",
+          "downloads": 22196
+        },
+        {
+          "country_code": "CH",
+          "downloads": 15817
+        },
+        {
+          "country_code": "PL",
+          "downloads": 14368
+        },
+        {
+          "country_code": "KR",
+          "downloads": 12585
+        },
+        {
+          "country_code": "AT",
+          "downloads": 12542
+        },
+        {
+          "country_code": "IL",
+          "downloads": 11801
+        },
+        {
+          "country_code": "NO",
+          "downloads": 11491
+        },
+        {
+          "country_code": "BR",
+          "downloads": 9817
+        },
+        {
+          "country_code": "RU",
+          "downloads": 5703
+        },
+        {
+          "country_code": "AE",
+          "downloads": 5246
+        },
+        {
+          "country_code": "ID",
+          "downloads": 5050
+        },
+        {
+          "country_code": "VN",
+          "downloads": 4458
+        },
+        {
+          "country_code": "TW",
+          "downloads": 4395
+        },
+        {
+          "country_code": "TR",
+          "downloads": 4022
+        },
+        {
+          "country_code": "CL",
+          "downloads": 3817
+        },
+        {
+          "country_code": "PT",
+          "downloads": 3767
+        },
+        {
+          "country_code": "CZ",
+          "downloads": 3534
+        },
+        {
+          "country_code": "PH",
+          "downloads": 3315
+        },
+        {
+          "country_code": "LU",
+          "downloads": 2979
+        },
+        {
+          "country_code": "MY",
+          "downloads": 2901
+        },
+        {
+          "country_code": "ZA",
+          "downloads": 2773
+        },
+        {
+          "country_code": "RO",
+          "downloads": 2581
+        },
+        {
+          "country_code": "HU",
+          "downloads": 2329
+        },
+        {
+          "country_code": "HR",
+          "downloads": 2091
+        },
+        {
+          "country_code": "LV",
+          "downloads": 1739
+        },
+        {
+          "country_code": "NC",
+          "downloads": 1606
+        },
+        {
+          "country_code": "MX",
+          "downloads": 1577
+        },
+        {
+          "country_code": "MA",
+          "downloads": 1487
+        },
+        {
+          "country_code": "TH",
+          "downloads": 1433
+        },
+        {
+          "country_code": "PK",
+          "downloads": 1271
+        },
+        {
+          "country_code": "SA",
+          "downloads": 1231
+        },
+        {
+          "country_code": "BG",
+          "downloads": 1143
+        },
+        {
+          "country_code": "CO",
+          "downloads": 1121
+        },
+        {
+          "country_code": "UA",
+          "downloads": 1069
+        },
+        {
+          "country_code": "NP",
+          "downloads": 964
+        },
+        {
+          "country_code": "EG",
+          "downloads": 901
+        },
+        {
+          "country_code": "GR",
+          "downloads": 901
+        },
+        {
+          "country_code": "PE",
+          "downloads": 809
+        },
+        {
+          "country_code": "GE",
+          "downloads": 784
+        },
+        {
+          "country_code": "LT",
+          "downloads": 780
+        },
+        {
+          "country_code": "AR",
+          "downloads": 764
+        },
+        {
+          "country_code": "KZ",
+          "downloads": 736
+        },
+        {
+          "country_code": "NZ",
+          "downloads": 713
+        },
+        {
+          "country_code": "EE",
+          "downloads": 628
+        },
+        {
+          "country_code": "RS",
+          "downloads": 532
+        },
+        {
+          "country_code": "BD",
+          "downloads": 520
+        },
+        {
+          "country_code": "NG",
+          "downloads": 502
+        },
+        {
+          "country_code": "TN",
+          "downloads": 496
+        },
+        {
+          "country_code": "SI",
+          "downloads": 482
+        },
+        {
+          "country_code": "SK",
+          "downloads": 469
+        },
+        {
+          "country_code": "LK",
+          "downloads": 464
+        },
+        {
+          "country_code": "PY",
+          "downloads": 386
+        },
+        {
+          "country_code": "DZ",
+          "downloads": 352
+        },
+        {
+          "country_code": "BY",
+          "downloads": 298
+        },
+        {
+          "country_code": "CY",
+          "downloads": 293
+        },
+        {
+          "country_code": "SV",
+          "downloads": 247
+        },
+        {
+          "country_code": "IR",
+          "downloads": 244
+        },
+        {
+          "country_code": "UZ",
+          "downloads": 243
+        },
+        {
+          "country_code": "KE",
+          "downloads": 229
+        },
+        {
+          "country_code": "RE",
+          "downloads": 218
+        },
+        {
+          "country_code": "IS",
+          "downloads": 200
+        },
+        {
+          "country_code": "GP",
+          "downloads": 189
+        },
+        {
+          "country_code": "DO",
+          "downloads": 187
+        },
+        {
+          "country_code": "AL",
+          "downloads": 180
+        },
+        {
+          "country_code": "LB",
+          "downloads": 177
+        },
+        {
+          "country_code": "IQ",
+          "downloads": 168
+        },
+        {
+          "country_code": "BO",
+          "downloads": 160
+        },
+        {
+          "country_code": "MD",
+          "downloads": 151
+        },
+        {
+          "country_code": "QA",
+          "downloads": 147
+        },
+        {
+          "country_code": "AM",
+          "downloads": 139
+        },
+        {
+          "country_code": "JO",
+          "downloads": 128
+        },
+        {
+          "country_code": "MU",
+          "downloads": 128
+        },
+        {
+          "country_code": "UY",
+          "downloads": 128
+        },
+        {
+          "country_code": "MK",
+          "downloads": 126
+        },
+        {
+          "country_code": "EC",
+          "downloads": 124
+        },
+        {
+          "country_code": "RW",
+          "downloads": 124
+        },
+        {
+          "country_code": "GH",
+          "downloads": 121
+        },
+        {
+          "country_code": "BA",
+          "downloads": 120
+        },
+        {
+          "country_code": "VE",
+          "downloads": 114
+        },
+        {
+          "country_code": "CR",
+          "downloads": 113
+        },
+        {
+          "country_code": "PR",
+          "downloads": 110
+        },
+        {
+          "country_code": "ET",
+          "downloads": 108
+        },
+        {
+          "country_code": "AZ",
+          "downloads": 107
+        },
+        {
+          "country_code": "MG",
+          "downloads": 95
+        },
+        {
+          "country_code": "CI",
+          "downloads": 84
+        },
+        {
+          "country_code": "KW",
+          "downloads": 82
+        },
+        {
+          "country_code": "OM",
+          "downloads": 81
+        },
+        {
+          "country_code": "UG",
+          "downloads": 79
+        },
+        {
+          "country_code": "SN",
+          "downloads": 78
+        },
+        {
+          "country_code": "TG",
+          "downloads": 76
+        },
+        {
+          "country_code": "KG",
+          "downloads": 74
+        },
+        {
+          "country_code": "KH",
+          "downloads": 66
+        },
+        {
+          "country_code": "CM",
+          "downloads": 56
+        },
+        {
+          "country_code": "MT",
+          "downloads": 56
+        },
+        {
+          "country_code": "PF",
+          "downloads": 55
+        },
+        {
+          "country_code": "GT",
+          "downloads": 54
+        },
+        {
+          "country_code": "YE",
+          "downloads": 50
+        },
+        {
+          "country_code": "MQ",
+          "downloads": 49
+        },
+        {
+          "country_code": "BJ",
+          "downloads": 48
+        },
+        {
+          "country_code": "BH",
+          "downloads": 47
+        },
+        {
+          "country_code": "AD",
+          "downloads": 46
+        },
+        {
+          "country_code": "BB",
+          "downloads": 42
+        },
+        {
+          "country_code": "KY",
+          "downloads": 36
+        },
+        {
+          "country_code": "LY",
+          "downloads": 34
+        },
+        {
+          "country_code": "TZ",
+          "downloads": 34
+        },
+        {
+          "country_code": "PA",
+          "downloads": 33
+        },
+        {
+          "country_code": "ZW",
+          "downloads": 31
+        },
+        {
+          "country_code": "MO",
+          "downloads": 30
+        },
+        {
+          "country_code": "MM",
+          "downloads": 29
+        },
+        {
+          "country_code": "PS",
+          "downloads": 27
+        },
+        {
+          "country_code": "LI",
+          "downloads": 26
+        },
+        {
+          "country_code": "JM",
+          "downloads": 25
+        },
+        {
+          "country_code": "ME",
+          "downloads": 24
+        },
+        {
+          "country_code": "GI",
+          "downloads": 22
+        },
+        {
+          "country_code": "MN",
+          "downloads": 22
+        },
+        {
+          "country_code": "NA",
+          "downloads": 22
+        },
+        {
+          "country_code": "MC",
+          "downloads": 21
+        },
+        {
+          "country_code": "AW",
+          "downloads": 19
+        },
+        {
+          "country_code": "SY",
+          "downloads": 19
+        },
+        {
+          "country_code": "IM",
+          "downloads": 18
+        },
+        {
+          "country_code": "ZM",
+          "downloads": 18
+        },
+        {
+          "country_code": "TJ",
+          "downloads": 17
+        },
+        {
+          "country_code": "BN",
+          "downloads": 14
+        },
+        {
+          "country_code": "BW",
+          "downloads": 14
+        },
+        {
+          "country_code": "CD",
+          "downloads": 14
+        },
+        {
+          "country_code": "BF",
+          "downloads": 13
+        },
+        {
+          "country_code": "BZ",
+          "downloads": 13
+        },
+        {
+          "country_code": "NI",
+          "downloads": 13
+        },
+        {
+          "country_code": "TT",
+          "downloads": 13
+        },
+        {
+          "country_code": "FO",
+          "downloads": 12
+        },
+        {
+          "country_code": "HN",
+          "downloads": 11
+        },
+        {
+          "country_code": "MV",
+          "downloads": 11
+        },
+        {
+          "country_code": "MZ",
+          "downloads": 11
+        },
+        {
+          "country_code": "SC",
+          "downloads": 11
+        },
+        {
+          "country_code": "HT",
+          "downloads": 10
+        },
+        {
+          "country_code": "KN",
+          "downloads": 10
+        },
+        {
+          "country_code": "LA",
+          "downloads": 10
+        },
+        {
+          "country_code": "MR",
+          "downloads": 10
+        },
+        {
+          "country_code": "AF",
+          "downloads": 9
+        },
+        {
+          "country_code": "ML",
+          "downloads": 9
+        },
+        {
+          "country_code": "AO",
+          "downloads": 8
+        },
+        {
+          "country_code": "CU",
+          "downloads": 8
+        },
+        {
+          "country_code": "LS",
+          "downloads": 8
+        },
+        {
+          "country_code": "SD",
+          "downloads": 8
+        },
+        {
+          "country_code": "JE",
+          "downloads": 7
+        },
+        {
+          "country_code": "GN",
+          "downloads": 6
+        },
+        {
+          "country_code": "PW",
+          "downloads": 6
+        },
+        {
+          "country_code": "YT",
+          "downloads": 6
+        },
+        {
+          "country_code": "BM",
+          "downloads": 5
+        },
+        {
+          "country_code": "BS",
+          "downloads": 5
+        },
+        {
+          "country_code": "EU",
+          "downloads": 5
+        },
+        {
+          "country_code": "GQ",
+          "downloads": 5
+        },
+        {
+          "country_code": "GY",
+          "downloads": 5
+        },
+        {
+          "country_code": "SZ",
+          "downloads": 5
+        },
+        {
+          "country_code": "CG",
+          "downloads": 4
+        },
+        {
+          "country_code": "DJ",
+          "downloads": 4
+        },
+        {
+          "country_code": "GA",
+          "downloads": 4
+        },
+        {
+          "country_code": "GU",
+          "downloads": 4
+        },
+        {
+          "country_code": "PG",
+          "downloads": 4
+        },
+        {
+          "country_code": "PM",
+          "downloads": 4
+        },
+        {
+          "country_code": "SO",
+          "downloads": 4
+        },
+        {
+          "country_code": "BI",
+          "downloads": 3
+        },
+        {
+          "country_code": "BT",
+          "downloads": 3
+        },
+        {
+          "country_code": "DM",
+          "downloads": 3
+        },
+        {
+          "country_code": "SM",
+          "downloads": 3
+        },
+        {
+          "country_code": "CV",
+          "downloads": 2
+        },
+        {
+          "country_code": "GM",
+          "downloads": 2
+        },
+        {
+          "country_code": "MW",
+          "downloads": 2
+        },
+        {
+          "country_code": "SR",
+          "downloads": 2
+        },
+        {
+          "country_code": "TM",
+          "downloads": 2
+        },
+        {
+          "country_code": "VI",
+          "downloads": 2
+        },
+        {
+          "country_code": "AG",
+          "downloads": 1
+        },
+        {
+          "country_code": "AQ",
+          "downloads": 1
+        },
+        {
+          "country_code": "AX",
+          "downloads": 1
+        },
+        {
+          "country_code": "BQ",
+          "downloads": 1
+        },
+        {
+          "country_code": "CW",
+          "downloads": 1
+        },
+        {
+          "country_code": "FJ",
+          "downloads": 1
+        },
+        {
+          "country_code": "GG",
+          "downloads": 1
+        },
+        {
+          "country_code": "GL",
+          "downloads": 1
+        },
+        {
+          "country_code": "KM",
+          "downloads": 1
+        },
+        {
+          "country_code": "LC",
+          "downloads": 1
+        },
+        {
+          "country_code": "MH",
+          "downloads": 1
+        },
+        {
+          "country_code": "SB",
+          "downloads": 1
+        },
+        {
+          "country_code": "SL",
+          "downloads": 1
+        },
+        {
+          "country_code": "TD",
+          "downloads": 1
+        },
+        {
+          "country_code": "VC",
+          "downloads": 1
+        }
+      ]
+    }
+  }
+}
