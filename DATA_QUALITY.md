@@ -96,6 +96,24 @@ caveat, and says which file to load.
   is built from the dated `models.json` snapshots and resumes from the last day
   it holds, so keep any snapshot that it has not read yet.
 
+## Commentary — figures and units
+
+Fixed rules pick and rank the day's stories (`stories.py`) and write out every
+figure. The LLM only words them, from a brief without raw fractions
+(`commentary.py::build_brief`). Its answer is rejected, retried once with the
+reason, then replaced by the rule-written text if it contains:
+
+- a model, percentage, points figure, price or version that is not in the facts
+- a change in a share written as a percentage instead of points
+
+A price change becomes a story only once the new price has held for three daily
+snapshots. It is skipped if the model was already near that price in the week
+before, or if no old price was seen on three of those days. OpenRouter's listed
+price often flickers for a day or two, so real changes appear two days late.
+
+The tone compares the day's turnover (share that changed hands) with the 90
+days before it, so it keeps its meaning as the market gets busier.
+
 ## AI-transparency panel — no row-count gate
 
 `ai-transparency.json` is derived, not fetched (same category as

@@ -26,12 +26,35 @@ from aipulse.config import (
 from aipulse.errors import CommentaryError
 from aipulse.facts import compute_tone
 from aipulse.schemas import CommentaryOutput
+from aipulse.stories import display_name, pct, points
 
 _TIMEOUT = 30
 _PROMPT_PATH = REPO_ROOT / "prompts" / f"{COMMENTARY_PROMPT_VERSION}.md"
 
 _MODEL_MENTION_RE = re.compile(r"[A-Za-z0-9][\w.\-]*/[\w.\-:]+")
 _PERCENT_MENTION_RE = re.compile(r"(\d+(?:\.\d+)?)\s?%")
+_POINTS_MENTION_RE = re.compile(r"(\d+(?:\.\d+)?)[\s-]?(?:percentage[\s-])?(?:points?|pts?|pp)\b", re.IGNORECASE)
+
+# "slipped 3.7%" or "a 3.7% drop": a percentage used as the size of a change.
+# "climbed to 56.1%" and "from 40% to 56%" give a level, and do not match.
+_CHANGE_WORDS = (
+    r"(?:up|down|higher|lower|gain(?:s|ed|ing)?|los(?:es|ing)|lost|fell|falls?|falling|drop(?:s|ped|ping)?|"
+    r"slip(?:s|ped|ping)?|slid(?:es?|ing)?|rose|rises?|rising|climb(?:s|ed|ing)?|jump(?:s|ed|ing)?|shed(?:s|ding)?|"
+    r"add(?:s|ed|ing)|grew|grows?|growing|surg(?:es?|ed|ing)|soar(?:s|ed|ing)?|sank|sinks?|tumbl(?:es?|ed|ing)|"
+    r"swell(?:s|ed|ing)?|increas(?:es?|ed|ing)|decreas(?:es?|ed|ing)|declin(?:es?|ed|ing)|dip(?:s|ped|ping)?|"
+    r"plung(?:es?|ed|ing)|gave back|gives back)"
+)
+_CHANGE_NOUNS = (
+    r"(?:gain|loss|fall|drop|slip|slide|rise|climb|jump|increase|decrease|decline|dip|surge|hit|swing|tumble|plunge)s?"
+)
+_CHANGE_PERCENT_RE = re.compile(
+    rf"\b{_CHANGE_WORDS}\s+(?:(?:by|a|an|another|about|around|roughly|nearly|almost|over|some|just)\s+)*"
+    rf"(\d+(?:\.\d+)?)\s?%"
+    rf"|(\d+(?:\.\d+)?)\s?%\s+(?:(?:token|share|daily|weekly|monthly|one-day|single-day)\s+)*{_CHANGE_NOUNS}\b"
+    rf"|(?<![\w.])[+\-−](\d+(?:\.\d+)?)\s?%",
+    re.IGNORECASE,
+)
+_NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)*")
 _CODE_FENCE_RE = re.compile(r"^```(?:json)?\s*\n?(.*?)\n?```$", re.DOTALL)
 
 # Trailing modifiers a faithful narration commonly drops because the LLM
@@ -82,21 +105,100 @@ def _load_system_prompt() -> str:
     return text[start:end].strip()
 
 
-def _render_user_message(facts: dict, tone: str) -> str:
-    return f"facts:\n{json.dumps(facts, indent=2)}\n\ntone (must match exactly): {tone}"
+def _direction(change: float | None) -> str | None:
+    if change is None:
+        return None
+    if abs(change) < 0.0005:
+        return "unchanged"
+    return f"{'up' if change > 0 else 'down'} {points(change)}"
 
 
-def _collect_allowed_entities(facts: dict) -> tuple[set[str], set[str]]:
-    """Every model/provider name and every plausible percentage string that a
-    faithful commentary could reference, derived only from `facts`."""
+def _ranks(change: int | None) -> str | None:
+    if change is None:
+        return None
+    if change == 0:
+        return "unchanged"
+    return f"{'up' if change > 0 else 'down'} {abs(change)} place{'s' if abs(change) > 1 else ''}"
+
+
+def build_brief(facts: dict) -> dict:
+    """What the LLM sees: finished figures with their units, and readable
+    names. Raw fractions invite unit mistakes (a -0.037 change in share
+    written as "down 3.7%"), so none are passed on."""
+    rankings = facts["rankings"]
+    names = facts.get("model_names", {})
+
+    def name(model: str) -> str:
+        return names.get(model) or display_name(model)
+
+    def listed(rows: list[dict], rank_key: str) -> dict:
+        first = sorted(rows, key=lambda r: r[rank_key])[:5]
+        return {
+            "count": len(rows),
+            "models": [{"name": name(r["model"]), "provider": r["provider"], "rank": r[rank_key]} for r in first],
+        }
+
+    movers = [m for m in rankings["movers"] if m["rank_delta_1d"]]
+    return {
+        "stories": [
+            {k: s[k] for k in ("headline", "text", "context", "caveat") if s.get(k)} for s in facts.get("stories", [])
+        ],
+        "providers": [
+            {
+                "name": p["provider"],
+                "share_of_tokens": pct(p["token_share_today"]),
+                "since_yesterday": _direction(p["delta_1d"]),
+                "over_7_days": _direction(p["delta_7d"]),
+                "over_30_days": _direction(p["delta_30d"]),
+            }
+            for p in rankings["provider_share"][:6]
+        ],
+        "combined_shares": [
+            {"providers": c["providers"], "share_of_tokens": pct(c["token_share"])}
+            for c in rankings.get("provider_share_cumulative", [])
+        ],
+        "top_models": [
+            {
+                "rank": m["rank_today"],
+                "name": name(m["model"]),
+                "provider": m["provider"],
+                "share_of_tokens": pct(m["token_share_today"]),
+                "rank_since_yesterday": _ranks(m["rank_delta_1d"]),
+            }
+            for m in sorted(rankings["movers"], key=lambda m: m["rank_today"])[:8]
+        ],
+        "biggest_rank_moves_since_yesterday": [
+            {"name": name(m["model"]), "provider": m["provider"], "now": m["rank_today"],
+             "move": _ranks(m["rank_delta_1d"])}
+            for m in sorted(movers, key=lambda m: (-abs(m["rank_delta_1d"]), m["rank_today"]))[:4]
+        ],
+        "new_in_top_50": listed(rankings["new_entrants"], "rank"),
+        "left_top_50": listed(rankings["dropouts"], "last_rank"),
+    }
+
+
+def _render_user_message(facts: dict, tone: str, rejected: str | None = None) -> str:
+    message = f"brief:\n{json.dumps(build_brief(facts), indent=1, ensure_ascii=False)}\n\ntone (must match exactly): {tone}"
+    if rejected:
+        message += f"\n\nYour previous answer was rejected. Fix this and answer again: {rejected}"
+    return message
+
+
+def _collect_allowed_entities(facts: dict) -> tuple[set[str], set[str], set[str]]:
+    """Every model name, percentage (a level) and points figure (a change)
+    that a faithful commentary could use, derived only from `facts`."""
     rankings = facts["rankings"]
     models: set[str] = set()
     percents: set[str] = set()
+    changes: set[str] = set()
 
     def _add_share(value: float | None) -> None:
         if value is not None:
             percents.update(_fmt_pct(value))
-            percents.update(_fmt_pct(abs(value)))
+
+    def _add_change(value: float | None) -> None:
+        if value is not None:
+            changes.update(_fmt_pct(abs(value)))
 
     def _add_model(model: str, provider: str | None) -> None:
         models.update(_slug_variants(model))
@@ -110,8 +212,9 @@ def _collect_allowed_entities(facts: dict) -> tuple[set[str], set[str]]:
 
     for m in rankings["movers"]:
         _add_model(m["model"], m.get("provider"))
-        for key in ("token_share_today", "token_share_delta_1d", "token_share_delta_7d", "token_share_delta_30d"):
-            _add_share(m.get(key))
+        _add_share(m["token_share_today"])
+        for key in ("token_share_delta_1d", "token_share_delta_7d", "token_share_delta_30d"):
+            _add_change(m.get(key))
     for e in rankings["new_entrants"]:
         _add_model(e["model"], e.get("provider"))
         _add_share(e["token_share"])
@@ -122,8 +225,13 @@ def _collect_allowed_entities(facts: dict) -> tuple[set[str], set[str]]:
         _add_model(r["model"], r.get("provider"))
         _add_share(r["value"])
     for p in rankings["provider_share"]:
-        for key in ("token_share_today", "delta_1d", "delta_7d", "delta_30d"):
-            _add_share(p.get(key))
+        _add_share(p["token_share_today"])
+        for key in ("delta_1d", "delta_7d", "delta_30d"):
+            _add_change(p.get(key))
+    for s in facts.get("stories", []):
+        text = _story_text(s)
+        percents.update(_PERCENT_MENTION_RE.findall(text))
+        changes.update(_POINTS_MENTION_RE.findall(text))
 
     # The one aggregation a faithful commentary reliably reaches for: the
     # combined share of the top N providers ("the big three now command X%").
@@ -149,7 +257,35 @@ def _collect_allowed_entities(facts: dict) -> tuple[set[str], set[str]]:
         running += share
         _add_share(running)
 
-    return models, percents
+    return models, percents, changes
+
+
+def _story_text(story: dict) -> str:
+    return " ".join(story[k] for k in ("headline", "text", "context", "caveat") if story.get(k))
+
+
+def _check_numbers(text: str, facts: dict, allowed_models: set[str]) -> list[str]:
+    """Any other number (rank, price, count, or a version inside a model name)
+    must appear in the brief. Standalone whole numbers up to 10 are let
+    through: they are mostly small counts written in passing."""
+    known = set(_NUMBER_RE.findall(json.dumps(build_brief(facts), ensure_ascii=False)))
+    known |= {n for m in allowed_models for n in _NUMBER_RE.findall(m)}
+    for r in facts["rankings"]["records"]:
+        known.add(str(r.get("streak_days", 1)))
+    for m in facts["rankings"]["movers"]:
+        known |= {str(m["rank_today"]), *(str(abs(m[k])) for k in m if k.startswith("rank_delta") and m[k])}
+    known |= {str(d["last_rank"]) for d in facts["rankings"]["dropouts"]}
+    known |= {"7", "24", "30", "50"}  # "7 days", "24 hours", "30 days", "top 50"
+    rest = _POINTS_MENTION_RE.sub(" ", _PERCENT_MENTION_RE.sub(" ", text))
+    violations = []
+    for match in _NUMBER_RE.finditer(rest):
+        number = match.group()
+        before = rest[match.start() - 1] if match.start() else " "
+        after = rest[match.end()] if match.end() < len(rest) else " "
+        standalone = not (before.isalnum() or before in "-$." or after.isalnum())
+        if number not in known and not (standalone and number.isdigit() and int(number) <= 10):
+            violations.append(f"unverified number referenced: {number}")
+    return violations
 
 
 def validate_entities_and_numbers(parsed: dict, facts: dict) -> list[str]:
@@ -157,7 +293,7 @@ def validate_entities_and_numbers(parsed: dict, facts: dict) -> list[str]:
     must trace back to `facts`. Approximate for free text (formatting/rounding
     variance, case, and trailing sentence punctuation swept up by the regex),
     but catches fabricated models and made-up figures."""
-    allowed_models, allowed_percents = _collect_allowed_entities(facts)
+    allowed_models, allowed_percents, allowed_changes = _collect_allowed_entities(facts)
     allowed_models_lower = {m.lower() for m in allowed_models}
     text = " ".join([parsed["headline"], parsed["summary"], *parsed["highlights"]])
 
@@ -195,15 +331,32 @@ def validate_entities_and_numbers(parsed: dict, facts: dict) -> list[str]:
     for match in _PERCENT_MENTION_RE.findall(text):
         if match not in allowed_percents:
             violations.append(f"unverified percentage referenced: {match}%")
-    return violations
+    for match in _POINTS_MENTION_RE.findall(text):
+        if match not in allowed_changes:
+            violations.append(f"unverified change referenced: {match} points")
+    relative = {n for s in facts.get("stories", []) for c in s["relative_changes"] for n in _NUMBER_RE.findall(c)}
+    for groups in _CHANGE_PERCENT_RE.findall(text):
+        figure = next(g for g in groups if g)
+        if figure not in relative:
+            violations.append(f"change in a share written as {figure}%: changes must be in points")
+    return [*violations, *_check_numbers(text, facts, allowed_models)]
 
 
 def render_template_commentary(facts: dict) -> dict:
     """Always produces schema-valid, facts-only commentary with no LLM call."""
     rankings = facts["rankings"]
     tone = compute_tone(facts)
-    highlights: list[str] = []
+    if stories := facts.get("stories"):
+        lead = stories[0]
+        return {
+            "headline": lead["headline"],
+            "summary": " ".join(filter(None, [lead["text"], lead["context"]])),
+            "highlights": [f"{s['headline']}. {s['text']}" for s in stories[1:]],
+            "tone": tone,
+            "source": "template",
+        }
 
+    highlights: list[str] = []
     for r in rankings["records"]:
         pct = f"{r['value'] * 100:.1f}"
         streak_days = r.get("streak_days", 1)
@@ -289,15 +442,14 @@ def generate_commentary(facts: dict) -> dict:
         return render_template_commentary(facts)
 
     system_prompt = _load_system_prompt()
-    user_message = _render_user_message(facts, tone)
-
     last_error: Exception | None = None
     for _attempt in range(COMMENTARY_MAX_RETRIES + 1):
         started_at = datetime.now(UTC)
         raw: dict | None = None
         parsed_dict: dict | None = None
         try:
-            raw, usage = _call_openrouter_chat(system_prompt, user_message)
+            rejected = str(last_error) if last_error else None
+            raw, usage = _call_openrouter_chat(system_prompt, _render_user_message(facts, tone, rejected))
             parsed_dict = CommentaryOutput.model_validate(raw).model_dump()
             parsed_dict["tone"] = tone  # deterministic, never trusted from the LLM
             parsed_dict["source"] = "llm"

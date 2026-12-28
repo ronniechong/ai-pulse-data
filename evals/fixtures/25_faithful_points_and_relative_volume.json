@@ -1,0 +1,111 @@
+{
+  "name": "faithful_points_and_relative_volume",
+  "description": "Changes in points, a level in %, and the one allowed relative change.",
+  "facts": {
+    "date": "2026-12-23",
+    "generated_at": "2026-12-24T00:00:00+00:00",
+    "rankings": {
+      "movers": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-20261214",
+          "provider": "DeepSeek",
+          "rank_today": 1,
+          "token_share_today": 0.38958,
+          "rank_delta_1d": 0,
+          "token_share_delta_1d": 0.001,
+          "rank_delta_7d": null,
+          "token_share_delta_7d": null,
+          "rank_delta_30d": null,
+          "token_share_delta_30d": null
+        },
+        {
+          "model": "tencent/hy4-flash-20261118",
+          "provider": "Tencent",
+          "rank_today": 7,
+          "token_share_today": 0.026,
+          "rank_delta_1d": 3,
+          "token_share_delta_1d": 0.001,
+          "rank_delta_7d": null,
+          "token_share_delta_7d": null,
+          "rank_delta_30d": null,
+          "token_share_delta_30d": null
+        }
+      ],
+      "new_entrants": [],
+      "dropouts": [],
+      "records": [],
+      "provider_share": [
+        {
+          "provider": "DeepSeek",
+          "token_share_today": 0.56147,
+          "delta_1d": -0.03711,
+          "delta_7d": 0.0021,
+          "delta_30d": null
+        },
+        {
+          "provider": "OpenAI",
+          "token_share_today": 0.0589,
+          "delta_1d": 0.0044,
+          "delta_7d": -0.01,
+          "delta_30d": null
+        }
+      ],
+      "provider_share_cumulative": [
+        {
+          "top_n": 2,
+          "providers": [
+            "DeepSeek",
+            "OpenAI"
+          ],
+          "token_share": 0.62037
+        }
+      ],
+      "activity": {
+        "turnover_1d": 0.045,
+        "typical": 0.057,
+        "busy": 0.103
+      }
+    },
+    "stories": [
+      {
+        "id": "volume:lower",
+        "type": "volume",
+        "score": 1.59,
+        "headline": "Total usage is 24% lower than a week ago",
+        "text": "OpenRouter handled 40.4 trillion tokens, against 53.1 trillion on the same day last week.",
+        "context": null,
+        "caveat": "This is OpenRouter traffic, not all AI use.",
+        "provider_ids": [],
+        "models": [],
+        "evidence": {
+          "metric": "market.total_tokens",
+          "entities": [
+            "all"
+          ],
+          "from": "2026-11-24",
+          "to": "2026-12-23"
+        },
+        "relative_changes": [
+          "24%"
+        ],
+        "is_new": true
+      }
+    ],
+    "model_names": {
+      "deepseek/deepseek-v4.1-flash-20261214": "DeepSeek V4.1 Flash 1214",
+      "tencent/hy4-flash-20261118": "Hy4 flash"
+    }
+  },
+  "expect_tone": "quiet",
+  "poisoned_output": null,
+  "faithful_output": {
+    "headline": "OpenRouter usage is 24% lower than a week ago",
+    "summary": "It handled 40.4 trillion tokens, against 53.1 trillion on the same day last week.",
+    "highlights": [
+      "DeepSeek slipped 3.7 points in a day to 56.1% of tokens.",
+      "DeepSeek V4.1 Flash 1214 stays at #1 with 39.0%.",
+      "Hy4 flash climbed 3 places to #7."
+    ],
+    "tone": "quiet"
+  }
+}

@@ -1,6 +1,6 @@
 # Eval suite
 
-20 frozen `facts.json`-shaped fixtures covering quiet day, big mover, new
+32 frozen `facts.json`-shaped fixtures covering quiet day, big mover, new
 entrant, dropout, both record types, insufficient history, adversarial model
 name, tie in rankings, unmapped provider, multi-fact day, three "poisoned"
 LLM-output fixtures, and five "faithful paraphrase" regression fixtures
@@ -20,6 +20,11 @@ covering known false-positive shapes:
   `all_time_token_share` record must read as `notable`, not `big_day` —
   without this, a model on a long uptrend re-triggers `big_day` and the same
   headline shape every single day
+
+Fixtures 25-32 cover the units and the tone: a change in a share must be in
+points (`slipped 3.7%` is rejected even when 3.7% is a real level elsewhere),
+points must match a real change, versions and prices must be in the brief, and
+`big_day` depends on how the day compares with the 90 before it.
 
 Plus a fixture proving the date/tag-suffix stripping doesn't over-widen the
 allow-set (a fabricated model that merely resembles a real one is still
@@ -47,6 +52,9 @@ output and assert the validator rejects it).
 Run standalone: `uv run python evals/run_evals.py`
 Also runs automatically under `uv run pytest` via `tests/test_evals.py`
 (parametrized, one fixture per test case) — this is what CI actually gates on.
+
+To compare recent days as published with the current rules and prompt, run
+`uv run python scripts/preview_commentary.py`.
 
 To eval the real model manually against a fixture, load its `facts` field and
 call `aipulse.commentary.generate_commentary(facts)` with

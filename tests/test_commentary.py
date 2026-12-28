@@ -84,7 +84,7 @@ def test_validate_entities_passes_for_faithful_commentary():
     )
     parsed = {
         "headline": "anthropic/claude climbs to #1",
-        "summary": "anthropic/claude now holds 30.0% token share, up 5.0% today.",
+        "summary": "anthropic/claude now holds 30.0% token share, up 5.0 points today.",
         "highlights": ["anthropic/claude 30.0%"],
         "tone": "notable",
     }

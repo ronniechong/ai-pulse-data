@@ -3,27 +3,13 @@ name: ci
 on:
   workflow_dispatch:
   push:
-    paths:
-      - "prompts/**"
-      - "evals/**"
-      - "src/aipulse/facts.py"
-      - "src/aipulse/commentary.py"
-      - "src/aipulse/providers.py"
-      - "src/aipulse/schemas.py"
-      - "src/aipulse/eval_runner.py"
-      - "src/aipulse/ai_transparency.py"
-      - "src/aipulse/spend_ledger.py"
+    paths-ignore:
+      - "data/**"
+      - "spend-ledger.json"
   pull_request:
-    paths:
-      - "prompts/**"
-      - "evals/**"
-      - "src/aipulse/facts.py"
-      - "src/aipulse/commentary.py"
-      - "src/aipulse/providers.py"
-      - "src/aipulse/schemas.py"
-      - "src/aipulse/eval_runner.py"
-      - "src/aipulse/ai_transparency.py"
-      - "src/aipulse/spend_ledger.py"
+    paths-ignore:
+      - "data/**"
+      - "spend-ledger.json"
 
 jobs:
   evals:

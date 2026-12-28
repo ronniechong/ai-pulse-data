@@ -22,6 +22,9 @@ _WINDOW_30D = (26, 34)
 # every single day, making every day "big_day" and every headline the same.
 _RECORD_MARGIN = 0.003
 
+_ACTIVITY_WINDOW = 90
+_ACTIVITY_MIN_DAYS = 30
+
 
 def _index_by_model(snapshot: dict) -> dict[str, dict]:
     return {m["model"]: m for m in snapshot["models"]}
@@ -261,6 +264,30 @@ def _compute_provider_share_cumulative(today: dict, max_n: int = 5) -> list[dict
     return cumulative
 
 
+def _percentile(values: list[float], fraction: float) -> float:
+    ordered = sorted(values)
+    return ordered[int(fraction * (len(ordered) - 1))]
+
+
+def _compute_activity(history: list[tuple[str, dict]]) -> dict | None:
+    """How much usage changed hands since the day before (half the sum of all
+    provider share changes), next to what the previous 90 days looked like.
+    None when there is too little history to say what is normal."""
+    recent = [(d, _provider_shares(snapshot)) for d, snapshot in history[-(_ACTIVITY_WINDOW + 2):]]
+    turnover = []
+    for (day_before, before), (day, now) in zip(recent, recent[1:], strict=False):
+        if (datetime.fromisoformat(day) - datetime.fromisoformat(day_before)).days == 1:
+            turnover.append((day, sum(abs(now.get(p, 0) - before.get(p, 0)) for p in now.keys() | before.keys()) / 2))
+    if len(turnover) <= _ACTIVITY_MIN_DAYS or turnover[-1][0] != history[-1][0]:
+        return None
+    earlier = [t for _, t in turnover[:-1]]
+    return {
+        "turnover_1d": round(turnover[-1][1], 6),
+        "typical": round(_percentile(earlier, 0.5), 6),
+        "busy": round(_percentile(earlier, 0.9), 6),
+    }
+
+
 def compute_facts(history: list[tuple[str, dict]]) -> dict:
     """history: (date_str, normalized rankings dict) ascending by date, with the
     last entry being "today". Returns the facts.json payload."""
@@ -289,24 +316,20 @@ def compute_facts(history: list[tuple[str, dict]]) -> dict:
             "provider_share": _compute_provider_share(today, yesterday, d7, d30),
             "provider_share_cumulative": _compute_provider_share_cumulative(today),
             "concentration": concentration,
+            "activity": _compute_activity(history),
         },
     }
 
 
-def _threshold_hit(facts: dict) -> str:
-    """Rule-based tone, using fixed thresholds tuned for signal over noise.
-    A record only counts toward `big_day` on the first day it's set
-    (`streak_days <= 1`, the default when the field is absent) — a record
-    still being extended day after day (`streak_days > 1`) is real but no
-    longer surprising, so it only earns `notable` on its own."""
-    rankings = facts["rankings"]
+def _fixed_threshold_tone(rankings: dict) -> str:
+    """Used only when there is too little history for `activity`. A record
+    counts toward `big_day` on its first day only: one still being extended is
+    real but no longer surprising."""
     if any(r.get("streak_days", 1) <= 1 for r in rankings["records"]):
         return "big_day"
     if any(abs(p["delta_1d"] or 0) >= 0.03 for p in rankings["provider_share"]):
         return "big_day"
-    if rankings["records"]:
-        return "notable"
-    if rankings["new_entrants"] or rankings["dropouts"]:
+    if rankings["records"] or rankings["new_entrants"] or rankings["dropouts"]:
         return "notable"
     if any(abs(m["rank_delta_1d"] or 0) >= 10 for m in rankings["movers"]):
         return "notable"
@@ -316,4 +339,13 @@ def _threshold_hit(facts: dict) -> str:
 
 
 def compute_tone(facts: dict) -> str:
-    return _threshold_hit(facts)
+    """Compares the day with the 90 before it, so the label keeps its meaning
+    when the market gets busier: `big_day` is busier than nine days in ten (or
+    has a first-time #1), `notable` is busier than half of them."""
+    rankings = facts["rankings"]
+    activity = rankings.get("activity")
+    if activity is None:
+        return _fixed_threshold_tone(rankings)
+    if activity["turnover_1d"] > activity["busy"] or any(r["type"] == "first_time_rank1" for r in rankings["records"]):
+        return "big_day"
+    return "notable" if activity["turnover_1d"] > activity["typical"] else "quiet"

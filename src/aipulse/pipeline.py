@@ -19,10 +19,18 @@ from aipulse.errors import SourceFetchError
 from aipulse.facts import compute_facts
 from aipulse.fetchers import clickpy, huggingface, openrouter, package_downloads, vercel_gateway
 from aipulse.geo_regions import compute_geo_regions
-from aipulse.identity import compute_model_identity, compute_providers, describe_gateway_models
+from aipulse.identity import (
+    build_catalog_index,
+    compute_model_identity,
+    compute_providers,
+    describe_gateway_models,
+    lookup_model,
+)
 from aipulse.listing_history import update_listing_history
 from aipulse.metrics import compute_registry
+from aipulse.providers import provider_id
 from aipulse.sdk_geo_trend import compute_sdk_geo_trend
+from aipulse.stories import Context, find_stories
 from aipulse.transform import (
     transform_apps,
     transform_hf_trending,
@@ -357,6 +365,41 @@ def run_contract(today_str: str) -> dict:
     return _run_derived("current", f"data/latest/{publish.SOURCE_FILENAMES['current']}", build, today_str)
 
 
+_STORY_SERIES = (
+    "model.token_share",
+    "model.rank",
+    "provider.token_share",
+    "market.total_tokens",
+    "provider.gateway_token_share",
+    "provider.gateway_spend_share",
+)
+
+
+def load_story_context() -> Context:
+    series = {m: s for m in _STORY_SERIES if (s := publish.load_series(m))}
+    index = build_catalog_index(publish.load_previous("models")["models"])
+    names = {
+        slug: listing["name"].split(": ", 1)[-1]
+        for slug in series["model.token_share"]["series"]
+        if (listing := lookup_model(index, slug))
+    }
+    provider_names = {p["id"]: p["name"] for p in publish.load_previous("providers")["providers"]}
+    return Context(series, names, provider_id, provider_names, publish.load_series("model.listing"))
+
+
+def add_stories(facts: dict, context: Context) -> dict:
+    """Facts plus the day's stories and readable names for the models in it."""
+    if context.series["model.token_share"]["end"] < facts["date"]:
+        raise ValueError(f"series end before {facts['date']}")
+    rankings = facts["rankings"]
+    slugs = {r["model"] for key in ("movers", "new_entrants", "dropouts") for r in rankings[key]}
+    return {
+        **facts,
+        "stories": find_stories(context, facts["date"]),
+        "model_names": {slug: context.model(slug) for slug in sorted(slugs)},
+    }
+
+
 def run_facts_and_commentary(today_str: str, rankings_status: dict, rollup_status: dict) -> dict:
     """Deterministic facts diff + LLM (or template) narration. Never raises —
     any failure here degrades this step alone, never the whole pipeline.
@@ -388,6 +431,10 @@ def run_facts_and_commentary(today_str: str, rankings_status: dict, rollup_statu
             return {"status": "skipped", "last_success": prior_last_success, "path": path}
 
         facts = compute_facts(history)
+        try:
+            facts = add_stories(facts, load_story_context())
+        except Exception as e:  # noqa: BLE001 - commentary still works from facts alone
+            print(f"[facts] stories skipped: {e!r}", file=sys.stderr)
         publish.write_source("facts", facts, today_str)
 
         commentary = generate_commentary(facts)

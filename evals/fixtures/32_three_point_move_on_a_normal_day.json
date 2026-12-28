@@ -1,0 +1,73 @@
+{
+  "name": "three_point_move_on_a_normal_day",
+  "description": "A provider moved more than 3 points, but that is normal lately.",
+  "facts": {
+    "date": "2026-12-23",
+    "generated_at": "2026-12-24T00:00:00+00:00",
+    "rankings": {
+      "movers": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-20261214",
+          "provider": "DeepSeek",
+          "rank_today": 1,
+          "token_share_today": 0.38958,
+          "rank_delta_1d": 0,
+          "token_share_delta_1d": 0.001,
+          "rank_delta_7d": null,
+          "token_share_delta_7d": null,
+          "rank_delta_30d": null,
+          "token_share_delta_30d": null
+        },
+        {
+          "model": "tencent/hy4-flash-20261118",
+          "provider": "Tencent",
+          "rank_today": 7,
+          "token_share_today": 0.026,
+          "rank_delta_1d": 3,
+          "token_share_delta_1d": 0.001,
+          "rank_delta_7d": null,
+          "token_share_delta_7d": null,
+          "rank_delta_30d": null,
+          "token_share_delta_30d": null
+        }
+      ],
+      "new_entrants": [],
+      "dropouts": [],
+      "records": [],
+      "provider_share": [
+        {
+          "provider": "DeepSeek",
+          "token_share_today": 0.56147,
+          "delta_1d": -0.03711,
+          "delta_7d": 0.0021,
+          "delta_30d": null
+        },
+        {
+          "provider": "OpenAI",
+          "token_share_today": 0.0589,
+          "delta_1d": 0.0044,
+          "delta_7d": -0.01,
+          "delta_30d": null
+        }
+      ],
+      "provider_share_cumulative": [
+        {
+          "top_n": 2,
+          "providers": [
+            "DeepSeek",
+            "OpenAI"
+          ],
+          "token_share": 0.62037
+        }
+      ],
+      "activity": {
+        "turnover_1d": 0.045,
+        "typical": 0.057,
+        "busy": 0.103
+      }
+    }
+  },
+  "expect_tone": "quiet",
+  "poisoned_output": null,
+  "faithful_output": null
+}
