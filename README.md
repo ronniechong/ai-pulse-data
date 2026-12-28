@@ -38,7 +38,7 @@ built around six controls:
    (`validate_entities_and_numbers`); a fabricated figure triggers one retry
    then a deterministic, facts-only template fallback that never calls the
    LLM at all.
-6. **Transparency** — the dashboard's `/about` page discloses the AI
+6. **Transparency** — the dashboard's Today page and footer disclose the AI
    commentary, its facts-only constraint, the fallback behavior, and every
    upstream data source's license; `METRICS.md` documents every metric's
    definition and known caveats.
