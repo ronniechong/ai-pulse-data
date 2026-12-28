@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:44:09.764335+00:00",
+  "generated_at": "2026-12-28T07:35:05.459537+00:00",
   "models": [
     {
       "model": "alibaba/tongyi-deepresearch-30b-a3b",
@@ -2373,6 +2373,13 @@
       "catalog_id": "particle-ai/particle-1",
       "is_open_weight": false,
       "open_weight_basis": "catalog"
+    },
+    {
+      "model": "perplexity/pplx-decider-flash-v1.3-20261112:free",
+      "provider_id": "perplexity",
+      "catalog_id": null,
+      "is_open_weight": false,
+      "open_weight_basis": "rule"
     },
     {
       "model": "perplexity/pplx-decider-v1.1-27b-20261006",

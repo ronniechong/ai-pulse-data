@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-27T06:44:17.343851+00:00",
+  "generated_at": "2026-12-28T07:35:13.963146+00:00",
   "entries": [
+    {
+      "date": "2026-12-28",
+      "headline": "DeepSeek still parked at #1 with 45.7% of tokens while new names shuffle the lower ranks",
+      "summary": "deepseek/deepseek-v4.1-flash-20261214 holds the top spot at 45.7% and hasn't moved in seven days. Further down, three new models appeared and three dropped off, and most of the churn happened below the top tier.",
+      "highlights": [
+        "Top spot unchanged: deepseek/deepseek-v4.1-flash-20261214 holds #1 at 45.7%, with no rank change over seven days.",
+        "Biggest climb: z-ai/glm-5.4-20261202 jumped 12 places to #34 in a single day.",
+        "New entrants: tencent/hy4-20261104 at #36, perplexity/pplx-decider-flash-v1.3-20261112:free at #45, and tencent/hy4-flash-20261116 at #51.",
+        "Dropouts: thinkingmachines/inkling-2-small-20261107 (last at #37), mistralai/mistral-nemo (last at #50), and particle-ai/particle-1-20261027:free (last at #51).",
+        "Provider lineup: DeepSeek accounts for 57.8% of tokens, and the top two providers, DeepSeek and Tencent, hold 68.2% between them."
+      ],
+      "tone": "notable",
+      "source": "llm"
+    },
     {
       "date": "2026-12-27",
       "headline": "Tencent keeps its all-time share record rolling as three newcomers crash the leaderboard",

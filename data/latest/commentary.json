@@ -1,12 +1,12 @@
 {
-  "headline": "Tencent keeps its all-time share record rolling as three newcomers crash the leaderboard",
-  "summary": "Tencent's hy4.1-flash sits at a record 10.7% of tokens for a second straight day, while DeepSeek still runs the show with 54.8% across its provider lineup. Moonshot's kimi-k3.2-flash debuts at #15, with Mistral Nemo and Particle AI arriving near the bottom as Anthropic's claude-fable-5.2, Recursive's flint-v1.1 and xAI's grok-4.7 drop off.",
+  "headline": "DeepSeek still parked at #1 with 45.7% of tokens while new names shuffle the lower ranks",
+  "summary": "deepseek/deepseek-v4.1-flash-20261214 holds the top spot at 45.7% and hasn't moved in seven days. Further down, three new models appeared and three dropped off, and most of the churn happened below the top tier.",
   "highlights": [
-    "tencent/hy4.1-flash-20261224 holds the all-time token-share record at 10.7%, now on day 2 of the streak.",
-    "DeepSeek's provider share is 54.8% today, and the top two providers (DeepSeek and Tencent) together hold 65.5%.",
-    "New entrants: moonshotai/kimi-k3.2-flash debuts at #15 (1.0%), mistralai/mistral-nemo at #50, and particle-ai/particle-1 at #51.",
-    "Dropouts: anthropic/claude-fable-5.2 (last at #47), recursive/flint-v1.1 (#50), and x-ai/grok-4.7 (#51).",
-    "Perplexity's pplx-decider-v1.3 climbed 22 places over 7 days to #14, the biggest 7-day move on the board."
+    "Top spot unchanged: deepseek/deepseek-v4.1-flash-20261214 holds #1 at 45.7%, with no rank change over seven days.",
+    "Biggest climb: z-ai/glm-5.4-20261202 jumped 12 places to #34 in a single day.",
+    "New entrants: tencent/hy4-20261104 at #36, perplexity/pplx-decider-flash-v1.3-20261112:free at #45, and tencent/hy4-flash-20261116 at #51.",
+    "Dropouts: thinkingmachines/inkling-2-small-20261107 (last at #37), mistralai/mistral-nemo (last at #50), and particle-ai/particle-1-20261027:free (last at #51).",
+    "Provider lineup: DeepSeek accounts for 57.8% of tokens, and the top two providers, DeepSeek and Tencent, hold 68.2% between them."
   ],
   "tone": "notable",
   "source": "llm"

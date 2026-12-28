@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:43:38.366556+00:00",
+  "generated_at": "2026-12-28T07:34:30.654084+00:00",
   "source": "OpenRouter (openrouter.ai/models); benchmarks: Artificial Analysis via OpenRouter",
   "models": [
     {
@@ -183,8 +183,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.485,
-      "price_completion_per_m": 1.466,
+      "price_prompt_per_m": 0.5,
+      "price_completion_per_m": 1.337,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1181,8 +1181,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.1,
-      "price_completion_per_m": 0.45,
+      "price_prompt_per_m": 0.2,
+      "price_completion_per_m": 0.9,
       "free": false,
       "reasoning": false,
       "tools": false,
@@ -1672,8 +1672,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.04,
-      "price_completion_per_m": 0.3,
+      "price_prompt_per_m": 0.098,
+      "price_completion_per_m": 0.294,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1784,8 +1784,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.022,
-      "price_completion_per_m": 0.128,
+      "price_prompt_per_m": 0.023,
+      "price_completion_per_m": 0.135,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3177,8 +3177,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.05625,
-      "price_completion_per_m": 0.16875,
+      "price_prompt_per_m": 0.075,
+      "price_completion_per_m": 0.225,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3252,8 +3252,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.2,
-      "price_completion_per_m": 0.4,
+      "price_prompt_per_m": 0.069,
+      "price_completion_per_m": 0.116,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3446,8 +3446,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.075,
-      "price_completion_per_m": 0.225,
+      "price_prompt_per_m": 0.4,
+      "price_completion_per_m": 1.2,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -5343,8 +5343,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.025,
-      "price_completion_per_m": 0.1,
+      "price_prompt_per_m": 0.05,
+      "price_completion_per_m": 0.16,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -8841,8 +8841,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.035,
-      "price_completion_per_m": 1.5,
+      "price_prompt_per_m": 0.06,
+      "price_completion_per_m": 1.96,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -9042,8 +9042,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.02,
-      "price_completion_per_m": 0.15,
+      "price_prompt_per_m": 0.06,
+      "price_completion_per_m": 0.36,
       "free": false,
       "reasoning": true,
       "tools": true,
