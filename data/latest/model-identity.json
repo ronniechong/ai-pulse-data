@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:35:05.459537+00:00",
+  "generated_at": "2026-12-29T07:48:55.004541+00:00",
   "models": [
     {
       "model": "alibaba/tongyi-deepresearch-30b-a3b",
@@ -746,7 +746,7 @@
     {
       "model": "google/gemini-2.5-pro-preview-06-05",
       "provider_id": "google",
-      "catalog_id": "google/gemini-2.5-pro-preview",
+      "catalog_id": null,
       "is_open_weight": false,
       "open_weight_basis": "catalog"
     },
@@ -774,7 +774,7 @@
     {
       "model": "google/gemini-3.1-flash-lite-preview-20260303",
       "provider_id": "google",
-      "catalog_id": "google/gemini-3.1-flash-lite-preview",
+      "catalog_id": null,
       "is_open_weight": false,
       "open_weight_basis": "catalog"
     },

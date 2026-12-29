@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:34:30.654084+00:00",
+  "generated_at": "2026-12-29T07:48:18.523543+00:00",
   "source": "OpenRouter (openrouter.ai/models); benchmarks: Artificial Analysis via OpenRouter",
   "models": [
     {
@@ -1181,8 +1181,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.2,
-      "price_completion_per_m": 0.9,
+      "price_prompt_per_m": 0.1,
+      "price_completion_per_m": 0.45,
       "free": false,
       "reasoning": false,
       "tools": false,
@@ -1672,8 +1672,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.098,
-      "price_completion_per_m": 0.294,
+      "price_prompt_per_m": 0.04,
+      "price_completion_per_m": 0.3,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1756,8 +1756,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.02,
-      "price_completion_per_m": 0.1,
+      "price_prompt_per_m": 0.015,
+      "price_completion_per_m": 0.06,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1784,7 +1784,7 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.023,
+      "price_prompt_per_m": 0.038,
       "price_completion_per_m": 0.135,
       "free": false,
       "reasoning": true,
@@ -1949,32 +1949,6 @@
       "benchmarks": null
     },
     {
-      "id": "google/gemini-2.5-pro-preview",
-      "canonical_slug": "google/gemini-2.5-pro-preview-06-05",
-      "name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "provider": "google",
-      "created": "2025-06-05",
-      "context_length": 1048576,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2025-01-31",
-      "input_modalities": [
-        "file",
-        "image",
-        "text",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 1.25,
-      "price_completion_per_m": 10.0,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "google/gemini-3-flash-preview",
       "canonical_slug": "google/gemini-3-flash-preview-20251217",
       "name": "Google: Gemini 3 Flash Preview",
@@ -2054,62 +2028,12 @@
       "benchmarks": null
     },
     {
-      "id": "google/gemini-3-pro-image-preview",
-      "canonical_slug": "google/gemini-3-pro-image-preview-20251120",
-      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "provider": "google",
-      "created": "2025-11-20",
-      "context_length": 65536,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "image",
-        "text"
-      ],
-      "price_prompt_per_m": 2.0,
-      "price_completion_per_m": 12.0,
-      "free": false,
-      "reasoning": true,
-      "tools": false,
-      "benchmarks": null
-    },
-    {
       "id": "google/gemini-3.1-flash-image",
       "canonical_slug": "google/gemini-3.1-flash-image-20260528",
       "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
       "provider": "google",
       "created": "2026-06-18",
       "context_length": 131072,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "image",
-        "text"
-      ],
-      "price_prompt_per_m": 0.5,
-      "price_completion_per_m": 3.0,
-      "free": false,
-      "reasoning": true,
-      "tools": false,
-      "benchmarks": null
-    },
-    {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "canonical_slug": "google/gemini-3.1-flash-image-preview-20260226",
-      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "provider": "google",
-      "created": "2026-02-26",
-      "context_length": 65536,
       "is_open_weight": false,
       "hugging_face_id": null,
       "knowledge_cutoff": null,
@@ -2203,33 +2127,6 @@
       "free": false,
       "reasoning": true,
       "tools": false,
-      "benchmarks": null
-    },
-    {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "canonical_slug": "google/gemini-3.1-flash-lite-preview-20260303",
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "provider": "google",
-      "created": "2026-03-03",
-      "context_length": 1048576,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": null,
-      "input_modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.25,
-      "price_completion_per_m": 1.5,
-      "free": false,
-      "reasoning": true,
-      "tools": true,
       "benchmarks": null
     },
     {
@@ -3252,8 +3149,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.069,
-      "price_completion_per_m": 0.116,
+      "price_prompt_per_m": 0.063,
+      "price_completion_per_m": 0.106,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3931,7 +3828,7 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.29,
+      "price_prompt_per_m": 0.3,
       "price_completion_per_m": 1.2,
       "free": false,
       "reasoning": true,
@@ -8021,8 +7918,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.14,
-      "price_completion_per_m": 0.8,
+      "price_prompt_per_m": 0.09,
+      "price_completion_per_m": 0.55,
       "free": false,
       "reasoning": false,
       "tools": true,
@@ -8159,8 +8056,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.15,
-      "price_completion_per_m": 0.6,
+      "price_prompt_per_m": 0.07,
+      "price_completion_per_m": 0.28,
       "free": false,
       "reasoning": false,
       "tools": true,
@@ -9042,8 +8939,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.06,
-      "price_completion_per_m": 0.36,
+      "price_prompt_per_m": 0.02,
+      "price_completion_per_m": 0.15,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -11107,8 +11004,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.02,
-      "price_completion_per_m": 0.1,
+      "price_prompt_per_m": 0.015,
+      "price_completion_per_m": 0.06,
       "free": false,
       "reasoning": true,
       "tools": true,

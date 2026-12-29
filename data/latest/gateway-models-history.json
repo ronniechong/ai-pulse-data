@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:35:05.392052+00:00",
+  "generated_at": "2026-12-29T07:48:54.939413+00:00",
   "source": "Vercel AI Gateway Leaderboard Data (vercel.com/ai-gateway/leaderboards, CC BY 4.0)",
   "models": [
     {
@@ -91,6 +91,11 @@
       "name": "Claude Sonnet 5.5",
       "provider_id": "anthropic",
       "catalog_id": "anthropic/claude-sonnet-5.5"
+    },
+    {
+      "name": "Claude Sonnet 5.6",
+      "provider_id": "anthropic",
+      "catalog_id": "anthropic/claude-sonnet-5.6"
     },
     {
       "name": "DeepSeek V3.1",
@@ -56936,85 +56941,85 @@
     {
       "date": "2026-12-27",
       "name": "DeepSeek V4.1 Flash 1214",
-      "tokens": 0.226188,
-      "spend": 0.020321,
-      "requests": 0.082213
+      "tokens": 0.226208,
+      "spend": 0.020322,
+      "requests": 0.082268
     },
     {
       "date": "2026-12-27",
       "name": "Other",
-      "tokens": 0.208073,
-      "spend": 0.310005,
-      "requests": 0.386678
+      "tokens": 0.208003,
+      "spend": 0.309965,
+      "requests": 0.386265
     },
     {
       "date": "2026-12-27",
       "name": "Beam 1.0 Contributor",
-      "tokens": 0.206063,
+      "tokens": 0.206082,
       "spend": null,
-      "requests": 0.062527
+      "requests": 0.062569
     },
     {
       "date": "2026-12-27",
       "name": "Nemotron 3.5 Lightning Free",
-      "tokens": 0.07257,
+      "tokens": 0.072576,
       "spend": null,
-      "requests": 0.038522
+      "requests": 0.038548
     },
     {
       "date": "2026-12-27",
       "name": "GLM 5.3 Flash",
-      "tokens": 0.051839,
+      "tokens": 0.051843,
       "spend": null,
-      "requests": 0.054709
+      "requests": 0.054746
     },
     {
       "date": "2026-12-27",
       "name": "GLM 5.4",
-      "tokens": 0.042343,
-      "spend": 0.070969,
+      "tokens": 0.042347,
+      "spend": 0.070973,
       "requests": null
     },
     {
       "date": "2026-12-27",
       "name": "GPT-6 Luna",
-      "tokens": 0.041859,
+      "tokens": 0.041863,
       "spend": null,
-      "requests": 0.149967
+      "requests": 0.150068
     },
     {
       "date": "2026-12-27",
       "name": "DeepSeek V4.1 Flash",
-      "tokens": 0.039939,
+      "tokens": 0.039942,
       "spend": null,
-      "requests": 0.08514
+      "requests": 0.085198
     },
     {
       "date": "2026-12-27",
       "name": "Claude Opus 5.5",
-      "tokens": 0.039621,
-      "spend": 0.232862,
+      "tokens": 0.039625,
+      "spend": 0.232876,
       "requests": null
     },
     {
       "date": "2026-12-27",
       "name": "DeepSeek V4.1 Flash 1017",
-      "tokens": 0.038762,
+      "tokens": 0.038765,
       "spend": null,
-      "requests": 0.0435
+      "requests": 0.043529
     },
     {
       "date": "2026-12-27",
       "name": "Claude Sonnet 5.5",
-      "tokens": 0.032744,
-      "spend": 0.093225,
+      "tokens": 0.032747,
+      "spend": 0.09323,
       "requests": null
     },
     {
       "date": "2026-12-27",
       "name": "Claude Fable 5.2",
       "tokens": null,
-      "spend": 0.023416,
+      "spend": 0.023418,
       "requests": null
     },
     {
@@ -57022,34 +57027,34 @@
       "name": "Claude Haiku 5.5",
       "tokens": null,
       "spend": null,
-      "requests": 0.03879
+      "requests": 0.038816
     },
     {
       "date": "2026-12-27",
       "name": "Claude Opus 5.6",
       "tokens": null,
-      "spend": 0.043154,
+      "spend": 0.043156,
       "requests": null
     },
     {
       "date": "2026-12-27",
       "name": "GPT-6.1 Sol",
       "tokens": null,
-      "spend": 0.043988,
+      "spend": 0.043991,
       "requests": null
     },
     {
       "date": "2026-12-27",
       "name": "GPT-6.2 Sol",
       "tokens": null,
-      "spend": 0.028608,
+      "spend": 0.02861,
       "requests": null
     },
     {
       "date": "2026-12-27",
       "name": "GPT-6.3 Astra",
       "tokens": null,
-      "spend": 0.078357,
+      "spend": 0.078361,
       "requests": null
     },
     {
@@ -57057,20 +57062,153 @@
       "name": "Gemini 2.5 Flash Lite",
       "tokens": null,
       "spend": null,
-      "requests": 0.028219
+      "requests": 0.028238
     },
     {
       "date": "2026-12-27",
       "name": "Gemini 3.1 Flash Lite",
       "tokens": null,
       "spend": null,
-      "requests": 0.029736
+      "requests": 0.029756
     },
     {
       "date": "2026-12-27",
       "name": "Gemini 4 Neon",
       "tokens": null,
-      "spend": 0.055095,
+      "spend": 0.055098,
+      "requests": null
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Other",
+      "tokens": 0.217092,
+      "spend": 0.332741,
+      "requests": 0.391272
+    },
+    {
+      "date": "2026-12-28",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "tokens": 0.188957,
+      "spend": null,
+      "requests": 0.071369
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Beam 1.0 Contributor",
+      "tokens": 0.177267,
+      "spend": null,
+      "requests": 0.057285
+    },
+    {
+      "date": "2026-12-28",
+      "name": "GLM 5.3 Flash",
+      "tokens": 0.077479,
+      "spend": 0.020086,
+      "requests": 0.056724
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Nemotron 3.5 Lightning Free",
+      "tokens": 0.061751,
+      "spend": null,
+      "requests": 0.033345
+    },
+    {
+      "date": "2026-12-28",
+      "name": "GPT-6 Luna",
+      "tokens": 0.053503,
+      "spend": null,
+      "requests": 0.164754
+    },
+    {
+      "date": "2026-12-28",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "tokens": 0.052759,
+      "spend": null,
+      "requests": 0.042863
+    },
+    {
+      "date": "2026-12-28",
+      "name": "DeepSeek V4.1 Flash",
+      "tokens": 0.048276,
+      "spend": null,
+      "requests": 0.080269
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Claude Opus 5.5",
+      "tokens": 0.045526,
+      "spend": 0.2367,
+      "requests": null
+    },
+    {
+      "date": "2026-12-28",
+      "name": "GLM 5.4",
+      "tokens": 0.043318,
+      "spend": 0.063982,
+      "requests": null
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Claude Sonnet 5.5",
+      "tokens": 0.034071,
+      "spend": 0.096274,
+      "requests": 0.028762
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Claude Fable 5.2",
+      "tokens": null,
+      "spend": 0.019932,
+      "requests": null
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Claude Haiku 5.5",
+      "tokens": null,
+      "spend": null,
+      "requests": 0.041146
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Claude Opus 5.6",
+      "tokens": null,
+      "spend": 0.043973,
+      "requests": null
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Claude Sonnet 5.6",
+      "tokens": null,
+      "spend": 0.027473,
+      "requests": null
+    },
+    {
+      "date": "2026-12-28",
+      "name": "GPT-6.1 Sol",
+      "tokens": null,
+      "spend": 0.041529,
+      "requests": null
+    },
+    {
+      "date": "2026-12-28",
+      "name": "GPT-6.3 Astra",
+      "tokens": null,
+      "spend": 0.066455,
+      "requests": null
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Gemini 2.5 Flash Lite",
+      "tokens": null,
+      "spend": null,
+      "requests": 0.032213
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Gemini 4 Neon",
+      "tokens": null,
+      "spend": 0.050854,
       "requests": null
     }
   ]
