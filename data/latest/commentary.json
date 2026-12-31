@@ -1,13 +1,13 @@
 {
-  "headline": "DeepSeek slips 7.9 points in a week to 52.0% of tokens",
-  "summary": "DeepSeek's share of tokens fell from 59.9% to 52.0% over the week, while Tencent gained the most, up 5.5 points. Most of that gain is Hy4.1 flash, now at 7.7% of tokens. These figures cover OpenRouter traffic only, not all AI use.",
+  "headline": "OpenRouter token use is 19% higher than a week ago",
+  "summary": "OpenRouter handled 48.1 trillion tokens, against 40.4 trillion on the same day last week. This covers OpenRouter traffic only, not all AI use.",
   "highlights": [
-    "Mistral 5 Flash is at #14, released 12 days ago, with 1.2% of tokens.",
-    "MiniMax M4 reached 2.7% of tokens, its highest share yet, up from a previous best of 1.3%.",
-    "Kimi K3.2 Flash is at #16, released 8 days ago, with 1.1% of tokens.",
-    "DeepSeek and Tencent together hold 59.7% of tokens.",
-    "Three models entered the top 50: Particle-1, Claude Fable 5.2 and Qwen3.8 Flash."
+    "Tencent's Hy4.1 flash, released 6 days ago, is at #3 with 6.9% of tokens.",
+    "TypeSafe's Jev 1.16, released 14 days ago, is at #14 with 1.2% of tokens.",
+    "DeepSeek still leads with 56.0% of tokens, and no provider moved 5 points or more in the past week.",
+    "DeepSeek and Tencent together hold 62.9% of tokens.",
+    "Mistral 5 Nano moved up 22 places to #21."
   ],
-  "tone": "notable",
+  "tone": "quiet",
   "source": "llm"
 }
