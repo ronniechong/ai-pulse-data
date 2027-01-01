@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:32:28.290232+00:00",
+  "generated_at": "2027-01-01T07:45:37.355025+00:00",
   "source": "OpenRouter (openrouter.ai/models); benchmarks: Artificial Analysis via OpenRouter",
   "models": [
     {
@@ -183,8 +183,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.5,
-      "price_completion_per_m": 1.498,
+      "price_prompt_per_m": 0.409,
+      "price_completion_per_m": 1.226,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1648,8 +1648,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.05,
-      "price_completion_per_m": 0.24,
+      "price_prompt_per_m": 0.13,
+      "price_completion_per_m": 0.59,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -1760,8 +1760,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.028,
-      "price_completion_per_m": 0.15,
+      "price_prompt_per_m": 0.03,
+      "price_completion_per_m": 0.12,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3082,8 +3082,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.0455,
-      "price_completion_per_m": 0.221,
+      "price_prompt_per_m": 0.032878,
+      "price_completion_per_m": 0.120553,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3157,8 +3157,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.076,
-      "price_completion_per_m": 0.127,
+      "price_prompt_per_m": 0.079,
+      "price_completion_per_m": 0.132,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3635,8 +3635,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.02,
-      "price_completion_per_m": 0.04,
+      "price_prompt_per_m": 0.05,
+      "price_completion_per_m": 0.08,
       "free": false,
       "reasoning": false,
       "tools": true,
@@ -4069,29 +4069,6 @@
       }
     },
     {
-      "id": "microsoft/phi-4",
-      "canonical_slug": "microsoft/phi-4",
-      "name": "Microsoft: Phi 4",
-      "provider": "microsoft",
-      "created": "2025-01-10",
-      "context_length": 16384,
-      "is_open_weight": true,
-      "hugging_face_id": "microsoft/phi-4",
-      "knowledge_cutoff": "2024-06-30",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.07,
-      "price_completion_per_m": 0.14,
-      "free": false,
-      "reasoning": false,
-      "tools": false,
-      "benchmarks": null
-    },
-    {
       "id": "minimax/minimax-m2.5",
       "canonical_slug": "minimax/minimax-m2.5-20260211",
       "name": "MiniMax: MiniMax M2.5",
@@ -4242,54 +4219,6 @@
       }
     },
     {
-      "id": "mistralai/codestral-2508",
-      "canonical_slug": "mistralai/codestral-2508",
-      "name": "Mistral: Codestral 2508",
-      "provider": "mistralai",
-      "created": "2025-08-01",
-      "context_length": 256000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2025-03-31",
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.3,
-      "price_completion_per_m": 0.9,
-      "free": false,
-      "reasoning": false,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "canonical_slug": "mistralai/codestral-2508",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "provider": "mistralai",
-      "created": "2025-08-01",
-      "context_length": 256000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "knowledge_cutoff": "2025-03-31",
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_prompt_per_m": 0.15,
-      "price_completion_per_m": 0.45,
-      "free": false,
-      "reasoning": false,
-      "tools": true,
-      "benchmarks": null
-    },
-    {
       "id": "mistralai/ministral-14b-2512",
       "canonical_slug": "mistralai/ministral-14b-2512",
       "name": "Mistral: Ministral 3 14B 2512",
@@ -4402,8 +4331,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.105,
-      "price_completion_per_m": 0.3,
+      "price_prompt_per_m": 0.21,
+      "price_completion_per_m": 0.6,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -4430,8 +4359,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.0525,
-      "price_completion_per_m": 0.15,
+      "price_prompt_per_m": 0.105,
+      "price_completion_per_m": 0.3,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -7321,8 +7250,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.17,
-      "price_completion_per_m": 0.36,
+      "price_prompt_per_m": 0.07,
+      "price_completion_per_m": 0.2,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -8302,8 +8231,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.26,
-      "price_completion_per_m": 2.6,
+      "price_prompt_per_m": 0.195,
+      "price_completion_per_m": 1.56,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -8502,7 +8431,7 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.45,
+      "price_prompt_per_m": 0.32,
       "price_completion_per_m": 3.2,
       "free": false,
       "reasoning": true,
@@ -8947,8 +8876,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.06,
-      "price_completion_per_m": 0.36,
+      "price_prompt_per_m": 0.02,
+      "price_completion_per_m": 0.15,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -9108,8 +9037,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.125,
-      "price_completion_per_m": 0.4,
+      "price_prompt_per_m": 0.26,
+      "price_completion_per_m": 1.0,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -10871,6 +10800,35 @@
       }
     },
     {
+      "id": "z-ai/glm-5.4:tee",
+      "canonical_slug": "z-ai/glm-5.4-20261202",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "provider": "z-ai",
+      "created": "2026-12-02",
+      "context_length": 262144,
+      "is_open_weight": true,
+      "hugging_face_id": "zai-org/GLM-5.4",
+      "knowledge_cutoff": null,
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 1.4,
+      "price_completion_per_m": 4.4,
+      "free": false,
+      "reasoning": true,
+      "tools": true,
+      "benchmarks": {
+        "intelligence_index": 37,
+        "coding_index": null,
+        "agentic_index": null
+      }
+    },
+    {
       "id": "z-ai/glm-5v-turbo",
       "canonical_slug": "z-ai/glm-5v-turbo-20260401",
       "name": "Z.ai: GLM 5V Turbo",
@@ -11012,8 +10970,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.028,
-      "price_completion_per_m": 0.15,
+      "price_prompt_per_m": 0.03,
+      "price_completion_per_m": 0.12,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -11577,18 +11535,20 @@
       "name": "Z.ai: GLM Latest (TEE)",
       "provider": "z-ai",
       "created": "2026-08-19",
-      "context_length": 1048576,
+      "context_length": 262144,
       "is_open_weight": false,
       "hugging_face_id": null,
       "knowledge_cutoff": null,
       "input_modalities": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 1.8,
-      "price_completion_per_m": 5.75,
+      "price_prompt_per_m": 1.4,
+      "price_completion_per_m": 4.4,
       "free": false,
       "reasoning": true,
       "tools": true,

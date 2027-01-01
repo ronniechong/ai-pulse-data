@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:33:23.924059+00:00",
+  "generated_at": "2027-01-01T07:46:12.663398+00:00",
   "models": [
     {
       "model": "alibaba/tongyi-deepresearch-30b-a3b",
@@ -1320,7 +1320,7 @@
     {
       "model": "microsoft/phi-4",
       "provider_id": "microsoft",
-      "catalog_id": "microsoft/phi-4",
+      "catalog_id": null,
       "is_open_weight": true,
       "open_weight_basis": "catalog"
     },
@@ -1439,7 +1439,7 @@
     {
       "model": "mistralai/codestral-2508",
       "provider_id": "mistralai",
-      "catalog_id": "mistralai/codestral-2508",
+      "catalog_id": null,
       "is_open_weight": false,
       "open_weight_basis": "catalog"
     },
