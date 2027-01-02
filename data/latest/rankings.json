@@ -1,313 +1,313 @@
 {
-  "generated_at": "2027-01-01T07:45:34.407616+00:00",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-02T07:20:35.665757+00:00",
+  "date": "2027-01-01",
   "source": "OpenRouter (openrouter.ai/rankings)",
   "models": [
     {
       "rank": 1,
       "model": "deepseek/deepseek-v4.1-flash-20261214",
-      "total_tokens": 17718558031449,
-      "token_share": 0.414264
+      "total_tokens": 16676313357273,
+      "token_share": 0.43542
     },
     {
       "rank": 2,
       "model": "deepseek/deepseek-v4.1-flash-20261017",
-      "total_tokens": 3731675310367,
-      "token_share": 0.087247
+      "total_tokens": 3332070488626,
+      "token_share": 0.087001
     },
     {
       "rank": 3,
       "model": "tencent/hy4.1-flash-20261224",
-      "total_tokens": 2691315682475,
-      "token_share": 0.062924
+      "total_tokens": 2005046005189,
+      "token_share": 0.052352
     },
     {
       "rank": 4,
       "model": "other",
-      "total_tokens": 2332243474294,
-      "token_share": 0.054528
+      "total_tokens": 1980141547287,
+      "token_share": 0.051702
     },
     {
       "rank": 5,
       "model": "upstage/solar-mini-4-5-20261125",
-      "total_tokens": 1223736211278,
-      "token_share": 0.028611
+      "total_tokens": 1361128441590,
+      "token_share": 0.035539
     },
     {
       "rank": 6,
       "model": "deepseek/deepseek-v4.1-flash-20260910",
-      "total_tokens": 1203552796449,
-      "token_share": 0.028139
+      "total_tokens": 1014882849526,
+      "token_share": 0.026499
     },
     {
       "rank": 7,
-      "model": "z-ai/glm-5.3-flash-20260826",
-      "total_tokens": 1142157871840,
-      "token_share": 0.026704
+      "model": "minimax/minimax-m4-20261203",
+      "total_tokens": 852223330059,
+      "token_share": 0.022252
     },
     {
       "rank": 8,
-      "model": "openai/gpt-6-luna-20260922",
-      "total_tokens": 958346605263,
-      "token_share": 0.022406
+      "model": "z-ai/glm-5.3-flash-20260826",
+      "total_tokens": 791804709650,
+      "token_share": 0.020674
     },
     {
       "rank": 9,
-      "model": "minimax/minimax-m4-20261203",
-      "total_tokens": 871357659440,
-      "token_share": 0.020373
+      "model": "moonshotai/kimi-k3.2-flash-20261221",
+      "total_tokens": 684552319969,
+      "token_share": 0.017874
     },
     {
       "rank": 10,
       "model": "moonshotai/kimi-k3.1-pro-20261023",
-      "total_tokens": 791257628140,
-      "token_share": 0.0185
+      "total_tokens": 680073574455,
+      "token_share": 0.017757
     },
     {
       "rank": 11,
       "model": "mistralai/mistral-5-flash-20261217",
-      "total_tokens": 642924613218,
-      "token_share": 0.015032
+      "total_tokens": 623627273759,
+      "token_share": 0.016283
     },
     {
       "rank": 12,
-      "model": "anthropic/claude-opus-5.5-20260921",
-      "total_tokens": 584567636615,
-      "token_share": 0.013667
+      "model": "openai/gpt-6-luna-20260922",
+      "total_tokens": 621581179553,
+      "token_share": 0.01623
     },
     {
       "rank": 13,
       "model": "meta/muse-ember-1.1-20261208",
-      "total_tokens": 562917228119,
-      "token_share": 0.013161
+      "total_tokens": 552880169919,
+      "token_share": 0.014436
     },
     {
       "rank": 14,
-      "model": "moonshotai/kimi-k3.2-flash-20261221",
-      "total_tokens": 491799387423,
-      "token_share": 0.011498
+      "model": "anthropic/claude-opus-5.5-20260921",
+      "total_tokens": 523565119836,
+      "token_share": 0.01367
     },
     {
       "rank": 15,
       "model": "typesafe/jev-1.16-20261216",
-      "total_tokens": 439349412268,
-      "token_share": 0.010272
+      "total_tokens": 430559352896,
+      "token_share": 0.011242
     },
     {
       "rank": 16,
-      "model": "nvidia/nemotron-3.5-super-vl-20261015:free",
-      "total_tokens": 400198766946,
-      "token_share": 0.009357
+      "model": "mistralai/mistral-5-nano-20261217",
+      "total_tokens": 374774757200,
+      "token_share": 0.009785
     },
     {
       "rank": 17,
-      "model": "anthropic/claude-haiku-5.5-20261007",
-      "total_tokens": 372854026028,
-      "token_share": 0.008717
+      "model": "anthropic/claude-sonnet-5.5-20260928",
+      "total_tokens": 373898012891,
+      "token_share": 0.009762
     },
     {
       "rank": 18,
-      "model": "minimax/minimax-m3.1-flash-20261019",
-      "total_tokens": 364857722676,
-      "token_share": 0.00853
+      "model": "perplexity/pplx-decider-v1.3-20261112:free",
+      "total_tokens": 337455636550,
+      "token_share": 0.008811
     },
     {
       "rank": 19,
       "model": "qwen/qwen4-35b-a3b-20261203",
-      "total_tokens": 339394106973,
-      "token_share": 0.007935
+      "total_tokens": 323965599519,
+      "token_share": 0.008459
     },
     {
       "rank": 20,
-      "model": "google/gemini-4-neon-20261118",
-      "total_tokens": 329939047768,
-      "token_share": 0.007714
+      "model": "minimax/minimax-m3.1-flash-20261019",
+      "total_tokens": 307916754483,
+      "token_share": 0.00804
     },
     {
       "rank": 21,
-      "model": "mistralai/mistral-5-nano-20261217",
-      "total_tokens": 328377357126,
-      "token_share": 0.007678
+      "model": "anthropic/claude-haiku-5.5-20261007",
+      "total_tokens": 304052265311,
+      "token_share": 0.007939
     },
     {
       "rank": 22,
-      "model": "perplexity/pplx-decider-v1.3-20261112:free",
-      "total_tokens": 317860799655,
-      "token_share": 0.007432
+      "model": "typesafe/jev-1.13-20260917",
+      "total_tokens": 259053226904,
+      "token_share": 0.006764
     },
     {
       "rank": 23,
-      "model": "anthropic/claude-sonnet-5.5-20260928",
-      "total_tokens": 306350614882,
-      "token_share": 0.007163
+      "model": "anthropic/claude-opus-5.6-20261221",
+      "total_tokens": 255265107195,
+      "token_share": 0.006665
     },
     {
       "rank": 24,
-      "model": "anthropic/claude-opus-5.6-20261221",
-      "total_tokens": 290903425544,
-      "token_share": 0.006801
+      "model": "google/gemini-4-neon-20261118",
+      "total_tokens": 253261611128,
+      "token_share": 0.006613
     },
     {
       "rank": 25,
-      "model": "typesafe/jev-1.13-20260917",
-      "total_tokens": 288177038109,
-      "token_share": 0.006738
+      "model": "deepseek/deepseek-v4-flash-20260423",
+      "total_tokens": 233822410917,
+      "token_share": 0.006105
     },
     {
       "rank": 26,
-      "model": "tencent/hy4-20261104",
-      "total_tokens": 256432799753,
-      "token_share": 0.005995
+      "model": "openai/gpt-6.3-astra-20261211",
+      "total_tokens": 227059871700,
+      "token_share": 0.005929
     },
     {
       "rank": 27,
-      "model": "openai/gpt-6.1-sol-20260929",
-      "total_tokens": 255435586202,
-      "token_share": 0.005972
+      "model": "typesafe/jev-1.14-20261014",
+      "total_tokens": 201580035391,
+      "token_share": 0.005263
     },
     {
       "rank": 28,
-      "model": "openai/gpt-6.3-astra-20261211",
-      "total_tokens": 255241035304,
-      "token_share": 0.005968
+      "model": "xiaomi/mimo-v2.6-flash-20260921",
+      "total_tokens": 194287715122,
+      "token_share": 0.005073
     },
     {
       "rank": 29,
-      "model": "typesafe/jev-1.14-20261014",
-      "total_tokens": 242906334165,
-      "token_share": 0.005679
+      "model": "deepseek/deepseek-v4-flash-20260731",
+      "total_tokens": 179100537003,
+      "token_share": 0.004676
     },
     {
       "rank": 30,
-      "model": "deepseek/deepseek-v4-flash-20260423",
-      "total_tokens": 237796321849,
-      "token_share": 0.00556
+      "model": "particle-ai/particle-1-20261027:free",
+      "total_tokens": 171552499529,
+      "token_share": 0.004479
     },
     {
       "rank": 31,
       "model": "z-ai/glm-5.3-20260816",
-      "total_tokens": 210067257263,
-      "token_share": 0.004911
+      "total_tokens": 169928200846,
+      "token_share": 0.004437
     },
     {
       "rank": 32,
-      "model": "anthropic/claude-sonnet-5.6-20261221",
-      "total_tokens": 209798639579,
-      "token_share": 0.004905
+      "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
+      "total_tokens": 167807478006,
+      "token_share": 0.004381
     },
     {
       "rank": 33,
       "model": "openai/gpt-6.2-sol-20261117",
-      "total_tokens": 206014945679,
-      "token_share": 0.004817
+      "total_tokens": 155584831459,
+      "token_share": 0.004062
     },
     {
       "rank": 34,
-      "model": "xiaomi/mimo-v2.6-flash-20260921",
-      "total_tokens": 205574739032,
-      "token_share": 0.004806
+      "model": "google/gemini-3.8-flash-20260902",
+      "total_tokens": 138788964122,
+      "token_share": 0.003624
     },
     {
       "rank": 35,
-      "model": "deepseek/deepseek-v4-flash-20260731",
-      "total_tokens": 182879970279,
-      "token_share": 0.004276
+      "model": "tencent/hy4-20261104",
+      "total_tokens": 136524809955,
+      "token_share": 0.003565
     },
     {
       "rank": 36,
-      "model": "google/gemini-3.8-flash-20260902",
-      "total_tokens": 179905879889,
-      "token_share": 0.004206
+      "model": "anthropic/claude-sonnet-5.6-20261221",
+      "total_tokens": 135345343970,
+      "token_share": 0.003534
     },
     {
       "rank": 37,
-      "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
-      "total_tokens": 169332167905,
-      "token_share": 0.003959
+      "model": "openai/gpt-6.1-sol-20260929",
+      "total_tokens": 130309426098,
+      "token_share": 0.003402
     },
     {
       "rank": 38,
-      "model": "particle-ai/particle-1-20261027:free",
-      "total_tokens": 147711819532,
-      "token_share": 0.003454
+      "model": "nvidia/nemotron-3.5-super-vl-20261015:free",
+      "total_tokens": 118083133854,
+      "token_share": 0.003083
     },
     {
       "rank": 39,
-      "model": "thinkingmachines/inkling-2-small-20261107",
-      "total_tokens": 140853201450,
-      "token_share": 0.003293
+      "model": "google/gemma-4-31b-it-20260402",
+      "total_tokens": 102188035879,
+      "token_share": 0.002668
     },
     {
       "rank": 40,
-      "model": "z-ai/glm-5.4-20261202",
-      "total_tokens": 131608595286,
-      "token_share": 0.003077
+      "model": "z-ai/glm-5.2-20260616",
+      "total_tokens": 94195399173,
+      "token_share": 0.002459
     },
     {
       "rank": 41,
-      "model": "openai/gpt-6.1-terra-20261026",
-      "total_tokens": 110798278088,
-      "token_share": 0.00259
+      "model": "google/gemini-3-flash-preview-20251217",
+      "total_tokens": 85311780798,
+      "token_share": 0.002227
     },
     {
       "rank": 42,
-      "model": "google/gemma-4-31b-it-20260402",
-      "total_tokens": 109598414647,
-      "token_share": 0.002562
+      "model": "minimax/minimax-m3-20260531",
+      "total_tokens": 85277974805,
+      "token_share": 0.002227
     },
     {
       "rank": 43,
-      "model": "z-ai/glm-5.2-20260616",
-      "total_tokens": 103484855657,
-      "token_share": 0.002419
+      "model": "deepseek/deepseek-v4-pro-20260813",
+      "total_tokens": 75774986554,
+      "token_share": 0.001978
     },
     {
       "rank": 44,
-      "model": "deepseek/deepseek-v4-pro-20260813",
-      "total_tokens": 96060335915,
-      "token_share": 0.002246
+      "model": "z-ai/glm-5.4-20261202",
+      "total_tokens": 75296425255,
+      "token_share": 0.001966
     },
     {
       "rank": 45,
       "model": "google/gemini-helium-20261218",
-      "total_tokens": 93612482700,
-      "token_share": 0.002189
+      "total_tokens": 73656964663,
+      "token_share": 0.001923
     },
     {
       "rank": 46,
-      "model": "google/gemini-4-carbon-20261110",
-      "total_tokens": 85892082322,
-      "token_share": 0.002008
+      "model": "z-ai/glm-5.3-20260816:free",
+      "total_tokens": 73626663664,
+      "token_share": 0.001922
     },
     {
       "rank": 47,
-      "model": "minimax/minimax-m3-20260531",
-      "total_tokens": 84696781683,
-      "token_share": 0.00198
+      "model": "xiaomi/mimo-v2.6-pro-20260921",
+      "total_tokens": 73515035701,
+      "token_share": 0.001919
     },
     {
       "rank": 48,
-      "model": "google/gemini-3-flash-preview-20251217",
-      "total_tokens": 84081180633,
-      "token_share": 0.001966
+      "model": "google/gemini-4-carbon-20261110",
+      "total_tokens": 71295318749,
+      "token_share": 0.001862
     },
     {
       "rank": 49,
-      "model": "openai/gpt-6-astra-20260903",
-      "total_tokens": 83636724713,
-      "token_share": 0.001955
+      "model": "openai/gpt-5.6-luna-20260709",
+      "total_tokens": 70282401004,
+      "token_share": 0.001835
     },
     {
       "rank": 50,
-      "model": "openai/gpt-5.6-luna-20260709",
-      "total_tokens": 83290710187,
-      "token_share": 0.001947
+      "model": "google/gemma-4-26b-a4b-it-20260403",
+      "total_tokens": 70145349822,
+      "token_share": 0.001831
     },
     {
       "rank": 51,
-      "model": "anthropic/claude-fable-5.2-20261109",
-      "total_tokens": 79792307115,
-      "token_share": 0.001866
+      "model": "thinkingmachines/inkling-2-small-20261107",
+      "total_tokens": 68980318707,
+      "token_share": 0.001801
     }
   ]
 }

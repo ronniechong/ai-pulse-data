@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:45:37.355025+00:00",
+  "generated_at": "2027-01-02T07:20:39.472054+00:00",
   "source": "OpenRouter (openrouter.ai/models); benchmarks: Artificial Analysis via OpenRouter",
   "models": [
     {
@@ -1761,7 +1761,7 @@
         "text"
       ],
       "price_prompt_per_m": 0.03,
-      "price_completion_per_m": 0.12,
+      "price_completion_per_m": 0.19,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2373,8 +2373,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.75,
-      "price_completion_per_m": 3.75,
+      "price_prompt_per_m": 1.5,
+      "price_completion_per_m": 7.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2400,8 +2400,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.375,
-      "price_completion_per_m": 1.875,
+      "price_prompt_per_m": 0.75,
+      "price_completion_per_m": 3.75,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2427,8 +2427,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.75,
-      "price_completion_per_m": 3.75,
+      "price_prompt_per_m": 1.5,
+      "price_completion_per_m": 7.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2454,8 +2454,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.375,
-      "price_completion_per_m": 1.875,
+      "price_prompt_per_m": 0.75,
+      "price_completion_per_m": 3.75,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2481,8 +2481,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.75,
-      "price_completion_per_m": 3.75,
+      "price_prompt_per_m": 1.5,
+      "price_completion_per_m": 7.5,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -2508,8 +2508,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.375,
-      "price_completion_per_m": 1.875,
+      "price_prompt_per_m": 0.75,
+      "price_completion_per_m": 3.75,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -3157,8 +3157,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.079,
-      "price_completion_per_m": 0.132,
+      "price_prompt_per_m": 0.059,
+      "price_completion_per_m": 0.098,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -7993,8 +7993,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 0.07,
-      "price_completion_per_m": 0.28,
+      "price_prompt_per_m": 0.15,
+      "price_completion_per_m": 0.6,
       "free": false,
       "reasoning": false,
       "tools": true,
@@ -9166,6 +9166,29 @@
       "benchmarks": null
     },
     {
+      "id": "river/river-1-base",
+      "canonical_slug": "river/river-1-base-20261231",
+      "name": "River: River-1 Base",
+      "provider": "river",
+      "created": "2027-01-01",
+      "context_length": 1048576,
+      "is_open_weight": true,
+      "hugging_face_id": "riverai-org/River-1-Base",
+      "knowledge_cutoff": null,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.5,
+      "price_completion_per_m": 2.5,
+      "free": false,
+      "reasoning": false,
+      "tools": false,
+      "benchmarks": null
+    },
+    {
       "id": "sakana/fugu-max",
       "canonical_slug": "sakana/fugu-max-20260911",
       "name": "Sakana: Fugu Max",
@@ -9923,6 +9946,29 @@
       }
     },
     {
+      "id": "upstage/solar-mini4",
+      "canonical_slug": "upstage/solar-mini4-20260922",
+      "name": "Upstage: Solar Mini 4",
+      "provider": "upstage",
+      "created": "2026-09-23",
+      "context_length": 524288,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "knowledge_cutoff": null,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_prompt_per_m": 0.05,
+      "price_completion_per_m": 0.2,
+      "free": false,
+      "reasoning": true,
+      "tools": false,
+      "benchmarks": null
+    },
+    {
       "id": "upstage/solar-pro4",
       "canonical_slug": "upstage/solar-pro4-20260810",
       "name": "Upstage: Solar Pro 4",
@@ -10465,8 +10511,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_prompt_per_m": 1.95,
-      "price_completion_per_m": 6.2,
+      "price_prompt_per_m": 1.19,
+      "price_completion_per_m": 3.74,
       "free": false,
       "reasoning": true,
       "tools": true,
@@ -10971,7 +11017,7 @@
         "text"
       ],
       "price_prompt_per_m": 0.03,
-      "price_completion_per_m": 0.12,
+      "price_completion_per_m": 0.19,
       "free": false,
       "reasoning": true,
       "tools": true,

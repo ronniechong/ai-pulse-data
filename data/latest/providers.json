@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:46:12.663398+00:00",
+  "generated_at": "2027-01-02T07:21:14.285595+00:00",
   "providers": [
     {
       "id": "aion-labs",
@@ -709,6 +709,18 @@
         "ricursiveai"
       ],
       "vercel_labs": [],
+      "packages": []
+    },
+    {
+      "id": "river",
+      "name": "river",
+      "mapped": false,
+      "openrouter_prefixes": [
+        "river"
+      ],
+      "vercel_labs": [
+        "river"
+      ],
       "packages": []
     },
     {
